@@ -1,0 +1,11 @@
+_How to edit labels:_
+
+* Click on label to display the Label Editor
+
+* Selected label become draggable
+
+* Most changes are class-depending, use the first button to change or declare new class 
+
+* Label text and rotation changes are getting applied to individual labels only
+
+* To add new labels open "Customize" tab in Options, click on "Label" and tap the map to add a label
