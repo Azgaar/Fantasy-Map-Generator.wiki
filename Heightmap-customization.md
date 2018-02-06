@@ -6,4 +6,13 @@ Once you are satisfied with the Heightmap, click on "Complete". To minimize the 
 
 *Free Draw brushes*
 !https://i2.wp.com/azgaar.files.wordpress.com/2018/02/freedrawbrushes.png!
+* Brush power - range controls power of brushes below
+* Elevate (↥) - increase cell height
+* Depress (↧) - decrease cell height
+* Align (=) - fit cells height to the first taged
+* Smooth (~) - smooth cell height by taking average of its neighbors
+* Hill (H) - a round blob
+* Pit (P) - a round depression feature
+* Range (R) - an elongated blob, click once to set a start point, the second click to place a Range
+* Trough (T) - an elongated depression feature, works as Range
 
