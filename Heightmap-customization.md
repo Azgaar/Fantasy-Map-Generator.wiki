@@ -5,11 +5,12 @@ To start customization click on arrow button to open option, then open _Customiz
 Once you are satisfied with the Heightmap, click on "Complete". To minimize the failure risk the button activates only where there are at least 500 land cells and count of land cells is at least double the number of _burgs_.
 
 *Free Draw brushes*
+
 !https://i2.wp.com/azgaar.files.wordpress.com/2018/02/freedrawbrushes.png!
 * Brush power - range controls power of brushes below
 * Elevate (↥) - increase cell height
 * Depress (↧) - decrease cell height
-* Align (=) - fit cells height to the first taged
+* Align (=) - fit cells height to the first tagged
 * Smooth (~) - smooth cell height by taking average of its neighbors
 * Hill (H) - a round blob
 * Pit (P) - a round depression feature
