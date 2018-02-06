@@ -2,5 +2,8 @@
 
 To start customization click on arrow button to open option, then open _Customization_ tab. Click on "Start / Clear" button to remove the existing map and generate a new Voronoi diagram. To use templates click on "Apply Template". To _draw_ a map use the "Free Draw brushes" buttons.
 
-Once you are satisfied with the Heightmap, click on "Complete". To minimize the failure risk the button activates only where there are at least 500 land cells and count of land cells is at least double the number of _burgs_. 
+Once you are satisfied with the Heightmap, click on "Complete". To minimize the failure risk the button activates only where there are at least 500 land cells and count of land cells is at least double the number of _burgs_.
+
+*Free Draw brushes*
+!https://i2.wp.com/azgaar.files.wordpress.com/2018/02/freedrawbrushes.png!:https://i2.wp.com/azgaar.files.wordpress.com/2018/02/freedrawbrushes.png
 
