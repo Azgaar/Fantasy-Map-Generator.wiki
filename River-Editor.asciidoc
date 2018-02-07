@@ -2,17 +2,16 @@
 
 Buttons:
 
-* Risize () - ability to rotate and re-scale the river, it may be a bit buggy, please use wisely
+* Resize - ability to rotate and re-scale the river, it may be a bit buggy, please use wisely
  
-* Renegerate () - regenerate river based on main points, the river width will be randomized so the button could be also used to change the river width
+* Regenerate - regenerate river based on main points, the river width will be randomized so the button could be also used to change the river width
 
-* Add point (+) - click on the map to add new river point and re-draw a river. 
+* Add point - click on the map to add new river point and re-draw a river. 
 
-* Remove point (-) - click on a river point to remove it and re-draw a river
+* Remove point - click on a river point to remove it and re-draw a river
 
-* Copy () - copy river and place near the selected one
+* Copy - copy river and place near the selected one
 
-* Remove () - remove the river (the action cannot be canceled)
+* Remove - remove the river (the action cannot be canceled)
 
-* New River (+) - click on the map to create a new river and define a river course. Click on added point or river course to finish the river creation 
-
+* New River - click on the map to create a new river and define a river course. Click on added point or river course to finish the river creation
