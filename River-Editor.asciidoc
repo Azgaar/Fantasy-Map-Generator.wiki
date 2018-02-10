@@ -2,7 +2,7 @@
 
 Now you may drag the river. To change a river course drag red points (river key points). Close the Editor when customization is done.
 
-https://i1.wp.com/azgaar.files.wordpress.com/2018/02/river-editor.png
+
 
 Buttons:
 
