@@ -13,10 +13,12 @@ All notable changes to the project should be documented in this file.
 * SVG filters
 
 **[0.50b] - 2018-02-06** - Big update:
-* Ocean layers selection
 * Heightmap templates
 * Template Editor
 * New CSS filters
 * UI improvements
 * Polygonal rivers
 * River Editor
+
+**[0.49b] - 2018-01-10**:
+* Ocean layers selection
