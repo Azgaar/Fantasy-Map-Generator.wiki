@@ -9,7 +9,11 @@ All notable changes to the project should be documented in this file.
 * Style Editor update:
 
 ** Stroke-width, stroke-dasharray, stroke-linecap for routes/borders
+
 ** Size for burgs/labels
+
 ** Color for cultures
+
 ** Color scheme for heightmap
+
 ** SVG filters
