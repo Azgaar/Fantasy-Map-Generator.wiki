@@ -2,6 +2,6 @@
 
 All notable changes to the project should be documented in this file.
 
-* [0.51b] - 2018-02-11 *
+**[0.51b] - 2018-02-11**
 
-* rtb
+* First [offline version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline), [here](https://yadi.sk/d/utFHCBE33SJCzF)
