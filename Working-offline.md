@@ -2,10 +2,10 @@
 
 *Download:*
 
-*[https://yadi.sk/d/utFHCBE33SJCzF](Fantasy Map Generator v. 0.51b Demo)
+*[Fantasy Map Generator v. 0.51b Demo](https://yadi.sk/d/utFHCBE33SJCzF)
 
 *Limitations:*
 
 * Additional Fonts are not available
 
-* Simplified UI with some issues possible
+* Simplified UI with some issues
