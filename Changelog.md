@@ -20,7 +20,7 @@ All notable changes to the project should be documented in this file.
 * Polygonal rivers
 * River Editor
 
-**[0.49b] - 2018-01-10**:
+**[[0.49b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/be7a5f7647421256b302444b264ca618cc4c8b00)] - 2018-01-10**:
 * Ocean layers selection
 
 **[0.43b] - 2018-01-03**:
