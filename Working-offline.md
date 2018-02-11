@@ -2,7 +2,7 @@
 
 *Download:*
 
-*Fantasy Map Generator v. 0.51b Demo* - offline version
+[https://yadi.sk/d/utFHCBE33SJCzF](Fantasy Map Generator v. 0.51b Demo)
 
 *Limitations:*
 
