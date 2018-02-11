@@ -7,6 +7,7 @@ All notable changes to the project should be documented in this file.
 
 **[0.5b] - 2018-02-10**
 * Style Editor update:
+
 ** Stroke-width, stroke-dasharray, stroke-linecap for routes/borders
 ** Size for burgs/labels
 ** Color for cultures
