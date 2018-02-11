@@ -22,3 +22,8 @@ All notable changes to the project should be documented in this file.
 
 **[0.49b] - 2018-01-10**:
 * Ocean layers selection
+
+**[0.43b] - 2018-01-03**:
+* Save map
+* Load map
+* Graph size option
