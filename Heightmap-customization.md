@@ -14,7 +14,7 @@ Once you are satisfied with the Heightmap, click on "Complete". To minimize the 
 
 ### Free Draw brushes
 
-* Brush power - range controls power of brushes below
+* Brush power - slider to control power of brushes below
 * Elevate (↥) - increase cell height
 * Depress (↧) - decrease cell height
 * Align (=) - fit cell's height to the first tagged
