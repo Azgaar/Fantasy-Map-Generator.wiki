@@ -2,7 +2,7 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd)):
 
-**[0.52b] - 2018-02-26** - Big update:
+**[[0.52b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/187961af7c4373567cbb726436281a2bf12393dd)] - 2018-02-26** - Big update:
 * Image to Heightmap Converter
 * Roll back to Heightmap option
 * Rescale Dialog for Heightmap customization (draft)
