@@ -1,6 +1,17 @@
 **Changelog**
 
-All notable changes to the project should be documented in this file.
+All _notable_ changes to the project should be documented in this file.
+
+**Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd))**
+
+**[0.52b] - 2018-02-26** - Big update:
+* Image to Heightmap Converter
+* Roll back to Heightmap option
+* Rescale Dialog for Heightmap customization (draft)
+* Edges connection bug fix (can still rarely occur)
+* Version control for updates and save/load function
+* Save/load function support for Firefox (direct Chrome dependency is removed)
+* Downloaded .png resolution is increased from 960x540 to 1920x1080
 
 **[0.51b] - 2018-02-11** - Offline version:
 * First [offline version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline), available [here](https://yadi.sk/d/utFHCBE33SJCzF)
