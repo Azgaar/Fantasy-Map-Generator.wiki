@@ -11,14 +11,14 @@ All _notable_ changes to the project should be documented in this file.
 * Save/load function support for Firefox (direct Chrome dependency is removed)
 * Downloaded .png resolution is increased from 960x540 to 1920x1080
 
-**[[0.51b](https://gist.github.com/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/77a6076e5a7c6788bc66b5b8f8d0e664a888b782)] - 2018-02-10** ([offline version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) is [here](https://yadi.sk/d/utFHCBE33SJCzF)) - Style Editor update:
+**[[0.51b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/77a6076e5a7c6788bc66b5b8f8d0e664a888b782)] - 2018-02-10** ([offline version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) is [here](https://yadi.sk/d/utFHCBE33SJCzF)) - Style Editor update:
 * Stroke-width, stroke-dasharray, stroke-linecap for routes/borders
 * Size for burgs/labels
 * Color for cultures
 * Color scheme for heightmap
 * SVG filters
 
-**[0.50b] - 2018-02-06** - Big update:
+**[[0.50b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/9ceb5b2d3adc820b02831bdb3e35b3231650e0aa)] - 2018-02-06** - Big update:
 * Heightmap templates
 * Template Editor
 * New CSS filters
