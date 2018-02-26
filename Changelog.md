@@ -1,8 +1,9 @@
-**Changelog**
+# Changelog
 
 All _notable_ changes to the project should be documented in this file.
 
-**Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd))**
+
+## Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd)):
 
 **[0.52b] - 2018-02-26** - Big update:
 * Image to Heightmap Converter
