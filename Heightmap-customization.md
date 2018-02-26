@@ -12,7 +12,7 @@ To start customization click on arrow button to open option, then open _Customiz
 
 Once you are satisfied with the Heightmap, click on "Complete". To minimize the failure risk the button activates only where there are at least some land cells.
 
-*Free Draw brushes*
+### Free Draw brushes
 
 ![](https://i2.wp.com/azgaar.files.wordpress.com/2018/02/freedrawbrushes.png)
 * Brush power - range controls power of brushes below
