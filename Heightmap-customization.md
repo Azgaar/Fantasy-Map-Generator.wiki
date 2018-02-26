@@ -14,7 +14,6 @@ Once you are satisfied with the Heightmap, click on "Complete". To minimize the 
 
 ### Free Draw brushes
 
-![](https://i2.wp.com/azgaar.files.wordpress.com/2018/02/freedrawbrushes.png)
 * Brush power - range controls power of brushes below
 * Elevate (↥) - increase cell height
 * Depress (↧) - decrease cell height
