@@ -2,7 +2,7 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd)):
 
-**[0.53b] - 2018-03-04** - Big update:
+**[0.53b] (not yet deployed) - 2018-03-04**:
 * 'Graph size' option is usable now
 * 'Add River' button (click to auto-add a new River)
 * 'Perspective view' for Heightmap (looks weak, should I try real 3D?)
@@ -13,8 +13,9 @@ All _notable_ changes to the project should be documented in this file.
 * Options randomization
 * New modal windows
 * Web-safe fonts added to default fonts list
+* Save/load buttons are moved to option footer
 
-**[[0.52b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/187961af7c4373567cbb726436281a2bf12393dd)] - 2018-02-26** - Big update:
+**[[0.52b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/187961af7c4373567cbb726436281a2bf12393dd)] - 2018-02-26**:
 * Image to Heightmap Converter
 * Roll back to Heightmap option
 * Rescale Dialog for Heightmap customization (draft)
@@ -30,7 +31,7 @@ All _notable_ changes to the project should be documented in this file.
 * Color scheme for heightmap
 * SVG filters
 
-**[[0.50b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/9ceb5b2d3adc820b02831bdb3e35b3231650e0aa)] - 2018-02-06** - Big update:
+**[[0.50b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/9ceb5b2d3adc820b02831bdb3e35b3231650e0aa)] - 2018-02-06**:
 * Heightmap templates
 * Template Editor
 * New CSS filters
