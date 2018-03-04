@@ -2,6 +2,18 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd)):
 
+**[0.53b] - 2018-03-04** - Big update:
+* 'Graph size' option is usable now
+* 'Add River' button (click to auto-add a new River)
+* 'Perspective view' for Heightmap (looks weak, should I try real 3D?)
+* Heightmap Templates improvement
+* River Editor improvement
+* 'Print Map' button
+* Active zooming (resclale labels on zooming)
+* Options randomization
+* New modal windows
+* Web-safe fonts added to default fonts list
+
 **[[0.52b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/187961af7c4373567cbb726436281a2bf12393dd)] - 2018-02-26** - Big update:
 * Image to Heightmap Converter
 * Roll back to Heightmap option
