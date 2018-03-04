@@ -2,7 +2,7 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd)):
 
-**[0.53b] (not yet deployed) - 2018-03-04**:
+**[0.53b] (not yet deployed) - 2018-03-05**:
 * 'Graph size' option is usable now
 * 'Add River' button (click to auto-add a new River)
 * 'Perspective view' for Heightmap (looks weak, should I try real 3D?)
