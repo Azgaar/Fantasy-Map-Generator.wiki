@@ -2,7 +2,7 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd)):
 
-**[0.53b] (not yet deployed) - 2018-03-07**:
+**[[0.53b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/f217163cee6b662eddc20b7bab75296587008723)] - 2018-03-07**:
 * 'Graph size' option is usable now
 * 'Add River' button (click to auto-add a new River)
 * 'Paint Brushes' window is re-worked, Undo-Redo buttons added
