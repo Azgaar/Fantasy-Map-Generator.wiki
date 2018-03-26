@@ -9,7 +9,7 @@ Map scrolling and zooming:
 * <kbd>←</kbd> - scroll left
 * <kbd>+</kbd> - zoom in
 * <kbd>-</kbd> - zoom out
-* <kbd>F11</kbd> - full screen mode
+* <kbd>Tab</kbd> - toggle full screen mode
 
 Adding elements:
 * <kbd>Shift</kbd> - hold to continue adding elements on click (e.g. burgs and labels)
