@@ -1,4 +1,4 @@
-This page will cover Hotkeys available in _Fantasy Map Generator_
+This page will cover Hotkeys available in _Fantasy Map Generator_. Please note hotkeys works only if map screen is active (click on map to activate) and _no_ dialog boxes (e.g. "Country Editor") are displayed.
 
 ## Hotkeys:
 
