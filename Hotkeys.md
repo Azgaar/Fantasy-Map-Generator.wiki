@@ -11,7 +11,7 @@ Map scrolling and zooming:
 * <kbd>-</kbd> - zoom put
 
 Adding elements:
-* <kbd>Shift</kbd> - hold to add continue adding elements on click (e.g. burgs and labels)
+* <kbd>Shift</kbd> - hold to continue adding elements on click (e.g. burgs and labels)
 
 The result will be displayed in the Console (<kbd>F12</kbd> in Chrome):
 * <kbd>S</kbd> - log states data as a table
