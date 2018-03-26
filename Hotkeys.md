@@ -2,6 +2,9 @@ This page will cover Hotkeys available in _Fantasy Map Generator_
 
 ## Hotkeys:
 
+General:
+* <kbd>N</kbd> - generate new map
+
 Map scrolling and zooming:
 * <kbd>↑</kbd> - scroll up
 * <kbd>→</kbd> - scroll right
