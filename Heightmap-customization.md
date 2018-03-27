@@ -16,7 +16,7 @@ To start customization click on the arrow button to open the Options. Open _Cust
 
 Once you are satisfied with the Heightmap, click on "Complete". To minimize the failure risk the button activates only where there are at least some land cells.
 
-### Free Draw brushes
+## Paint brushes
 
 * Brush height (H; left slider) - slider to control Height value for brushes below
 * Brush radius (R; right slider) - slider to control Radius for non-feature brushes
@@ -38,11 +38,11 @@ Once you are satisfied with the Heightmap, click on "Complete". To minimize the 
 * Smooth (~) - smooth all heights
 * Clear (⌫) - clear the map
 
-### Template Editor
+## Template Editor
 
 Description is not ready. To be updated...
 
 
-### Image Converter
+## Image Converter
 
 Description is not ready. To be updated...
