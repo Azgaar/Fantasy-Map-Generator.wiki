@@ -44,11 +44,10 @@ All _notable_ changes to the project should be documented in this file.
   * Ability to measure curve distances (opisometer)
   * Ability to measure area (planimeter)
 
-* Scale bar (depends on set scales, see above)
+* Scale bar (depends on set scales, auto-rounded and auto-sized)
 * Overlays: hex grid, square grid, wind rose
-* Burgs population is re-calculated after basic generation
-* Active zooming issues are fixed
-* Save editor window position if it is manually dragged
+* Change population calculation logic
+* Remember editors position
 * River rendering method is simplified, now it works much faster
 
 **[[0.53b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/f217163cee6b662eddc20b7bab75296587008723)] - 2018-03-07**:
