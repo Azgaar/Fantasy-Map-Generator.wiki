@@ -1,15 +1,15 @@
 All _notable_ changes to the project should be documented in this file.
 
-## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator/)):
+## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
-**[[0.55b]()] - 2018-03-30**:
+**[[0.55b](https://azgaar.github.io/Fantasy-Map-Generator)] - 2018-03-30**:
 * Demo version is moved to azgaar.github.io
 * Default map resolution is set to full-screen
 * 'About' tab in Options with project description and links
 * 'Share' buttons in 'About' tab
 * 'The version is obsolete' message to display on gist version
 
-**[[0.54b]()] - 2018-03-30**:
+**[[0.54b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/70ab7efaa966b91670d218cc3659c865ff900bbc)] - 2018-03-30**:
 * Countries editor. Main features:
   * Unified countries list showing country name, color, capital, cells number, burgs number, area and population
   * Sorting support for unified list
