@@ -11,7 +11,7 @@ Project goal is a procedurally generated map for my *Medieval Dynasty* simulator
 
 ### Links:
 
-* [Demo version](http://bl.ocks.org/Azgaar/raw/b845ce22ea68090d43a4ecfb914f51bd)
+* [Demo version](https://azgaar.github.io/Fantasy-Map-Generator)
 * [Changelog](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Changelog)
 * [Issues page](https://github.com/Azgaar/Fantasy-Map-Generator/issues)
 * [Blog](https://azgaar.wordpress.com)
