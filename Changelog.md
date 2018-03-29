@@ -11,20 +11,19 @@ All _notable_ changes to the project should be documented in this file.
 
 **[[0.54b]()] - 2018-03-30**:
 * Countries editor. Main features:
-
-** Unified countries list showing country name, color, capital, cells number, burgs number, area and population
-** Sorting support for unified list
-** Total line and a separate line for neutral cells
-** Ability to edit country name, capital name and color
-** Ability to change country population
-** Ability to re-generate countries based on either manually set or random power values
-** Ability to 'paint' a country, at's allowed to apply or cancel changes
-** Ability to proclaim new country
-** Ability to remove country or all countries at once
-** Highlight country name or capital on hover
-** Ability to zoom in to capital on icon click
-** Ability to save countries-related data as a .csv file
-** List all burgs within countries as a separate "Burgs editor" (see below) 
+* * Unified countries list showing country name, color, capital, cells number, burgs number, area and population
+* * Sorting support for unified list
+* * Total line and a separate line for neutral cells
+* * Ability to edit country name, capital name and color
+* * Ability to change country population
+* * Ability to re-generate countries based on either manually set or random power values
+* * Ability to 'paint' a country, at's allowed to apply or cancel changes
+* * Ability to proclaim new country
+* * Ability to remove country or all countries at once
+* * Highlight country name or capital on hover
+* * Ability to zoom in to capital on icon click
+* * Ability to save countries-related data as a .csv file
+* * List all burgs within countries as a separate "Burgs editor" (see below) 
 
 * Burgs editor. Main features:
 
