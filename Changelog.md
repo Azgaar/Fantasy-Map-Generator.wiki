@@ -11,6 +11,7 @@ All _notable_ changes to the project should be documented in this file.
 
 **[[0.54b]()] - 2018-03-30**:
 * Countries editor. Main features:
+
 ** Unified countries list showing country name, color, capital, cells number, burgs number, area and population
 ** Sorting support for unified list
 ** Total line and a separate line for neutral cells
@@ -26,6 +27,7 @@ All _notable_ changes to the project should be documented in this file.
 ** List all burgs within countries as a separate "Burgs editor" (see below) 
 
 * Burgs editor. Main features:
+
 ** Unified list showing all burgs within a country with burgs name, culture and population
 ** Sorting support for unified list
 ** Ability to edit a burg name or regenerate names for all listed burgs
@@ -34,6 +36,7 @@ All _notable_ changes to the project should be documented in this file.
 ** Ability to add new burg
 
 * Scale editor. Main features:
+
 ** Ability to set a map scale (distance in one pixel)
 ** Ability to select a distance unit, default one is kilometer
 ** Ability to select an area unit, default one is square kilometer
