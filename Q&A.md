@@ -3,6 +3,9 @@ Here I want to answer the most common questions Fantasy Map Generator users may 
 ### I have issues with Generator, what should I do?
 First, please try to reproduce the issue on your own. If it's reproducible, please log [an issue](https://github.com/Azgaar/Fantasy-Map-Generator/issues). A lot of issues are caused by browsers, please also try to use another browser (I recommend Chrome)
 
+### Why there are so many bugs?
+It's just a beta-version, I'm going to fix all major bugs on release. Also I'm not a real programmer and almost all Generator is coded in a naive way. So the code is messy and uneasy to debug. Professional help is highly appreciated
+
 ### Can I export a created map?
 Sure, there are 3 available options: 
 * Save as .map: file can be lately loaded to Generator
@@ -20,6 +23,9 @@ No, but I consider create a desktop application using Electron. But it's not a p
 
 ### What about non-English localization?
 Localization is not planned, there is not too much text and I almost sure everyone can use the Generator even without English proficiency
+
+### You've mentioned a _Medieval Dynasty_ simulator. What is it?
+It's my meta-project. Generally a CK2-style genealogical system with embedded genetics, more like a wedding / dynasty breeding simulator (see the [screenshot](https://i2.wp.com/azgaar.files.wordpress.com/2018/02/screenshot-2018-2-9-dynasty-v0-11.png)). It's on pre-alpha, so Demo is not available. 
 
 ### How can I help to improve the Generator?
 Just use it, log defects and raise enchantments (please use the [issues](https://github.com/Azgaar/Fantasy-Map-Generator/issues) page for both cases). Share the Generator link within your community, post on FB, Twitter etc. A professional help from developers is highly appreciated. It would be also great to get a correction list from an native speaker, my English is poor and know it (you may start a correction right from this page).
