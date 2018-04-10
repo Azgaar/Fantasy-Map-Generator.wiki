@@ -2,8 +2,8 @@
 
 * _draw_ heightmap from scratch
 * apply existing _heightmap template_
-* create new template
-* convert image into a heightmap.
+* create new _heightmap template_
+* _convert_ image into a heightmap.
 
  I would recommend to set up a template or convert image as a first step and then use _free draw_ tools to fine tune a Heightmap.
 
