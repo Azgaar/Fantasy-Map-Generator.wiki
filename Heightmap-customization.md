@@ -7,7 +7,7 @@
 
  I would recommend to set up a template or convert image as a first step and then use _free draw_ tools to fine tune a Heightmap.
 
-To start customization click on the arrow button to open the Options. Open _Customize_ tab and click on _Heightmap_. Click on "Clear all" button to remove the existing map and generate a new Voronoi diagram or "Roll back" just to degrade a completed map (even a loaded one) to a heightmap. 
+To start customization click on the arrow button to open the Options. Open _Customize_ tab and click on _Heightmap_. Click on <kbd>Clear all</kbd> button to remove the existing map and generate a new Voronoi diagram or "Roll back" just to degrade a completed map (even a loaded one) to a heightmap. 
 
 * To _draw_ a map click on the "Paint Brushes" button
 * To apply or edit template click on "Template Editor" 
