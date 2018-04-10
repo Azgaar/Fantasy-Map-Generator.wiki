@@ -1,0 +1,1 @@
+Here I want to answer the most common questions Fantasy Map Generator users may have. Please feel free to edit
