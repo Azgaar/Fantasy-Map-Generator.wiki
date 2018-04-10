@@ -18,6 +18,9 @@ Open the generator, click on "Load" and select a .map file. No desktop applicati
 ### How to launch Generator offline?
 See [Working offline](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) wiki-page
 
+### I've made so many changes and not I want to edit the heightmap. Is it possible?
+No, the general rule states "finalize a Heightmap as a first step". You may roll the map back to a heightmap, but in this case you'll loose all changes made to labels, burgs etc.
+
 ### Is there a desktop version?
 No, but I consider create a desktop application using Electron. But it's not a priority task
 
