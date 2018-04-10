@@ -34,4 +34,4 @@ Just use it, log defects and raise enchantments (please use the [issues](https:/
 No, I don't. Please read the previous answer to find the ways how you can help
 
 ### How can I contact you directly?
-Please (send me email)[mailto:maxganiev@yandex.ru]
+Please [send me email](mailto:maxganiev@yandex.ru)
