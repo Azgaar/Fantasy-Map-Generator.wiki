@@ -2,7 +2,10 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
-**[[0.55b](https://azgaar.github.io/Fantasy-Map-Generator)] - 2018-03-30**:
+**[[0.56b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.56-beta.zip)] - 2018-05-05**:
+*TO DE UPDATED*
+
+**[[0.55b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.55-beta.zip)] - 2018-03-30**:
 * Demo version is moved to azgaar.github.io
 * Default map resolution is set to full-screen
 * 'About' tab in Options with project description and links
