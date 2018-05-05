@@ -102,3 +102,6 @@ All _notable_ changes to the project should be documented in this file.
 * Save map
 * Load map
 * Graph size option
+
+**[[0.1b](https://gist.github.com/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/581c7172035ed41f0bcf2403943e6a1852683c6d)] - 2017-03-20:
+* First published version
