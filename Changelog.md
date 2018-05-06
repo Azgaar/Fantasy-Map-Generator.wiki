@@ -2,7 +2,7 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
-**[[0.56b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.56-beta.zip)] - 2018-05-05**:
+**[[0.56b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.56-beta.zip)] - 2018-05-06**:
 * Performance improvement
 * Route editor
 * Countries and River editors fixes
