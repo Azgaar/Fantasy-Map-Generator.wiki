@@ -1,4 +1,4 @@
-This page will cover Hotkeys available in _Fantasy Map Generator_. Please note hotkeys works only if map screen is active (click on map to activate)
+This page will cover Hotkeys available in _Fantasy Map Generator_. Please note hotkeys work only if map screen is active (click on map to activate)
 
 ## Hotkeys:
 
