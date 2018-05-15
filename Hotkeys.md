@@ -18,7 +18,7 @@ Adding elements:
 * <kbd>Shift</kbd> - hold to continue adding elements on click (e.g. burgs and labels)
 
 The result will be displayed in the Console (<kbd>F12</kbd> in Chrome):
-* <kbd>S</kbd> - log states data as a table
+* <kbd>S</kbd> - log countries data as a table
 * <kbd>B</kbd> - log burgs data as a table
 * <kbd>C</kbd> - log cells data
 * <kbd>Space</kbd> - log cell (on mouse point) data as a table
