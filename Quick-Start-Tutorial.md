@@ -72,6 +72,8 @@ Afterwards you have of a series of tools, that add some levels of complexity. We
 
 Finally, there are three special tools: an _If_ that allows you to change the height establishing conditions; another that softens all height changes, and another that changes randomly all the altitudes.
 
+For additional info see a [dedicated wiki-page](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Heightmap-customization).
+
 ### Template Editor
 Definitively this is a very advanced edition. It allows you to modify the height templates above-mentioned (Volcano, Island, etc.), so that the new map is generated following these instructions. We will not explain that here in this lite tutorial.
 
