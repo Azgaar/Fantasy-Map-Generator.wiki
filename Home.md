@@ -10,7 +10,7 @@ _Fantasy Map Generator_  is an online tool which produces a [procedurally genera
 Project goal is a procedurally generated map for my *Medieval Dynasty* simulator. Map should be interactive, scalable, fast and plausible. There should be enough space to place at least 500 burgs within 7 countries. The imagined land area is about 1 million km<sup>2</sup>.
 
 ### Links:
-
+* [Quick Start Tutorial](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Quick-Start-Tutorial)
 * [Demo version](https://azgaar.github.io/Fantasy-Map-Generator)
 * [Changelog](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Changelog)
 * [Issues page](https://github.com/Azgaar/Fantasy-Map-Generator/issues)
