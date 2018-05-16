@@ -96,7 +96,7 @@ Finally, we can change the unit of measure, the distance by each pixel of the ma
 ## Export the map
 At the bottom of the menu there are the options _New Map_, _Save Map_ and _Load Map_.
 
-You can save the map in the formats _png_ and __svg__. I recommend the last because it weighs less and has a much better quality. It’s a vector format, so it can be losslessly rescaled to any size. To manipulate _svg_ you can use the program _Inkscape_, that is completely free.
+You can save the map in the formats _png_ and __svg__. I recommend the last because it weighs less and has a much better quality. It’s a vector format, so it can be losslessly rescaled to any size. To manipulate _svg_ you can use the program _[Inkscape](https://inkscape.org)_, that is completely free.
 
 If you want to go back to edit the map in the future, you can save it in the _map_ format. This way, you can go back to the page, load your _map_ file and continue editing.
 
