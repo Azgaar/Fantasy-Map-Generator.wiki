@@ -4,7 +4,7 @@ This page will cover Hotkeys available in _Fantasy Map Generator_. Please note h
 
 General:
 * <kbd>F2</kbd> - generate new map
-* <kbd>Esc</kbd> - close all dialogs / editors
+* <kbd>Esc</kbd> - close all dialog / editor windows
 
 Map scrolling and zooming:
 * <kbd>↑</kbd> - scroll up
