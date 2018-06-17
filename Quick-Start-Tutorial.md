@@ -56,7 +56,7 @@ The options that you have in this menu are the following:
 
 * _Ocean layers_: choosing more layers makes the ocean to have more visual levels of depth.
 
-The options below works immediately after change and controls general options:
+The options below works immediately after change and controls general parameters:
 
 * _PNG resolution_: set relative size of the downloaded .png image (screenshot). Big size is very detailed but can be slow on loading and opening
 
