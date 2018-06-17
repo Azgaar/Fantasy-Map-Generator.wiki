@@ -58,7 +58,7 @@ The options that you have in this menu are the following:
 
 * _Coast outline layers_: choosing more layers makes the ocean to have more levels of depth
 
-![Screenshot_3](https://i0.wp.com/azgaar.files.wordpress.com/2018/05/quick_start_3.png)
+![Screenshot_3](https://i0.wp.com/azgaar.files.wordpress.com/2018/06/quick_start_3_v2.png)
 
 ## Customize
 This is, of far, the part where can have more work. It is not that difficult, but requires dedication. In the first part of the menu, under the title _Customize_, there are three submenus: _Heightmap_, _Countries_ and _Scale_.
