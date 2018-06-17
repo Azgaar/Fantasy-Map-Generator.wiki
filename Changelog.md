@@ -2,6 +2,12 @@ All _notable_ changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
+**[[0.57b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.57-beta.zip)] - 2018-06-17**:
+* Unified burg editor
+* Relief icons editor
+* New Options
+* Bug fixes
+
 **[[0.56b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.56-beta.zip)] - 2018-05-06**:
 * Performance improvement
 * Route editor
