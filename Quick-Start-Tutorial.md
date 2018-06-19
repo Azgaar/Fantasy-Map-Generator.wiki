@@ -110,6 +110,10 @@ Almost every parameter is editable. In the inferior part of the menu we have the
 
 Something to take into account is that we can download a list of all countries and related data as a _.csv_ file. The file can be opened in _MS Excel_ or even _Notepad_, you can edit it and then load to a generator to fetch a data.
 
+One more hidden jewel is a Burgs Editor, that is getting opened on clicking on "circled bullet" icon (⦿) for any country. From this screen you can easily edit burg names, re-assign capital, change population and so on.
+
+![Screenshot_10](https://i0.wp.com/azgaar.files.wordpress.com/2018/06/quick_start_10.png)
+
 ### Scale
 Finally, we can change the unit of measure, the distance by each pixel of the map (2 miles by pixel, for example), the population density and the degree of urbanization of the countries.
 
