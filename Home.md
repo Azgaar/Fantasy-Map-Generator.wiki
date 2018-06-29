@@ -16,6 +16,7 @@ Project goal is a procedurally generated map for my *Medieval Dynasty* simulator
 * [Issues page](https://github.com/Azgaar/Fantasy-Map-Generator/issues)
 * [Blog](https://azgaar.wordpress.com)
 * [Development board](https://trello.com/b/7x832DG4/fantasy-map-generator)
+* [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/)
 * [My email](mailto:maxganiev@yandex.ru)
 
 ## Use cases
