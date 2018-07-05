@@ -54,7 +54,7 @@ The options that you have in this menu are the following:
 
 * _Swampiness_: the higher the value, greater the number of marshes
 
-* _Ocean layers_: choosing more layers makes the ocean to have more visual levels of depth.
+* _Ocean layers_: choosing more layers makes the ocean to have more visual levels of depth. See the [.gif](https://i0.wp.com/azgaar.files.wordpress.com/2018/07/coast_outline_types.gif)
 
 The options below works immediately after change and controls general parameters:
 
