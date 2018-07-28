@@ -1,4 +1,4 @@
-All _notable_ changes to the project should be documented in this file.
+Notable changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
@@ -7,7 +7,8 @@ All _notable_ changes to the project should be documented in this file.
 * Namesbase editor
 * Reworked lakes
 * Options preservation
-* Non-island maps
+* New filters
+* Non-island maps (wip)
 * Bug fixes
 
 **[[0.57b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.57-beta.zip)] - 2018-06-17**:
