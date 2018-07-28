@@ -40,5 +40,8 @@ A professional help from coders / UI designers is also highly appreciated. It wo
 ### Do you accept donations?
 No, I don't. Please read the previous answer to find the ways how you can help.
 
+### Is there a place where I can discuss the Generator, share created maps and so on?
+Yes, we have a dedicated [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/).
+
 ### How can I contact you directly?
 Please [send me email](mailto:maxganiev@yandex.ru)
