@@ -2,7 +2,7 @@ Notable changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
-**[[0.58b]] - 2018-07-28**:
+**[[0.58b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.58-beta.zip)] - 2018-07-28**:
 * Cultures editor
 * Namesbase editor
 * Reworked lakes
