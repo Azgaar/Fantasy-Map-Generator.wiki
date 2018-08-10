@@ -7,6 +7,12 @@ General:
 * <kbd>O</kbd> - toggle options
 * <kbd>Esc</kbd> - close all dialogs
 
+Save / load map:
+* <kbd>P</kbd> - save as PNG image
+* <kbd>S</kbd> - save as SVG image
+* <kbd>M</kbd> - save as MAP file
+* <kbd>L</kbd> - load MAP file
+
 Map scrolling and zooming:
 * <kbd>↑</kbd> - scroll up
 * <kbd>→</kbd> - scroll right
