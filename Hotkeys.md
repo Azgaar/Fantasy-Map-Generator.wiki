@@ -31,7 +31,7 @@ Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Y</kbd> - redo an action
 
 The result will be displayed in the Console (<kbd>F12</kbd> in Chrome):
-* <kbd>S</kbd> - log countries data as a table
+* <kbd>C</kbd> - log countries data as a table
 * <kbd>B</kbd> - log burgs data as a table
-* <kbd>C</kbd> - log cells data
+* <kbd>`</kbd> - log cells data
 * <kbd>Space</kbd> - log cell (on mouse point) data as a table
