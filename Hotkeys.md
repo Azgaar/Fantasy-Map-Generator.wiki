@@ -14,6 +14,8 @@ Map scrolling and zooming:
 * <kbd>←</kbd> - scroll left
 * <kbd>+</kbd> - zoom in
 * <kbd>-</kbd> - zoom out
+* <kbd>0</kbd> - reset zoom
+* <kbd>1</kbd> - <kbd>9</kbd> - set zoom
 
 Adding elements:
 * <kbd>Shift</kbd> - hold to continue adding elements on click (e.g. burgs and labels)
