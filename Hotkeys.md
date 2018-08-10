@@ -3,7 +3,7 @@ This page will cover Hotkeys available in _Fantasy Map Generator_. Please note h
 ## Hotkeys:
 
 General:
-* <kbd>Ctrl</kbd> + <kbd>N</kbd> - generate new map
+* <kbd>F6</kbd> - generate new map
 * <kbd>O</kbd> - toggle options
 * <kbd>Esc</kbd> - close all dialogs
 
