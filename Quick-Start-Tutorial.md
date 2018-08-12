@@ -126,11 +126,11 @@ One more hidden jewel is the _Burgs Editor_, that is opened by clicking on the "
 ### Cultures
 This option works the same way as Countries Editor. For each culture we have information on its color, name, number of cells, area and namesbase. To edit a culture placement we can simply drag the displayed _culture center_ circle, but this will not allow any precision. For small changes we can manually re-assign cultures using _paint brush_.
 
-![Screenshot_12](https://i0.wp.com/azgaar.files.wordpress.com/2018/08/quick_start_12.png)
+![Screenshot_11](https://i0.wp.com/azgaar.files.wordpress.com/2018/08/quick_start_11.png)
 
 A namesbase is a thing that makes one culture different from others. Namesbase defines a set of data to be used for a procedural name generation. For example _German_ base contains a list of citynames in real-world Germany and some basic generation rules like preferable name length and generation method. We can also create our own namesbase or edit an existing one.
 
-![Screenshot_11](https://i0.wp.com/azgaar.files.wordpress.com/2018/08/quick_start_11.png)
+![Screenshot_12](https://i0.wp.com/azgaar.files.wordpress.com/2018/08/quick_start_12.png)
 
 ### Scale
 Finally, we can change the unit of measurement, the distance represented by each pixel of the map (2 miles per pixel, for example), the population density and the degree of urbanization of the countries.
