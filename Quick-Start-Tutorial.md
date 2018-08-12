@@ -115,13 +115,13 @@ When we go into this submenu a list with all the countries is displayed. For eac
 
 Almost every parameter is editable. In the lower part of the menu we have the controls that allow us to do many changes, which are outside of the scope of this tutorial.
 
-![Screenshot_7](https://i0.wp.com/azgaar.files.wordpress.com/2018/05/quick_start_7.png)
+![Screenshot_7](https://i0.wp.com/azgaar.files.wordpress.com/2018/05/quick_start_7_v2.png)
 
 Something to take into account is that we can download a list of all countries and related data as a _.csv_ file. The file can be opened in MS Excel or even Notepad, and then you can edit it and then load to a generator to fetch data.
 
 One more hidden jewel is the _Burgs Editor_, that is opened by clicking on the "circled bullet" icon (⦿) for any country. From this screen you can easily edit burg names, re-assign the capital, change population and so on.
 
-![Screenshot_10](https://i0.wp.com/azgaar.files.wordpress.com/2018/06/quick_start_10.png)
+![Screenshot_10](https://i0.wp.com/azgaar.files.wordpress.com/2018/06/quick_start_10_v2.png)
 
 ### Cultures
 This option works the same way as Countries Editor. For each culture we have information on its color, name, number of cells, area and namesbase. To edit a culture placement we can simply drag the displayed _culture center_ circle, but this will not allow any precision. For small changes we can manually re-assign cultures using _paint brush_.
