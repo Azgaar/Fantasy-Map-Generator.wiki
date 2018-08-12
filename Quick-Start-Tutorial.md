@@ -71,7 +71,7 @@ The options below work immediately after changing and control general parameters
 
 * _Zoom extent_: map zooming limits, the default minimum zoom is 1, maximum is 20.
 
-![Screenshot_3](https://i0.wp.com/azgaar.files.wordpress.com/2018/06/quick_start_3_v2.png)
+![Screenshot_3](https://i2.wp.com/azgaar.files.wordpress.com/2018/08/quick_start_3_v3.png)
 
 ## Customize
 This is, by far, the part that can require more work. It is not that difficult, but requires dedication. In the first part of the menu, under the title _Customize_, there are three submenus: _Heightmap_, _Countries_, and _Scale_.
