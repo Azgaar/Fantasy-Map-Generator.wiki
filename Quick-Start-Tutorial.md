@@ -1,7 +1,6 @@
 # Quick Start Tutorial
 
-_First published in [Bastion Rolero](http://bastionrolero.blogspot.com.by/2018/05/resena-sobre-el-generador-de-mapas-de.html) in Spanish by Roger Trobanoms_
-_Edited by Kenny Considine_
+_First published in [Bastion Rolero](http://bastionrolero.blogspot.com.by/2018/05/resena-sobre-el-generador-de-mapas-de.html) in Spanish by Roger Trobanoms. Edited by Kenny Considine_
 
 When we enter the Fantasy Map Generator, it shows us a random map by default. We can alter the configuration by accessing the menu in the left top, and then generate a map according to this configuration.
 
