@@ -2,6 +2,15 @@ Notable changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
+**[[0.59b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.59-beta.zip)] - 2018-08-28**:
+* Random seed support
+* New heightmap templates
+* Integration with Medieval Fantasy City Generator
+* Relocate Burg option
+* Dialogs style changes, optional transparency
+* Ability to toggle Label groups separately
+* Bug fixes
+
 **[[0.58b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.58-beta.zip)] - 2018-07-28**:
 * Cultures editor
 * Namesbase editor
