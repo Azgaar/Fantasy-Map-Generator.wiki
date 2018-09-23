@@ -16,7 +16,7 @@ Sure, there are 3 available options:
 * Save as .png: save the currently displayed map fragment as a raster image. You can edit the file in any raster graphics editor, e.g. in MS Paint
 
 ### How can I open a saved .map file?
-Open the generator, click on "Load" and select a .map file. Or just drag and drop .map file to the Generator window. No desktop application is required, .map is a internal Fantasy Map Generator file format
+Open the generator, click on "Load" and select a .map file. Or just drag and drop .map file to the Generator window. No desktop application is required, .map is an internal Fantasy Map Generator file format
 
 ### How to launch Generator offline?
 See [Working offline](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) wiki-page. Contact me if you want to use a fresh version offline.
