@@ -38,7 +38,7 @@ We also need a good video-tutorial, please contact me if you have video-blog and
 A professional help from coders / UI designers is also highly appreciated. It would be also great to get a correction list from an native speaker (you may start a correction right from this page).
 
 ### Do you accept donations?
-No, I don't. Please read the previous answer to find the ways how you can help.
+As for now I don't. Please read the previous answer to find the ways how you can help.
 
 ### Is there a place where I can discuss the Generator, share created maps and so on?
 Yes, we have a dedicated [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/).
