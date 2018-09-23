@@ -44,4 +44,4 @@ As for now I don't. Please read the previous answer to find the ways how you can
 Yes, we have a dedicated [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/).
 
 ### How can I contact you directly?
-Please [send me email](mailto:maxganiev@yandex.ru)
+Please [send me email](mailto:maxganiev@yandex.com)
