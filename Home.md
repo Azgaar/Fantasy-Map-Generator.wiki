@@ -1,6 +1,6 @@
-Welcome to the *Fantasy Map Generator* wiki!
+## This wiki is incomplete, please contact me if you can help with editing!
 
-This wiki is incomplete, please apologize for being too lazy.
+Welcome to the *Fantasy Map Generator* wiki!
 
 Here just a general notes, check out the list of pages on the right side.
 
