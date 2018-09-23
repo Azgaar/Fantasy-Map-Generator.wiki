@@ -25,7 +25,7 @@ See [Working offline](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Worki
 No, but I consider create a desktop application using Electron. But it's not a priority task. 
 
 ### What about non-English localization?
-Localization is not planned, there is not too much text and I almost sure everyone can use the Generator even without English proficiency. But you can localize the Generator on your own, I support this initiative and can help with a Russian, Belarusian or Ukrainian translation.
+Localization is not planned, there is not too much text and I almost sure everyone can use the Generator even without English proficiency. But you can localize the Generator on your own, I support this initiative.
 
 ### You've mentioned a Medieval Dynasty simulator. What is it?
 It's my meta-project. A CK2-style genealogical game focused on genetics. Generally wedding / dynasty breeding simulator (see the [screenshot](https://i2.wp.com/azgaar.files.wordpress.com/2018/02/screenshot-2018-2-9-dynasty-v0-11.png)). It's on pre-alpha, so no Demo is available. 
