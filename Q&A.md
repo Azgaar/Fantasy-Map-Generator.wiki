@@ -19,7 +19,7 @@ Sure, there are 3 available options:
 Open the generator, click on "Load" and select a .map file. Or just drag and drop .map file to the Generator window. No desktop application is required, .map is an internal Fantasy Map Generator file format
 
 ### How to launch Generator offline?
-See [Working offline](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) wiki-page. Contact me if you want to use a fresh version offline.
+See [Working offline](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) wiki-page.
 
 ### Is there a desktop version?
 No, but I consider create a desktop application using Electron. But it's not a priority task. 
