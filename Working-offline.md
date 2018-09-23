@@ -1,11 +1,5 @@
-**Fantasy Map Generator** is an online tool, so Internet access is required. But with some changes (removing references to external pages) the Generator can work offline. To run the offline version download one of the archives below, unarchive it and open the _index.html_ file in browser. I recommend to use Google Chrome as there can be issues in other browsers.
+**Fantasy Map Generator** is an web-tool, but it does not mean Internet access is required if your already download the Generator. To download the tool do to [Releases](https://github.com/Azgaar/Fantasy-Map-Generator/releases), select a latest available version and click on _Source code (zip)_. A zip archive with Generator file should be downloaded. Then unzip the file and open the _index.html_ file in browser. I recommend to use Google Chrome or Firefox.
 
-*Download:*
-
-* [Fantasy Map Generator v. 0.51b Demo](https://yadi.sk/d/utFHCBE33SJCzF)
-
-*Limitations:*
+*Known Limitations:*
 
 * Additional Fonts are not available
-
-* Simplified UI with some issues
