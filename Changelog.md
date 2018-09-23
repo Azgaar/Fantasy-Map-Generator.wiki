@@ -5,6 +5,8 @@ Notable changes to the project should be documented in this file.
 **[[0.60b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.60-beta.zip)] - 2018-09-23**:
 * Map Markers
 * Legend Editor (text notes)
+* Curved Labels
+* User-friendly overlay size display (e.g. "50 mi", not just "10")
 * Bug fixes
 
 **[[0.59b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.59-beta.zip)] - 2018-08-28**:
