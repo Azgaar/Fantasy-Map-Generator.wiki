@@ -5,6 +5,7 @@ This page will cover Hotkeys available in _Fantasy Map Generator_. Please note h
 General:
 * <kbd>F7</kbd> - generate new map
 * <kbd>O</kbd> - toggle options
+* <kbd>Delete</kbd> - remove selected element
 * <kbd>Esc</kbd> - close all dialogs
 
 Save / load map:
