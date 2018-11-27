@@ -2,6 +2,15 @@ Notable changes to the project should be documented in this file.
 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
+**[[0.61b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.61-beta.zip)] - 2018-11-18**:
+* New Relief Icons editor
+* Updated Relief Icons
+* UI controls for Relief icons density and size
+* 2 new cultures
+* Remove selected element on "Delete" key press
+* Changed cultures editor behavior
+* Bug fixes
+
 **[[0.60b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.60-beta.zip)] - 2018-09-23**:
 * Map Markers
 * Legend Editor (text notes)
