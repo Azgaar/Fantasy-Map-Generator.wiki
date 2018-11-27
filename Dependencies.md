@@ -1,4 +1,4 @@
-The list of used libraries. Many thanks for their authors:
+The list of used libraries. Many thanks to authors:
 
 * [D3.js v.4](https://d3js.org) by Mike Bostock
 * [jQuery v. 3.1.1](https://code.jquery.com/jquery-3.1.1.min.js) and [jQuery-ui](https://jqueryui.com)
