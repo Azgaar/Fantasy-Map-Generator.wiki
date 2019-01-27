@@ -3,7 +3,7 @@ This page will cover Hotkeys available in _Fantasy Map Generator_. Please note h
 ## Hotkeys:
 
 General:
-* <kbd>F7</kbd> - generate new map
+* <kbd>F7</kbd> or <kbd>Ctrl</kbd> + <kbd>N</kbd> - generate new map
 * <kbd>O</kbd> - toggle options
 * <kbd>Delete</kbd> - remove selected element
 * <kbd>Esc</kbd> - close all dialogs
@@ -35,4 +35,3 @@ The result will be displayed in the Console (<kbd>F12</kbd> in Chrome):
 * <kbd>C</kbd> - log countries data as a table
 * <kbd>B</kbd> - log burgs data as a table
 * <kbd>`</kbd> - log cells data
-* <kbd>Space</kbd> - log cell (on mouse point) data as a table
