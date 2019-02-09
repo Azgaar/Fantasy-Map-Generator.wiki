@@ -1,5 +1,5 @@
-Notable changes to the project should be documented in this file.
-
+Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip it to any folder and open the _index.html_ file in your browser. 
+ 
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
 **[[0.61b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.61-beta.zip)] - 2018-11-18**:
