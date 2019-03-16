@@ -3,7 +3,7 @@ Here I want to answer the most common questions Fantasy Map Generator users may 
 ### I have issues with Generator, what should I do?
 First, please try to reproduce the issue on your own. If it's reproducible, please log [an issue](https://github.com/Azgaar/Fantasy-Map-Generator/issues). A lot of issues are caused by browsers, please also try to use incognito mode and/or another browser. I recommend Chrome as the fastest browser in terms of svg rendering.
 
-### The map zooming performance is poor, how can I improve it?
+### The map performance is poor, how can I improve it?
 
 Performance depends on number of visible elements and visible map area. So the optimization strategies are: 
 * Toggle off all currently unused layers (esp. Relief Icons)
