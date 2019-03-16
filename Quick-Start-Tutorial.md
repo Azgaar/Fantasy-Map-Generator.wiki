@@ -2,6 +2,8 @@
 
 _First published in [Bastion Rolero](http://bastionrolero.blogspot.com.by/2018/05/resena-sobre-el-generador-de-mapas-de.html) in Spanish by Roger Trobanoms. Edited by Kenny Considine_
 
+_This tutorial is a bit outdated, but still is useful for new users._
+
 When we enter the Fantasy Map Generator, it shows us a random map by default. We can alter the configuration by accessing the menu in the left top, and then generate a map according to this configuration.
 
 The menu is divided in different submenus: _Layout_, _Style_, _Options_, _Customize_ and _About_. We will explain them briefly, although we will not go very in depth in this tutorial.
