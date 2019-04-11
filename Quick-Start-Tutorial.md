@@ -1,6 +1,6 @@
 # Quick Start Tutorial
 
-_First published in [Bastion Rolero](http://bastionrolero.blogspot.com.by/2018/05/resena-sobre-el-generador-de-mapas-de.html) in Spanish by Roger Trobanoms. Edited by Kenny Considine_
+_First published in [Bastion Rolero](http://bastionrolero.blogspot.com.by/2018/05/resena-sobre-el-generador-de-mapas-de.html) by Roger Trobanoms. Edited by Kenny Considine_
 
 _This tutorial is outdated, but still is useful for new users._
 
