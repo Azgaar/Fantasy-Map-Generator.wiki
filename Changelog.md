@@ -2,6 +2,19 @@ Notable changes to the project should be documented in this file. To use an old 
  
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
+**[0.7a] (planned) - 2019-04-14**:
+* World size and climate configuration
+* Biomes layer and biomes editor
+* Temperature and precipitation layers
+* Reworked population model (now depends on biome)
+* New states and cultures spread algorithm
+* 15 new cultures
+* Texture layer and ability to link a custom texture
+* Seed history (to open previously generated maps)
+* Optimization (faster generation and smoother edit experience)
+* UI and usability changes
+* Reworked hotkeys
+
 **[[0.61b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.61-beta.zip)] - 2018-11-18**:
 * New Relief Icons editor
 * Updated Relief Icons
