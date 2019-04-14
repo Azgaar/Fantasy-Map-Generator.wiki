@@ -6,9 +6,11 @@ Map is trying to fill the whole screen. If you want to change the map size, open
 ### Performance tips
 The tips below can help if you are facing problems with performance on zooming and dragging:
 
-* Toggle off all currently unused layers (esp. Relief Icons)
+* Toggle off all currently unused layers (especially Relief Icons)
 
 * Open the map in a small (about 960x540) window. The map will be the same, but it will work much faster as rendering area is smaller
+
+* Close all unused tabs and applications (the performance depends on RAM and CPU)
 
 * Do not generate too big maps (use the Cells density = 1)
 
