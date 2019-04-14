@@ -10,7 +10,7 @@ The tips below can help if you are facing problems with performance on zooming a
 
 * Open the map in a small (about 960x540) window. The map will be the same, but it will work much faster as rendering area is smaller
 
-* Do not generate too big maps
+* Do not generate too big maps (use the Cells density = 1)
 
 ### Working offline
 Yo do not need Internet connection to use the tool. You can just download it and then open it in your browser. For the details see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline
