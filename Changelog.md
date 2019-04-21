@@ -2,7 +2,7 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip it to any folder and open the _index.html_ file in your browser. 
  
-**[[0.8b]()] (planned) - 2019-04-21**:
+**[[0.8b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.8b.zip)] - 2019-04-21**:
 * Bug fixes
 * UI improvement
 
