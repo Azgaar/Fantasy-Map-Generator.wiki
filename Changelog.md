@@ -2,7 +2,7 @@ Notable changes to the project should be documented in this file. To use an old 
  
 ## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
 
-**[0.7a] (planned) - 2019-04-14**:
+**[[0.7a](https://github.com/Azgaar/Fantasy-Map-Generator-alpha/archive/v0.7-alpha.zip)] - 2019-04-14**:
 * World size and climate configuration
 * Biomes layer and biomes editor
 * Temperature and precipitation layers
