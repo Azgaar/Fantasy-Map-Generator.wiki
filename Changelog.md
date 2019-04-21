@@ -1,6 +1,10 @@
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip it to any folder and open the _index.html_ file in your browser. 
  
-## Demo version (current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)):
+## The current stable version is available [here](https://azgaar.github.io/Fantasy-Map-Generator):
+
+**[[0.8b]()] (planned) - 2019-04-21**:
+* Bug fixes
+* UI improvement
 
 **[[0.7a](https://github.com/Azgaar/Fantasy-Map-Generator-alpha/archive/v0.7-alpha.zip)] - 2019-04-14**:
 * World size and climate configuration
