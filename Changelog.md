@@ -19,7 +19,7 @@ Notable changes to the project should be documented in this file. To use an old 
 * UI and usability changes
 * Reworked hotkeys
 
-**[[0.61b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.61-beta.zip)] - 2018-11-18**:
+**[[0.61b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/707913f630a79a37e6f2a0c86cf311e929055bdb.zip)] - 2018-11-18**:
 * New Relief Icons editor
 * Updated Relief Icons
 * UI controls for Relief icons density and size
