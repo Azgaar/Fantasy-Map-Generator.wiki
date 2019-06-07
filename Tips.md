@@ -12,7 +12,7 @@ The tips below can help if you are facing problems with performance on zooming a
 
 * Close all unused tabs and applications (the performance depends on RAM and CPU)
 
-* Do not generate too big maps (use the Cells density = 1)
+* Do not generate too big maps (use the Points number = 10K)
 
 ### Working offline
 Yo do not need Internet connection to use the tool. You can just download it and then open it in your browser. For the details see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline
