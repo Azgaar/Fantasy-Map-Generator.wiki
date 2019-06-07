@@ -3,3 +3,4 @@
 *Known Limitations:*
 
 * Additional Fonts are not available
+* Additional Textures are not available
