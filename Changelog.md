@@ -3,8 +3,14 @@
 ### Previous stable version (0.61b) is available [here](https://azgaar.github.io/Fantasy-Map-Generator-old)
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip it to any folder and open the _index.html_ file in your browser. 
+
+**[[0.9b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.9b.zip)] - 2019-06-09**:
+* Relief icons by Arzak Rubin
+* Ability to re-generate Burgs
+* Ability to re-generate States
  
 **[[0.8b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.8b.zip)] - 2019-04-21**:
+* 0.7a changes moved to production
 * Bug fixes
 * UI improvement
 
