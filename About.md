@@ -2,13 +2,9 @@ The _Fantasy Map Generator_ is an Online tool generating interactive and highly 
 
 # Project status
 
-Project in beta and is still under development
+Project is in beta and is still under development.
 
-#Azgaar
-
-@Azgaar is the lead developer and maintainer for the project.
-
-You can find his blog at [_Fantasy Maps for fun and glory_] and progress at his [Trello devboard](https://trello.com/b/7x832DG4/fantasy-map-generator).
+You can track the progress at [Trello devboard](https://trello.com/b/7x832DG4/fantasy-map-generator).
 
 # Community
 
