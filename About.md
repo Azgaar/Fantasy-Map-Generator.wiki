@@ -1,4 +1,4 @@
-The _Fantasy Map Generator_. is an Online tool generating interactive and highly customizable svg maps based on voronoi diagram.
+The _Fantasy Map Generator_ is an Online tool generating interactive and highly customizable svg maps based on Voronoi diagram.
 
 # Project status
 
@@ -6,7 +6,7 @@ Project in beta and is still under development
 
 #Azgaar
 
-@Azgaat is the lead developer and maintainer for the project.
+@Azgaar is the lead developer and maintainer for the project.
 
 You can find his blog at [_Fantasy Maps for fun and glory_] and progress at his [Trello devboard](https://trello.com/b/7x832DG4/fantasy-map-generator).
 
