@@ -1,6 +1,6 @@
 Welcome to the *Fantasy Map Generator* wiki!
 
-**The Wiki is incomplete, please contact me if you can help with editing!**
+**The Wiki is incomplete, please [contact me](mailto:maxganiev@yandex.com) if you can help with editing!**
 
 ## Introduction 
 _Fantasy Map Generator_  is a completely free online tool which produces [procedurally generated](https://en.wikipedia.org/wiki/Procedural_generation) and highly customizable fantasy maps. You can just use auto-generated maps or create your own world from scratch. This project is under development. About once a month I deploy an update with new functions and bug fixes. 
