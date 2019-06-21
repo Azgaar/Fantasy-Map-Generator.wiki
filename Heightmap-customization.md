@@ -7,12 +7,18 @@
 
  I would recommend to set up a template or convert image as a first step and then use _free draw_ tools to fine tune a Heightmap.
 
+![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/Menu.png)
+
+![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/Menuedit.png)
+
 To start customization click on the arrow button to open the Menu. Open the _Tools_ tab and click on <kbd>Heightmap</kbd>.
 Click on:
 * the <kbd>Erase</kbd> button to remove everything except the Heightmap and edit the pure Heightmap.
 * the <kbd>Keep</kbd> button to keep all data assigned to every cell and edit only the landmass without changing the coastline.
 * the <kbd>Risk</kbd> button to keep all data assigned to every cell and edit the whole Heightmap*.
 * the <kbd>Cancel</kbd> button to aboard changing the Heightmap.<br><br>
+
+![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/popup.png)
 
 /*Like the button says the <kbd>Risk</kbd> option is risky and can cause a lot of trouble. Use this option only if you know what you are doing and maybe save before using it.
 
@@ -25,6 +31,8 @@ Click on:
 Once you are satisfied with the Heightmap, click on <kbd>Exit Customization</kbd>. To minimize the failure risk the button activates only where there are at least 200 land cells.
 
 ## Paint brushes
+
+![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/brushes.png)
 
 * Radius (top slider) - slider to control Radius for brushes
 * Power (bottom slider) - slider to control the intensity of brushes
@@ -52,6 +60,8 @@ Description is not ready. To be updated...
 
 
 ## Image Converter
+
+![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/converter.png)
 
 * <kbd>![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/upload.png)</kbd> - Upload image
     * Here you can upload the image you’d like to convert into a Heightmap.
