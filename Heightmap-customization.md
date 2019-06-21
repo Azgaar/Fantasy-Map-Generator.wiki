@@ -20,7 +20,7 @@ Click on:
 
 ![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/popup.png)
 
-/*Like the button says the <kbd>Risk</kbd> option is risky and can cause a lot of trouble. Use this option only if you know what you are doing and maybe save before using it.
+\* Like the button says the <kbd>Risk</kbd> option is risky and can cause a lot of trouble. Use this option only if you know what you are doing and maybe save before using it.
 
 * To _draw_ a map click on <kbd>Paint Brushes</kbd>
 * To apply or edit template click on <kbd>Template Editor</kbd>
