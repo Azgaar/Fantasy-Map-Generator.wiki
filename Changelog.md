@@ -4,6 +4,16 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip it to any folder and open the _index.html_ file in your browser. 
 
+**1.0 - to be defined**:
+* Religions Layer and Religions Editor*
+* Full state names (state types)*
+* State relations (diplomacy)*
+* Hatching fill type*
+* Legend boxes*
+* World Configurer presets*
+* Multi-lined labels*
+* Improved state labels placement*
+
 **[[0.9b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.9b.zip)] - 2019-06-09**:
 * Relief icons by Arzak Rubin
 * Ability to re-generate Burgs
