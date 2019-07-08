@@ -1,5 +1,7 @@
 # Quick Start Tutorial
 
+_The tutorial is actual for the version 0.9b_
+
 ![FMG Loading Screen](https://azgaar.files.wordpress.com/2019/06/1.-fmg-loading-screen.png)
 
 ## Introduction
