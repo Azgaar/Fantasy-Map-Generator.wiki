@@ -4,3 +4,5 @@
 
 * Additional Fonts are not available
 * Additional Textures are not available
+
+You can also try an **Electron desktop application** - download [an archive](https://github.com/Azgaar/Fantasy-Map-Generator/releases) for your architecture, unzip and run the _Azgaar's Fantasy Map Generator.exe_.
