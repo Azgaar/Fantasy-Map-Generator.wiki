@@ -1,80 +1,79 @@
 # Quick Start Tutorial
 
-_The tutorial is actual for the version 0.9b_
+_The tutorial is for version 0.9b_
 
 ![FMG Loading Screen](https://azgaar.files.wordpress.com/2019/06/1.-fmg-loading-screen.png)
 
 ## Introduction
-_Fantasy Map Generator_ is a tool that creates highly customizable fantasy worlds for you. It runs in a browser and does not require any software installation. It’s free and you can use created maps for any purposes including commercial. You can even download the Generator and then run in a browser without Internet connection available.
+_Fantasy Map Generator_ is a tool that creates highly customizable fantasy worlds for you. It runs in a browser and does not require any software installation. It’s free and you can use created maps for any purposes including commercial ones. You can even download the Generator and then run in a browser without Internet connection available.
 
-The tool generates a new fantasy map on opening. The map is auto-generated, but it doesn’t mean that you cannot control the generation. To open the controls click on the arrow button at the top left corner on the screen or press Tab. You can either change the generation parameters and generate a new map, or edit the current map. You can also create a new map from scratch using paint brushes.
+The tool generates a new fantasy map on opening. The map is auto-generated, but it doesn’t mean that you cannot control the generation. To open the controls click on the arrow button at the top left corner on the screen or press <kbd>Tab</kbd>. You can either change the generation parameters and generate a new map, or edit the current map. You can also create a new map from scratch using paint brushes.
 
 ![Menu button](https://azgaar.files.wordpress.com/2019/06/2.-menu-button.png)
 
 ## Moving around
-The map is getting generated in a default zoom so that all the map area is displayed on the screen. Double click on the map to zoom into the clicked area. Double click again to zoom into even more. The maximum zoom level is 20x by default, but it can be changed in the options. To zoom out hold <kbd>Shift</kbd> and double click. Use dragging to move around the enlarged area.  
+The map is generated fully zoomed out. Double click on the map to zoom into the clicked area. Double click again to zoom in even more. The maximum zoom level is 20x by default, but it can be changed in the options. To zoom out hold <kbd>Shift</kbd> and double click. Click and drag to move around the enlarged area.  
 
 The same operations can be performed using keyboard. Press <kbd>+</kbd> to zoom in, <kbd>-</kbd> to zoom out. Use <kbd>1</kbd>-<kbd>9</kbd> number keys to set an exact zoom level. Press <kbd>0</kbd> to reset zoom to default. Use arrows keys to move around.
 
 ## Map layers
-By default the map shows the world’s political situation, but it’s not the only available preset. Open the first tab of the menu – _Style_ – to change the preset. _Preset_ is a set of different map layers being toggled on. There are 5 presets available for selection: political map, cultural map, heightmap, biomes map and the pure landmass view. You can either select one of the presets or use buttons below to display or hide a particular label.
+By default the map shows the world’s political situation, but it’s not the only available preset. Open the first tab of the menu – _Style_ – to change the preset. _Preset_ is a bunch of sets of different map layers to use. There are 5 presets available for selection: political map, cultural map, heightmap, biomes map and the pure landmass view. You can either select one of the presets or use buttons below to display or hide a particular label.
 
 ![Map presets and layers](https://azgaar.files.wordpress.com/2019/06/3.-map-presets-and-layers.png)
 
 
 To make it simple each of the layers has a hotkey assigned. Hover mouse over the layer button to see a tooltip showing what the button does and which key is assigned to it. Check [the Hotkeys]( https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Hotkeys) wiki-page to get a full list of shortcuts.
 
-Some layers are sort of a background and may not be visible if upper layer is toggled on. You can drag the layer button to change the layers order. 
+Some layers may not be visible if a higher layer is toggled on. You can drag the layer button to change the layer's order.
 
 ## Styling and filters
-There are cases when you may want to see multiple background layers simultaneously. The only way you can do it is to make the upper layer partially transparent. Choose the required layer from the _Select element_ drop-down list and change the opacity slider. 
+There are cases when you may want to see multiple full layers simultaneously. The only way you can do it is to make the upper layer partially transparent. Choose the required layer from the _Select element_ drop-down list and change the opacity slider. Note that this may not work if clipping is enabled.
 
-The same approach is used for styling all the map elements. For example if you want to change the color of state borders, select _Borders_ element and click on color box to set a new color. Here you can also change the borders stroke width, its style and apply a visual filter. Different map elements have different styling controls. 
+The same approach is used for styling all the map elements. For example if you want to change the color of state borders, select _Borders_ element and click on the color box to set a new color. Here you can also change the border's stroke width, its style and apply a visual filter. Different map elements have different styling controls.
 
 ![Styling borders](https://azgaar.files.wordpress.com/2019/06/4.-styling-borders.png)
 
-Using the section below the styling drop-down you can apply a filter to the whole map. 
-
+Using the section below the styling drop-down you can apply a filter to the whole layer.
 
 ## Performance tips
-Some users report performance issues on map dragging and zooming. There are number of tips that will allow you to avoid problems with performance. 
-* Toggle off unnecessary layers. Please especially take care of the _Relief Icons_ layer –  it’s the most resource-demanding one.
-* If you have a wide screen, open the Generator in a separate browser window, make it _much_ smaller (about 900 x 560 pixels) and re-generate the map. Then zoom in to see the map in details. It will reduce the rending area and improve the performance drastically. 
+Some users report performance issues on map dragging and zooming. These are number of tips that will allow you to avoid problems with performance.
+* Toggle off unnecessary layers. Especially take care of the _Relief Icons_ layer – it’s the most resource-demanding one.
+* If you have a wide screen, open the Generator in a separate browser window, make it _much_ smaller (about 900 x 560 pixels) and re-generate the map. Then zoom in to see the map in detail. It will reduce the rending area and improve the performance drastically.
 * Generate maps with _Points number_ = 10K. Points number highly affects performance. 
 * Toggle off map and element filters.
 * Close all irrelevant browser tabs and applications.
-* Use the top-edge browser. As for now the best performance is observed in _Chrome_.  _Firefox_ is also pretty fast, but there are some minor UI issues specific to this browser.
+* Use the top-edge browser. As for now the best performance is observed in _Chrome_. _Firefox_ is also pretty fast, but there are some minor UI issues specific to this browser.
 
 ## Saving the map
-If you like the current map you will probably want to save it for a later use. There are 3 saving options:
-* _Save as .map_. It is an internal file format that stores all the map data including your manual changes. It can be them loaded directly into the Generator and used to proceed with the map creation. I highly recommend saving the map you are working on at least every 30 minutes. The generator is still in beta and critical error with data loss or even browser crash may happen. 
-* _Save as .png_. It makes a screenshot of the currently displayed map fragment. Just an image and nothing more. The png resolution can be set in the _Options_ tab. By default it is 5x of the map size. Saved file can be opened and edited in any image editor.
-* _Save as .svg_. It is a vector image that can be rescaled to any size without quality loss. The Generator naturally renders maps in svg, so there is no conversion and hence saving as svg is better than saving as png. To just open and view a saved file I recommend using your browser, not a vector images editor. To edit the file you need special software – the most common are _Inkscape_ (free) and _Illustrator_ (proprietary).
+If you like the current map you will probably want to save it for later use. There are 3 saving options:
+* _Save as .map_. It is an internal file format that stores all the map data including your manual changes. It can later be loaded directly into the Generator and used to proceed with the map creation. It is highly recommend to save the map you are working on at least every 30 minutes. The generator is still in beta and a critical error with data loss or even a browser crash may happen.
+* _Save as .png_. It makes a screenshot of the currently displayed map fragment. Just an image and nothing more. The png resolution can be set in the _Options_ tab. By default it is 5x of the map size. The file can be opened and edited in any image editor.
+* _Save as .svg_. It is a vector image that can be rescaled to any size without quality loss. The Generator naturally renders maps in svg, so there is no conversion and hence saving as svg is faster than saving as png. To just open and view a saved file it is recommended to use your browser, not a vector images editor. To edit the file you need special software – the most common are _Inkscape_ (free) and _Illustrator_ (proprietary).
 
 ![Saving options](https://azgaar.files.wordpress.com/2019/06/5.-saving-options.png)
 
-Please note all these 3 options use popups for saving. So please allow browser to show popups for the site and ensure they are not blocked by _adBlocker_. Please don’t worry, there is no ad on the site.
+Please note all these 3 options use popups for saving. So please allow browser to show popups for the site and ensure they are not blocked by your _adBlocker_, if you use one. Please don’t worry, there are no ads on the site.
 
 ## Generation and UI settings
-Let’s move to the settings overview. Open the menu and open the _Options_ tab. There are multiple options split into 2 categories: map generation and user interface. Map generation options require a new map generation to be applied. UI options are getting applied immediately on change. 
+Let’s move to the settings overview. Open the menu and open the _Options_ tab. There are multiple options split into 2 categories: map generation and user interface. Map generation options require a new map to be generated. UI options are applied immediately on change.
 
 ![Options](https://azgaar.files.wordpress.com/2019/06/6.-options.png)
 
-* _Map size_: the size of the map canvas. By default the map size is a browser window size, but it can be changed to any value. The button on the right expands the size back to the window size. Please note that size the map was generated with cannot be changed later 
-* _Map seed_: a number defining random values generation. If options and map size are the same, two maps generated with the same seed will be exactly the same. Obviously, map seed cannot store user’s changes, so please don’t use seed number as a save function
-* _Points number_: a number of generated cells. The more points are generated, the more detailed is map. Points number highly affects performance, so the only recommended value is 10K
-* _Map template_: a set of rules applied on heightmap generation. Basically a type of the landmass to be generated: high island, continents, archipelago etc. You can create your own template or change the existing in the _Template Editor_ (part of the _Heightmap Editor_ tools)
-* _Cultures number_: a number of cultures to be generated. Cultures then can be edited via the _Cultures Editor_
-* _States number_: a number of countries to be generated. States then can be edited via the _States Editor_
-* _Size variety_:  defines how much states area should be different. The lower value, the more uniform stare areas are
-* _Growth rate_: defines how far states and cultures will expand into neutral lands on generation. The lower value you have, the more lands will stay politically neutral
-* _Towns number_: a number of towns to be generated. Towns are non-capital settled areas (_burgs_). If there is not enough suitable space to put a requested number of towns, the Generator will place only a limited number of towns
+* _Map size_: the size of the map canvas. By default the map size is the browser window's size, but it can be changed to any value. The button on the right expands the size back to the window size. Please note that the size the map was generated with cannot be changed later.
+* _Map seed_: a number defining random values generation. If options and map size are the same, two maps generated with the same seed will be exactly the same. Obviously, the map seed cannot store user’s changes, so please don’t use the seed number as a save function.
+* _Points number_: the number of generated cells. The more points are generated, the more detailed is map. Points number highly affects performance, so the only recommended value is 10K.
+* _Map template_: the set of rules applied on heightmap generation. Basically a type of the landmass to be generated: high island, continents, archipelago etc. You can create your own template or change the existing in the _Template Editor_ (part of the _Heightmap Editor_ tools).
+* _Cultures number_: the number of cultures to be generated. Cultures then can be edited via the _Cultures Editor_.
+* _States number_: the number of countries/states to be generated. States then can be edited via the _States Editor_.
+* _Size variety_:  defines how much states area should be different. The lower value, the more uniform state areas are.
+* _Growth rate_: defines how far states and cultures will expand into neutral lands on generation. The lower value you have, the more lands will stay politically neutral.
+* _Towns number_: the number of towns to be generated. Towns are non-capital settled areas (_burgs_). If there is not enough suitable space to put a requested number of towns, the Generator will place only a limited number of towns.
 
 User interface options:
 * _Interface size_: size of the control panes
 * _Tooltip size_: size of the tooltips displayed at the bottom of the screen
 * _Transparency_: opacity of the control panes
-* _PNG resolution_: relative size of the png image saved. 1x means the downloaded image will have the same resolution as map size, 2 – 2x larger and so on
+* _PNG resolution_: relative size of the png image saved. 1 means the downloaded image will have the same resolution as map size, 2 – 2x the size and so on.
 * _Zoom extent_: minimal and maximal zoom levels. Click on the button on the right to restore the default values
 There is also the _Reset to defaults_ button. The button cancels all user changes and refreshes the page.
 
@@ -82,36 +81,36 @@ There is also the _Reset to defaults_ button. The button cancels all user change
 Click on _Configure World_ to set up map position on a globe and world climate. Toggle biomes, precipitation or temperature layers on to see how changes affect the world. 
 ![World Configurator](https://azgaar.files.wordpress.com/2019/06/7.-world-configurator.png)
 
-The Globe on the right shows relative position of the map as a brighter area. The position is getting calculated based on two inputs: _equidistance_ and _equator_. The North is always on the top, the West is on the left and so on. Equidistance controls the distance from equator to poles in pixels. Equator is Y coordinate of the line in pixels. It’s easier to understand with an example. Let’s say the map has Y size equals to 1000. The Equator Y is set to 500, so the Equator will lie through the map center. The equidistance is 750 pixels, while the top and bottom edges of the map are distant from the Equator in 500 pixels. It means that the map covers the area between 60°N and 60°S latitudes.
+The Globe on the right shows relative position of the map as a brighter area. The position is calculated based on two inputs: _equidistance_ and _equator_. The North is always on the top, the West is on the left and so on. Equidistance controls the distance from equator to poles in pixels. Equator is the Y coordinate of the line in pixels. It’s easier to understand with an example. Let’s say the map has a Y size equal to 1000. The Equator Y is set to 500, so the Equator will lie through the map center. The equidistance is 750 pixels, while the top and bottom edges of the map are distant from the Equator in 500 pixels. It means that the map covers the area between 60°N and 60°S latitudes.
 
-The map latitude affects the temperature gradient and winds applied to the map. You can change the temperature on Equator and Poles and it will be re-calculated based on map position on a globe. To change winds use the arrows on the right. Please note that wind is also latitude-dependent. 
+The map latitude affects the temperature gradient and winds applied to the map. You can change the temperature on Equator and Poles and it will be re-calculated based on map position on a globe. To change winds use the arrows on the right. Please note that wind is also latitude-dependent.
 
-The _precipitation_ value defines how much vapor can clouds bring and spread across the map. The bigger the precipitation value, the greater number of rivers and fewer deserts you get. With precipitation equals to 0 all the map will be an unlivable desert. 
+The _precipitation_ value defines how much vapor clouds can bring and spread across the map. The bigger the precipitation value, the greater number of rivers and fewer deserts you get. With precipitation equal to 0 the entire map will be an unlivable desert.
 
 ## Heightmap editing
-If you don’t like the heightmap generated automatically, you may edit it or even create a new one from the scratch. Open the _Tools_ tab in the menu and click on _Heightmap_.  Now you need to select an edit mode. All secondary data like rivers, burgs and state depend on the height values, so changing the height manually will break the default generation logic. So the best practice here is to use the _Erase_ mode, create the heightmap you want and let the system to re-generate the secondary data based on a current heightmap. It will remove all the changes made for burgs rivers and so on, but it will guarantee the smooth generation.
+If you don’t like the heightmap generated automatically, you may edit it or even create a new one from the scratch. Open the _Tools_ tab in the menu and click on _Heightmap_. Now you need to select an edit mode. All secondary data like rivers, burgs and state depend on the height values, so changing the height manually will break the default generation logic. The best practice here is to use the _Erase_ mode, create the heightmap you want and let the system to re-generate the secondary data based on a current heightmap. It will remove all the changes made for burgs rivers and so on, but it will guarantee the smooth generation. Please take note that this also erases custom markers.
 
 ![Heightmap Editor](https://azgaar.files.wordpress.com/2019/06/8.-heightmap-editor.png)
 
-If you want to perform just a minor change, you need to select the _Keep_ mode. You won’t be able to change the coastline, but all the data, including manually placed relief icons and rivers, will be kept as is. So it’s more like a visual change without changing the basic data. This mode is also safe.
+If you want to perform just a minor change, select the _Keep_ mode. You won’t be able to change the coastline, but all the data, including manually placed relief icons and rivers, will be kept as is. So it’s more like a visual change without changing the basic data. This mode is also safe.
 
-If you have manually edited data and still need to change the coastline, you may use the _Risk_ mode. As the title says, it’s not safe and can cause some issues. So please use this mode only if you really need. 
+If you have manually edited data and still need to change the coastline, you may use the _Risk_ mode. As the title says, it’s not safe and can cause some issues. So please use this mode only if you really need to.
 
-Heightmap editing process has multiple build-in tools. These tools won’t be covered in this tutorial, just note that they allow you to use brushes to “paint” the map, to edit and apply heightmap template and to convert any image into a heightmap. 
+Heightmap editing process has multiple build-in tools. These tools won’t be covered in this tutorial, just note that they allow you to use brushes to “paint” the map, to edit and apply heightmap template and to convert any image into a heightmap.
 
 ![Paint Brushes](https://azgaar.files.wordpress.com/2019/06/9.-paint-brushes.png)
 
 ## Customization tools
-The Heightmap Editor tools are not the only available ones. From the same _Tools_  tab you can also open Biomes, States, Cultures, Namebase, Burgs and Units editors. All these Editors work in a different way and won’t be covered in this tutorial. 
+The Heightmap Editor tools are not the only available ones. From the same _Tools_  tab you can also open Biomes, States, Cultures, Namebase, Burgs and Units editors. All these Editors work in a different way and won’t be covered in this tutorial.
 
-The same tab contains tools to re-generate map elements. If, for example, you have added and moved some burgs, the burgs won’t be connected with roads anymore. You can click on initiate routes regeneration to get them connected. You can also re-calculate State Labels positions, relief icons, population, rivers, burgs and states. 
+The same tab contains tools to re-generate map elements. If, for example, you have added and moved some burgs, the burgs won’t be connected with roads anymore. You can click on initiate routes regeneration to get them connected. You can also re-calculate State Labels positions, relief icons, population, rivers, burgs and states.
 
-The next _Tools_ section allows adding elements like burgs, labels, rivers, routes and markers. Select the tool and then click on the map to add an object. Hold <kbd>Shift</kbd> and click multiple times to get several objects added.
+The next _Tools_ section allows adding elements like burgs, labels, rivers, routes and markers. Select the tool and then click on the map to add an object. Hold <kbd>Shift</kbd> and click multiple times to add several objects.
 
-The last section, which in collapsed by default, provides some info about the hovered map cell. 
+The last section, which is collapsed by default, provides some info about the map cell your cursor is over.
 
 ## Editing map elements (labels, rivers, roads etc.)
-Individual map elements such as rivers, routes, relief icons, labels, burgs and labels can be edited on mouse click. The editor screen that is getting opened is different for each element and it’s also out of this tutorial coverage.
+Individual map elements such as rivers, routes, relief icons, labels, burgs and labels can be edited on mouse click. The editor screen that is opened is different for each element and it’s also out of this tutorial's coverage.
  
 ![Label Editor](https://azgaar.files.wordpress.com/2019/06/10.-label-editor.png)
 
