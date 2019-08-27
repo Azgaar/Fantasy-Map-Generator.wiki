@@ -4,8 +4,6 @@ _How to edit labels:_
 
 * Selected label become draggable
 
-* Most changes are class-depending, use the first button to change or declare new class 
+* Style changes are group-depending, use the first button to change or declare a new label group
 
-* Label text and rotation changes are getting applied to individual labels only
-
-* To add new labels open "Customize" tab in Options, click on "Label" and tap the map to add a label
+* To add new labels open "Tools" tab in Options, click on "Label" and tap the map to add a label
