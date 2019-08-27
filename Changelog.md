@@ -4,15 +4,22 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip it to any folder and open the _index.html_ file in your browser. 
 
-**1.0 - to be defined**:
+**1.0 - to be released soon**:
+* Provinces and Provinces Editor
 * Religions Layer and Religions Editor
 * Full state names (state types)
-* State relations (diplomacy)
-* Hatching fill type
-* Legend boxes
-* World Configurer presets
 * Multi-lined labels
+* State relations (diplomacy)
+* Custom layers (zones)
+* Places of interest (auto-added markers)
+* New color picker and hatching fill
+* Legend boxes
+* World Configurator presets
 * Improved state labels placement
+* Relief icons sets
+* Fogging
+* Custom layer presets
+* Custom biomes
 
 **[[0.9b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.9b.zip)] - 2019-06-09**:
 * Relief icons by Arzak Rubin
