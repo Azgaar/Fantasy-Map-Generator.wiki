@@ -3,20 +3,20 @@ Welcome to the *Fantasy Map Generator* wiki!
 **The Wiki is incomplete, please [contact me](mailto:maxganiev@yandex.com) if you can help with editing!**
 
 ## Introduction 
-_Fantasy Map Generator_  is a completely free online tool which produces [procedurally generated](https://en.wikipedia.org/wiki/Procedural_generation) and highly customizable fantasy maps. You can just use auto-generated maps or create your own world from scratch. This project is under development. About once a month I deploy an update with new functions and bug fixes. 
+_Fantasy Map Generator_ (FMG) is a free online tool which produces [procedurally generated](https://en.wikipedia.org/wiki/Procedural_generation) and highly customizable fantasy maps. You can just use auto-generated maps or create your own world from scratch. 
+
+The project is under active development. Join our [Reddit community](https://www.reddit.com/r/FantasyMapGenerator) and [Discord server](https://discordapp.com/invite/X7E84HU) for the latest updates.
 
 ### Links:
 * [Quick Start Tutorial](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Quick-Start-Tutorial)
 * [Shortcuts](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Hotkeys)
-* [Demo version](https://azgaar.github.io/Fantasy-Map-Generator)
+* [Current Generator version](https://azgaar.github.io/Fantasy-Map-Generator)
 * [Changelog](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Changelog)
 * [Issues page](https://github.com/Azgaar/Fantasy-Map-Generator/issues)
 * [Blog](https://azgaar.wordpress.com)
 * [Development board](https://trello.com/b/7x832DG4/fantasy-map-generator)
-* [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/)
-* [My email](mailto:maxganiev@yandex.ru)
 
-## What can I do with generator?
+## What can I do with Generator?
 
 * *Exploration* - click on the _New map!_ button to get a random map. Open the _Style_ settings (press <kbd>Tab</kbd>) and select a desired layers preset. Zoom in and explore the generated world
 
