@@ -35,6 +35,12 @@ Generator is a web-based tool, but can be run offline it previously downloaded. 
 ### Is there a desktop version?
 Kind of. Modern technologies allows to turn any web-application into a desktop application using Electron. The Generator is not designed for a desktop, so there can be some minor issues. To get a desktop application download [an archive](https://github.com/Azgaar/Fantasy-Map-Generator/releases) for your architecture, unzip and run the _Azgaar's Fantasy Map Generator.exe_.
 
+### Which browsers are supported?
+The Generator should work in any modern browser, but actually it is developed using the latest version of the Google Chrome. I also try to support the latest Mozilla Firefox version. Outdated browsers like Internet Explorer or Opera are not supported.
+
+### Can I use the Generator on mobiles?
+You can, but I doubt you will enjoy it. The Generator GUI is not suitable for mobiles and performance is not good enough. So generally I have to say that mobile devices are not supported.
+
 ### What about non-English localization?
 Localization is not planned, there is not too much text and I almost sure everyone can use the Generator without English proficiency. But you can localize the Generator on your own, I support this initiative.
 
