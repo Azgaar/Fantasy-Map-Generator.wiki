@@ -56,22 +56,25 @@ Let’s move to the settings overview. Open the Menu and click on the _Options_ 
 
 ![Options](https://cdn.discordapp.com/attachments/587406457725779968/615924109318029322/v1_5.png)
 
-* _Map size_: the size of the map canvas. By default the map size is the browser window's size, but it can be changed to any value. The button on the right expands the size back to the window size. Please note that the size the map was generated with cannot be changed later.
-* _Map seed_: a number defining random values generation. If options and map size are the same, two maps generated with the same seed will be exactly the same. Obviously, the map seed cannot store user’s changes, so please don’t use the seed number as a save function.
-* _Points number_: the number of generated cells. The more points are generated, the more detailed is map. Points number highly affects performance, so the only recommended value is 10K.
-* _Map template_: the set of rules applied on heightmap generation. Basically a type of the landmass to be generated: high island, continents, archipelago etc. You can create your own template or change the existing in the _Template Editor_ (part of the _Heightmap Editor_ tools).
-* _Cultures number_: the number of cultures to be generated. Cultures then can be edited via the _Cultures Editor_.
-* _States number_: the number of countries/states to be generated. States then can be edited via the _States Editor_.
+* _Map size_: the size of the map canvas. By default the map size is the browser window's size, but it can be changed to any value. The button on the right expands the size back to the window size. Please note that there is no way to change the map size after the generation.
+* _Map seed_: a number defining random values generation. If options and map size are the same, two maps generated with the same seed will be exactly the same. Obviously, the map seed cannot store user’s changes, so please don’t use the seed number as a save function. The small button next to the seed allows to browse through generated seeds and restore previous maps. 
+* _Points number_: the number of generated points and cells. The more points are generated, the more detailed is map. Points number highly affects performance, so the only recommended value is 10K.
+* _Map template_: the set of rules to be applied on heightmap generation. Basically a type of the landmass: high island, continents, archipelago etc. You can create your own template or change the existing in the _Template Editor_ (part of the _Heightmap Editor_ tools).
+* _Cultures number_: the number of cultures to be generated. Cultures can be edited via the _Cultures Editor_.
+* _States number_: the number of countries/states to be generated. States can be edited via the _States Editor_.
+* _Provinces number_: the percentage of burgs that will form their own province. Provinces are sub-units of states and  can be edited via the _Provinces Editor_.
 * _Size variety_:  defines how much states area should be different. The lower value, the more uniform state areas are.
 * _Growth rate_: defines how far states and cultures will expand into neutral lands on generation. The lower value you have, the more lands will stay politically neutral.
 * _Towns number_: the number of towns to be generated. Towns are non-capital settled areas (_burgs_). If there is not enough suitable space to put a requested number of towns, the Generator will place only a limited number of towns.
+* _Religions number_: the number of religions to be generated. Controls only the number of organized religions cults as in any case each culture will have its own traditional (folk) religion. Religions can be edited via the _Religions Editor_.
 
 User interface options:
-* _Interface size_: size of the control panes
-* _Tooltip size_: size of the tooltips displayed at the bottom of the screen
-* _Transparency_: opacity of the control panes
-* _PNG resolution_: relative size of the png image saved. 1 means the downloaded image will have the same resolution as map size, 2 – 2x the size and so on.
-* _Zoom extent_: minimal and maximal zoom levels. Click on the button on the right to restore the default values
+* _Interface size_: size of the control panes. It the GUI size is too small, please check out browser's zoom level (<kbd>Ctrl +</kbd>, <kbd>Ctrl -</kbd>).
+* _Tooltip size_: size of the tooltips displayed at the bottom of the screen.
+* _Transparency_: opacity of the control panes.
+* _PNG resolution_: relative size of the png image saved. 1 means the downloaded image will have the same resolution as map size, 2 – 2x the size and so on. PNG resolution highly affects saving performance.
+* _Zoom extent_: minimal and maximal zoom levels. Click on the button on the right to restore the default values.
+
 There is also the _Reset to defaults_ button. The button cancels all user changes and refreshes the page.
 
 ## Climate configuration
