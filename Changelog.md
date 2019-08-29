@@ -20,6 +20,7 @@ Notable changes to the project should be documented in this file. To use an old 
 * Fogging
 * Custom layer presets
 * Custom biomes
+* State, province and burg COAs
 
 **[[0.9b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.9b.zip)] - 2019-06-09**:
 * Relief icons by Arzak Rubin
