@@ -33,7 +33,7 @@ You can do it using any text editor. But please note that without clear understa
 Generator is a web-based tool, but can be run offline it previously downloaded. To download the tool do to [Releases](https://github.com/Azgaar/Fantasy-Map-Generator/releases), select the latest available version and click on _Source code (zip)_. Then unzip the downloaded archive and open the _index.html_ file in browser. I recommend to use Google Chrome or Firefox. Please note that some functions like additional Fonts are not available offline. You can also try an Electron desktop application - download an archive for your architecture, unzip it and run the _Azgaar's Fantasy Map Generator.exe_.
 
 ### Is there a desktop version?
-Kind of. Modern technologies allows to turn any web-application into a desktop application using Electron. The Generator is not designed for a desktop, so there can be some minor issues. To get a desktop application download [an archive](https://github.com/Azgaar/Fantasy-Map-Generator/releases) for your architecture, unzip and run the _Azgaar's Fantasy Map Generator.exe_.
+Modern technologies allows to turn any web-application into a desktop application using Electron. The Generator UI is not designed for a desktop, so there can be some minor issues. To get a desktop application download [an archive](https://github.com/Azgaar/Fantasy-Map-Generator/releases) for your architecture, unzip and run the executable file.
 
 ### Which browsers are supported?
 The Generator should work in any modern browser, but actually it is developed using the latest version of the Google Chrome. I also try to support the latest Mozilla Firefox version. Outdated browsers like Internet Explorer or Opera are not supported.
