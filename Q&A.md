@@ -16,9 +16,6 @@ The performance mainly depends on number of visible elements and visible map are
 ### My previously saved map is not working properly. What should I do?
 If there is no version conflict, please [raise a defect](https://github.com/Azgaar/Fantasy-Map-Generator/issues/new). If your map is obsolete, you may either use an [appropriate version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Changelog) of the Generator or re-create a map in a current version. The tool is under development and version conflicts are inevitable.
 
-### Why there are so many bugs?
-It's just a beta-version, I'm going to fix all critical bugs on release. Also I'm not a professional programmer, so the code is a bit messy. Professional help is highly appreciated.
-
 ### Can I export a created map?
 Sure, there are 3 available options: 
 * Save as .map: file can be lately loaded to Generator
