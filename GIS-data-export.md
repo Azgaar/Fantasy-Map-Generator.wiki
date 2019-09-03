@@ -21,6 +21,8 @@ Download and installation instructions can be found [here](https://qgis.org). Th
 * https://www.youtube.com/watch?v=ltsKFhYQy_4
 * https://www.youtube.com/watch?v=kCnNWyl9qSE
 
+You are not, of course, limited to only QGIS. Data exported can also be used in other GIS tools, such as [GRASS](https://grass.osgeo.org/), [ArcGIS](https://www.arcgis.com) and others.
+
 # Loading into QGIS
 Fantasy Map Generator allows to export some data in GIS-compatible format. 
 
