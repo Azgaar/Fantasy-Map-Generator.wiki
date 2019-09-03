@@ -13,10 +13,10 @@ What GIS does not do is creating a map, it's made to deal with the real world, i
 # Quantum GIS
 QGIS is a free multi-platform tool for GIS work. It can load, edit and print maps in high quality as well as export the results for interactive online maps. In essence, if you ever thought that having Google Maps for your fantasy world would be incredible cool, this is how you do it.
 
-Download and installation instructions can be found [here](https://qgis.org). There are also many videos and online instructions on QGIS, such as:
+Download and installation instructions can be found [here](https://qgis.org). There are also many videos and online instructions on QGIS:
 
-https://freegistutorial.com/qgis-tutorial-beginners/
-https://www.qgistutorials.com/en/
-https://www.youtube.com/watch?v=kCnNWyl9qSE
-https://www.youtube.com/watch?v=ltsKFhYQy_4
-https://www.youtube.com/watch?v=kCnNWyl9qSE
+* https://freegistutorial.com/qgis-tutorial-beginners/
+* https://www.qgistutorials.com/en/
+* https://www.youtube.com/watch?v=kCnNWyl9qSE
+* https://www.youtube.com/watch?v=ltsKFhYQy_4
+* https://www.youtube.com/watch?v=kCnNWyl9qSE
