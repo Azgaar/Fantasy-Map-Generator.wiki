@@ -72,11 +72,11 @@ Tools:
 * <kbd>Shift</kbd> + <kbd>U</kbd> - edit Units
 * <kbd>Shift</kbd> + <kbd>O</kbd> - edit Notes
 
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>B</kbd> - click to add Burg
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>L</kbd> - click to add Label
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>V</kbd> - click to add River
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>R</kbd> - click to add Route
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>M</kbd> - click to add Marker
+* <kbd>Shift</kbd> + <kbd>G</kbd> - click to add Burg
+* <kbd>Shift</kbd> + <kbd>A</kbd> - click to add Label
+* <kbd>Shift</kbd> + <kbd>I</kbd> - click to add River
+* <kbd>Shift</kbd> + <kbd>E</kbd> - click to add Route
+* <kbd>Shift</kbd> + <kbd>K</kbd> - click to add Marker
 
 Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Z</kbd> - undo an action
