@@ -59,13 +59,24 @@ Toggle map layers:
 * <kbd>-</kbd> - toggle Scale bar
 
 Tools:
-* <kbd>Ctrl</kbd> + <kbd>P</kbd> - Edit Heightmap
-* <kbd>Ctrl</kbd> + <kbd>S</kbd> - Edit Biomes
-* <kbd>Ctrl</kbd> + <kbd>M</kbd> - Edit States
-* <kbd>Ctrl</kbd> + <kbd>L</kbd> - Edit Provinces
-* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Diplomacy
-* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Diplomacy
-* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Diplomacy
+* <kbd>Ctrl</kbd> + <kbd>H</kbd> - Edit Heightmap
+* <kbd>Ctrl</kbd> + <kbd>B</kbd> - Edit Biomes
+* <kbd>Ctrl</kbd> + <kbd>S</kbd> - Edit States
+* <kbd>Ctrl</kbd> + <kbd>P</kbd> - Edit Provinces
+* <kbd>Ctrl</kbd> + <kbd>D</kbd> - Edit Diplomacy
+* <kbd>Ctrl</kbd> + <kbd>C</kbd> - Edit Cultures
+* <kbd>Ctrl</kbd> + <kbd>N</kbd> - Edit Namesbase
+* <kbd>Ctrl</kbd> + <kbd>Z</kbd> - Edit Zones
+* <kbd>Ctrl</kbd> + <kbd>R</kbd> - Edit Religions
+* <kbd>Ctrl</kbd> + <kbd>T</kbd> - Edit Burgs
+* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Units
+* <kbd>Ctrl</kbd> + <kbd>O</kbd> - Edit Notes
+
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>B</kbd> - Click to add Burg
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>L</kbd> - Click to add Label
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>V</kbd> - Click to add River
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>R</kbd> - Click to add Route
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>M</kbd> - Click to add Marker
 
 Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Z</kbd> - undo an action
