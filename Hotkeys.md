@@ -59,24 +59,24 @@ Toggle map layers:
 * <kbd>-</kbd> - toggle Scale bar
 
 Tools:
-* <kbd>Ctrl</kbd> + <kbd>H</kbd> - Edit Heightmap
-* <kbd>Ctrl</kbd> + <kbd>B</kbd> - Edit Biomes
-* <kbd>Ctrl</kbd> + <kbd>S</kbd> - Edit States
-* <kbd>Ctrl</kbd> + <kbd>P</kbd> - Edit Provinces
-* <kbd>Ctrl</kbd> + <kbd>D</kbd> - Edit Diplomacy
-* <kbd>Ctrl</kbd> + <kbd>C</kbd> - Edit Cultures
-* <kbd>Ctrl</kbd> + <kbd>N</kbd> - Edit Namesbase
-* <kbd>Ctrl</kbd> + <kbd>Z</kbd> - Edit Zones
-* <kbd>Ctrl</kbd> + <kbd>R</kbd> - Edit Religions
-* <kbd>Ctrl</kbd> + <kbd>T</kbd> - Edit Burgs
-* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Units
-* <kbd>Ctrl</kbd> + <kbd>O</kbd> - Edit Notes
+* <kbd>Ctrl</kbd> + <kbd>H</kbd> - edit Heightmap
+* <kbd>Ctrl</kbd> + <kbd>B</kbd> - edit Biomes
+* <kbd>Ctrl</kbd> + <kbd>S</kbd> - edit States
+* <kbd>Ctrl</kbd> + <kbd>P</kbd> - edit Provinces
+* <kbd>Ctrl</kbd> + <kbd>D</kbd> - edit Diplomacy
+* <kbd>Ctrl</kbd> + <kbd>C</kbd> - edit Cultures
+* <kbd>Ctrl</kbd> + <kbd>N</kbd> - edit Namesbase
+* <kbd>Ctrl</kbd> + <kbd>Z</kbd> - edit Zones
+* <kbd>Ctrl</kbd> + <kbd>R</kbd> - edit Religions
+* <kbd>Ctrl</kbd> + <kbd>T</kbd> - edit Burgs
+* <kbd>Ctrl</kbd> + <kbd>U</kbd> - edit Units
+* <kbd>Ctrl</kbd> + <kbd>O</kbd> - edit Notes
 
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>B</kbd> - Click to add Burg
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>L</kbd> - Click to add Label
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>V</kbd> - Click to add River
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>R</kbd> - Click to add Route
-* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>M</kbd> - Click to add Marker
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>B</kbd> - click to add Burg
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>L</kbd> - click to add Label
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>V</kbd> - click to add River
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>R</kbd> - click to add Route
+* <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>M</kbd> - click to add Marker
 
 Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Z</kbd> - undo an action
