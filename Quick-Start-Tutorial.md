@@ -51,7 +51,7 @@ If you like the current map you probably want to save it for a later use. There 
 
 ![Saving options](https://media.discordapp.net/attachments/587406457725779968/620225213682024452/saving_options.png)
 
-Please note all these 3 options use popups for saving. So please allow browser to show popups for the site and ensure they are not blocked by your _adBlocker_, if you use one. Please don’t worry, there are no ads on the site. The file is getting saved to the browser's default Downloads folder. Press <kbd>Ctrl</kbd> + <kbd>J</kbd> to open the browser's downloads journal (in Chrome and Firefox).
+Please note file saving uses popups, so please allow browser to show popups for the site and ensure they are not blocked by your _adBlocker_, if you use one. Please don’t worry, there are no ads on the site. The file is getting saved to the browser's default Downloads folder. Press <kbd>Ctrl</kbd> + <kbd>J</kbd> to open the browser's downloads journal (in Chrome and Firefox).
 
 ## Generation and UI settings
 Let’s move to the settings overview. Open the Menu and click on the _Options_ tab. There are multiple options split into 2 categories. Map generation options require a new map to be applied. Generator settings are getting applied immediately on change.
