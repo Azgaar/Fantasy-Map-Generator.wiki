@@ -58,6 +58,15 @@ Toggle map layers:
 * <kbd>=</kbd> - toggle Rulers
 * <kbd>-</kbd> - toggle Scale bar
 
+Tools:
+* <kbd>Ctrl</kbd> + <kbd>P</kbd> - Edit Heightmap
+* <kbd>Ctrl</kbd> + <kbd>S</kbd> - Edit Biomes
+* <kbd>Ctrl</kbd> + <kbd>M</kbd> - Edit States
+* <kbd>Ctrl</kbd> + <kbd>L</kbd> - Edit Provinces
+* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Diplomacy
+* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Diplomacy
+* <kbd>Ctrl</kbd> + <kbd>U</kbd> - Edit Diplomacy
+
 Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Z</kbd> - undo an action
 * <kbd>Ctrl</kbd> + <kbd>Y</kbd> - redo an action
