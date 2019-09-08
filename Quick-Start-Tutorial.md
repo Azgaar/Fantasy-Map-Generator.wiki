@@ -49,7 +49,7 @@ If you like the current map you probably want to save it for a later use. There 
 * _Save as .json_. It allows to export map data in format used in GIS software.
 * _Save to storage_. Allows to save the map to the browser storage. Then it can be loaded as a fully-functional map. Press <kbd>F6</kbd> for a quick save and <kbd>F9</kbd> for a quick load.
 
-![Saving options](https://azgaar.files.wordpress.com/2019/06/5.-saving-options.png)
+![Saving options](https://media.discordapp.net/attachments/587406457725779968/620225213682024452/saving_options.png)
 
 Please note all these 3 options use popups for saving. So please allow browser to show popups for the site and ensure they are not blocked by your _adBlocker_, if you use one. Please don’t worry, there are no ads on the site. The file is getting saved to the browser's default Downloads folder. Press <kbd>Ctrl</kbd> + <kbd>J</kbd> to open the browser's downloads journal (in Chrome and Firefox).
 
