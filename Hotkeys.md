@@ -59,18 +59,18 @@ Toggle map layers:
 * <kbd>-</kbd> - toggle Scale bar
 
 Tools:
-* <kbd>Ctrl</kbd> + <kbd>H</kbd> - edit Heightmap
-* <kbd>Ctrl</kbd> + <kbd>B</kbd> - edit Biomes
-* <kbd>Ctrl</kbd> + <kbd>S</kbd> - edit States
-* <kbd>Ctrl</kbd> + <kbd>P</kbd> - edit Provinces
-* <kbd>Ctrl</kbd> + <kbd>D</kbd> - edit Diplomacy
-* <kbd>Ctrl</kbd> + <kbd>C</kbd> - edit Cultures
-* <kbd>Ctrl</kbd> + <kbd>N</kbd> - edit Namesbase
-* <kbd>Ctrl</kbd> + <kbd>Z</kbd> - edit Zones
-* <kbd>Ctrl</kbd> + <kbd>R</kbd> - edit Religions
-* <kbd>Ctrl</kbd> + <kbd>T</kbd> - edit Burgs
-* <kbd>Ctrl</kbd> + <kbd>U</kbd> - edit Units
-* <kbd>Ctrl</kbd> + <kbd>O</kbd> - edit Notes
+* <kbd>Shift</kbd> + <kbd>H</kbd> - edit Heightmap
+* <kbd>Shift</kbd> + <kbd>B</kbd> - edit Biomes
+* <kbd>Shift</kbd> + <kbd>S</kbd> - edit States
+* <kbd>Shift</kbd> + <kbd>P</kbd> - edit Provinces
+* <kbd>Shift</kbd> + <kbd>D</kbd> - edit Diplomacy
+* <kbd>Shift</kbd> + <kbd>C</kbd> - edit Cultures
+* <kbd>Shift</kbd> + <kbd>N</kbd> - edit Namesbase
+* <kbd>Shift</kbd> + <kbd>Z</kbd> - edit Zones
+* <kbd>Shift</kbd> + <kbd>R</kbd> - edit Religions
+* <kbd>Shift</kbd> + <kbd>T</kbd> - edit Burgs
+* <kbd>Shift</kbd> + <kbd>U</kbd> - edit Units
+* <kbd>Shift</kbd> + <kbd>O</kbd> - edit Notes
 
 * <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>B</kbd> - click to add Burg
 * <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>L</kbd> - click to add Label
