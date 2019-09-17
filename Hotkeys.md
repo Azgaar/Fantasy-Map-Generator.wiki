@@ -3,6 +3,7 @@ This page covers Hotkeys available in _Fantasy Map Generator_. Please note hotke
 ## Hotkeys:
 
 General:
+* <kbd>F1</kbd> - show info
 * <kbd>F2</kbd> - generate new map
 * <kbd>Tab</kbd> - toggle options pane
 * <kbd>Esc</kbd> - close all edit screens
