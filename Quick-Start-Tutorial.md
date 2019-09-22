@@ -1,4 +1,4 @@
-_The tutorial is for version 1.0_
+_The tutorial is for version 1.0 [a bit outdated in terms of Style settings]_
 
 ![FMG Loading Screen](https://cdn.discordapp.com/attachments/587406457725779968/615924093736452184/v1_1.png)
 
