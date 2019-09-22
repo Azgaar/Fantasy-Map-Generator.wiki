@@ -3,9 +3,9 @@ Welcome to the *Fantasy Map Generator* wiki!
 **The Wiki is incomplete, please [contact me](mailto:maxganiev@yandex.com) if you can help with editing!**
 
 ## Introduction 
-_Fantasy Map Generator_ (FMG) is a free online tool which produces [procedurally generated](https://en.wikipedia.org/wiki/Procedural_generation) and highly customizable fantasy maps. You can just use auto-generated maps or create your own world from scratch. 
+_Fantasy Map Generator_ (FMG) is a free online tool which produces [procedurally generated](https://en.wikipedia.org/wiki/Procedural_generation) and highly customizable fantasy maps. You can use auto-generated maps or create your own world from scratch. 
 
-The project is under active development. Join our [Reddit community](https://www.reddit.com/r/FantasyMapGenerator) and [Discord server](https://discordapp.com/invite/X7E84HU) for the latest updates.
+The project is under active development. Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit forum](https://www.reddit.com/r/FantasyMapGenerator) for the latest updates and to get help from the community.
 
 ### Links:
 * [Quick Start Tutorial](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Quick-Start-Tutorial)
