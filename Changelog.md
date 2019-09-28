@@ -1,6 +1,20 @@
 #### The current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator). Version 0.61b is available [here](https://azgaar.github.io/Fantasy-Map-Generator-old)
 
-Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip all files to any folder and open the _index.html_ file in browser Chrome or Firefox. 
+Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
+
+**[[1.1](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.1.zip)] - 2019-09-28**:
+* Color picker enhancement
+* Religions Editor enhancement
+* Map loading from URL
+* Map quick save and quick load
+* Data export in geojson format
+* Error handling
+* Religions tree
+* Provinces, states and burgs graphs
+* Culture presets
+* Lake Editor
+* Coastline Editor
+* New Lake groups (types)
 
 **[[1.0](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.0.zip)] - 2019-08-31**:
 * Provinces and Provinces Editor
