@@ -30,7 +30,7 @@ The same approach is used for styling all map elements. For example if you want 
 
 ![Styling borders](https://cdn.discordapp.com/attachments/587406457725779968/629674202240122890/style.png)
 
-The _Toggle filters_ section below allows to apply a color filter to the whole map.
+The _Toggle global filters_ section below allows to apply a color filter to the whole map.
 
 ## Performance tips
 Some users report performance issues on map dragging and zooming. These are number of tips that will allow you to avoid problems with performance.
