@@ -1,6 +1,6 @@
 _The tutorial is for version 1.1_
 
-![FMG Loading Screen](https://cdn.discordapp.com/attachments/587406457725779968/615924093736452184/v1_1.png)
+![FMG Loading Screen](https://cdn.discordapp.com/attachments/587406457725779968/629674550791110656/loading.png)
 
 ## Introduction
 _Fantasy Map Generator_ is a tool that creates highly customizable fantasy worlds for you. It runs in a browser and does not require any software installation. It’s free and you can use created maps for any purposes including commercial. You can also download a desktop version and run in without Internet connection available.
