@@ -13,7 +13,7 @@ The performance mainly depends on number of visible elements and visible map are
 * Use the top-edge browser (updated Chrome of Firefox).
 
 ### Who owns the maps created?
-You. The Generator is licensed under [https://github.com/Azgaar/Fantasy-Map-Generator/blob/master/LICENSE](MIT license) and derivative works such as maps are free of charge. You can sell them or make them available for free. 
+You. The Generator is licensed under [MIT license](https://github.com/Azgaar/Fantasy-Map-Generator/blob/master/LICENSE) and derivative works such as maps are free of charge. You can sell them or make them available for free.
 
 ### My saved map is not working properly. What should I do?
 If there is no version conflict, please [raise a defect](https://github.com/Azgaar/Fantasy-Map-Generator/issues/new). If your map is _obsolete_ and it's clearly stated on load, you may either use an [appropriate version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Changelog) of the Generator or re-create a map in a current version. There is no way to update it. The tool is under development and version conflicts are inevitable.
