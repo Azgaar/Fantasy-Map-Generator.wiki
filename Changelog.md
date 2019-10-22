@@ -2,6 +2,10 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
 
+**[[1.2](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.2.zip)] - 2019-10-23**:
+* 3d scene
+* Globe view
+
 **[[1.1](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.1.zip)] - 2019-09-28**:
 * Color picker enhancement
 * Religions Editor enhancement
