@@ -5,6 +5,10 @@ Notable changes to the project should be documented in this file. To use an old 
 **[[1.2](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.2.zip)] - 2019-10-23**:
 * 3d scene
 * Globe view
+* Save as JPEG
+* Physical layer preset
+* Diplomacy Editor enhancements
+* Bug fixes
 
 **[[1.1](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.1.zip)] - 2019-09-28**:
 * Color picker enhancement
