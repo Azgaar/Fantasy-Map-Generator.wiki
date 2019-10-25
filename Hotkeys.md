@@ -16,8 +16,10 @@ Save / load map:
 * <kbd>F6</kbd> - quick save
 * <kbd>F9</kbd> - quick load
 * <kbd>Ctrl</kbd> + <kbd>P</kbd> - save as .png image
+* <kbd>Ctrl</kbd> + <kbd>J</kbd> - save as .jpeg image
 * <kbd>Ctrl</kbd> + <kbd>S</kbd> - save as .svg image
 * <kbd>Ctrl</kbd> + <kbd>M</kbd> - save as .map file
+* <kbd>Ctrl</kbd> + <kbd>G</kbd> - save .geojson data
 * <kbd>Ctrl</kbd> + <kbd>L</kbd> - load .map file from the system
 * <kbd>Ctrl</kbd> + <kbd>U</kbd> - load .map file from URL
 
@@ -70,14 +72,14 @@ Tools:
 * <kbd>Shift</kbd> + <kbd>Z</kbd> - edit Zones
 * <kbd>Shift</kbd> + <kbd>R</kbd> - edit Religions
 * <kbd>Shift</kbd> + <kbd>T</kbd> - edit Burgs
-* <kbd>Shift</kbd> + <kbd>U</kbd> - edit Units
+* <kbd>Shift</kbd> + <kbd>Q</kbd> - edit Units
 * <kbd>Shift</kbd> + <kbd>O</kbd> - edit Notes
 
-* <kbd>Shift</kbd> + <kbd>G</kbd> - click to add Burg
-* <kbd>Shift</kbd> + <kbd>A</kbd> - click to add Label
-* <kbd>Shift</kbd> + <kbd>I</kbd> - click to add River
-* <kbd>Shift</kbd> + <kbd>E</kbd> - click to add Route
-* <kbd>Shift</kbd> + <kbd>K</kbd> - click to add Marker
+* <kbd>Shift</kbd> + <kbd>1</kbd> - click to add Burg
+* <kbd>Shift</kbd> + <kbd>2</kbd> - click to add Label
+* <kbd>Shift</kbd> + <kbd>3</kbd> - click to add River
+* <kbd>Shift</kbd> + <kbd>4</kbd> - click to add Route
+* <kbd>Shift</kbd> + <kbd>5</kbd> - click to add Marker
 
 Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Z</kbd> - undo an action
