@@ -84,8 +84,7 @@ Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Y</kbd> - redo an action
 
 Display data in console (<kbd>F12</kbd> to open console):
-* <kbd>Meta key</kbd> + <kbd>`</kbd> - log cells data
-* <kbd>Meta key</kbd> + <kbd>B</kbd> - log burgs data
-* <kbd>Meta key</kbd> + <kbd>S</kbd> - log states data
-* <kbd>Meta key</kbd> + <kbd>C</kbd> - log cultures data
-* <kbd>Meta key</kbd> + <kbd>F</kbd> - log features data
+* <kbd>Alt</kbd> + <kbd>B</kbd> - log burgs data
+* <kbd>Alt</kbd> + <kbd>S</kbd> - log states data
+* <kbd>Alt</kbd> + <kbd>C</kbd> - log cultures data
+* <kbd>Alt</kbd> + <kbd>F</kbd> - log features data
