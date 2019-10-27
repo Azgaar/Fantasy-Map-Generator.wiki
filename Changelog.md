@@ -8,6 +8,7 @@ Notable changes to the project should be documented in this file. To use an old 
 * Save as JPEG
 * Physical layer preset
 * Diplomacy Editor enhancements
+* Rivers Overview
 * Bug fixes
 
 **[[1.1](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.1.zip)] - 2019-09-28**:
