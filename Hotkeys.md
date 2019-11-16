@@ -38,13 +38,13 @@ Toggle map layers:
 * <kbd>F</kbd> - toggle Relief icons layer
 * <kbd>C</kbd> - toggle Cultures layer
 * <kbd>S</kbd> - toggle States layer
-* <kbd>N</kbd> - toggle Provinces layer
+* <kbd>P</kbd> - toggle Provinces layer
 * <kbd>Z</kbd> - toggle Zones layer
 * <kbd>D</kbd> - toggle Borders layer
 * <kbd>R</kbd> - toggle Religions layer
 * <kbd>U</kbd> - toggle Routes layer
 * <kbd>T</kbd> - toggle Temperature layer
-* <kbd>P</kbd> - toggle Population layer
+* <kbd>N</kbd> - toggle Population layer
 * <kbd>A</kbd> - toggle Precipitation layer
 * <kbd>L</kbd> - toggle Labels layer
 * <kbd>I</kbd> - toggle Icons layer
