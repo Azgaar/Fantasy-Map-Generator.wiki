@@ -58,7 +58,7 @@ Once you are satisfied with the Heightmap, click on <kbd>Exit Customization</kbd
 
 ## Template Editor
 
-Description is not ready. To be updated...
+Please see [template editor](../Heightmap-template-editor)
 
 
 ## Image Converter
