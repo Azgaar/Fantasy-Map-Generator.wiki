@@ -84,4 +84,6 @@ To get that painted look, you want to use textures to fill, especially for biome
 
 * [How to create an interactive, detailed world atlas of your fantasy game world? Part Two](https://www.youtube.com/watch?v=C8mZKV9vVp4)
 
+* [How to create an interactive, detailed world atlas of your fantasy game world? Part Three](https://www.youtube.com/watch?v=3Ut4hoiprC0)
+
 * [A script to add random points](https://cdn.discordapp.com/attachments/587406457725779968/620223033205850133/add_random_points.php)
