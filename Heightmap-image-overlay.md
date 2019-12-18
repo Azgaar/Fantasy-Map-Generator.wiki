@@ -24,6 +24,7 @@ Still on the Texture style, change Clipping to "No Clipping".
 
 Go to Layers, choose the Heightmap preset.
 Enable the Texture layer, then drag the Texture layer before the Heightmap layer.
+
 ![Texture and Heightmap layers both enabled](https://evolvedexperiment.github.io/FMGImages/images/style_texture3.png)
 
 Lower the opacity of the texture under Style.  
