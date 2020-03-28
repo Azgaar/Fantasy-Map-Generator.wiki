@@ -1,4 +1,4 @@
-#### The current version is available [here](https://azgaar.github.io/Fantasy-Map-Generator). Version 0.61b is available [here](https://azgaar.github.io/Fantasy-Map-Generator-old)
+#### The current stable version is available [here](https://azgaar.github.io/Fantasy-Map-Generator). Version 0.61b is available [here](https://azgaar.github.io/Fantasy-Map-Generator-old)
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
 
