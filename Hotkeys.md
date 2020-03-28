@@ -48,7 +48,8 @@ Toggle map layers:
 * <kbd>A</kbd> - toggle Precipitation layer
 * <kbd>L</kbd> - toggle Labels layer
 * <kbd>I</kbd> - toggle Icons layer
-* <kbd>M</kbd> - toggle Markers layer
+* <kbd>M</kbd> - toggle Military layer
+* <kbd>K</kbd> - toggle Markers layer
 * <kbd>=</kbd> - toggle Rulers
 * <kbd>-</kbd> - toggle Scale bar
 
