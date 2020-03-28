@@ -63,9 +63,13 @@ Tools:
 * <kbd>Shift</kbd> + <kbd>N</kbd> - edit Namesbase
 * <kbd>Shift</kbd> + <kbd>Z</kbd> - edit Zones
 * <kbd>Shift</kbd> + <kbd>R</kbd> - edit Religions
-* <kbd>Shift</kbd> + <kbd>T</kbd> - edit Burgs
 * <kbd>Shift</kbd> + <kbd>Q</kbd> - edit Units
 * <kbd>Shift</kbd> + <kbd>O</kbd> - edit Notes
+
+* <kbd>Shift</kbd> + <kbd>T</kbd> - open Burgs Overview
+* <kbd>Shift</kbd> + <kbd>V</kbd> - open Rivers Overview
+* <kbd>Shift</kbd> + <kbd>M</kbd> - open Military Overview
+* <kbd>Shift</kbd> + <kbd>E</kbd> - open Cells Details view
 
 * <kbd>Shift</kbd> + <kbd>1</kbd> - click to add Burg
 * <kbd>Shift</kbd> + <kbd>2</kbd> - click to add Label
