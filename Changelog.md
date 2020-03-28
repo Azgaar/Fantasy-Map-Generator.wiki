@@ -2,6 +2,12 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
 
+**[[1.3](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.3.zip)] - 2020-01-29**:
+* Military Forces Overview
+* Military Units Editor
+* Regiments Editor
+* Bug fixes
+
 **[[1.2](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.2.zip)] - 2019-10-23**:
 * 3d scene
 * Globe view
