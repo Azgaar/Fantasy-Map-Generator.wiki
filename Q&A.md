@@ -47,10 +47,10 @@ The Generator should work in any modern browser, but it is developed using the l
 You can, but I doubt you will enjoy it. The Generator GUI is not suitable for mobile devices and performance is subpar. In general, I would say mobile devices are not supported.
 
 ### What about non-English localization?
-Localization is not currently planned. There is not that much text and I believe anyone can learn to use the Generator without English proficiency. Feel free to localize the Generator if you'd like. I support this initiative.
+Localization is planned, but not ready from coding side. Once my part with code support is done, I will inform the community to help me with actual translations. 
 
 ### What does _Azgaar_ mean?
-It's my name, it has no meaning. It can be spelled Azgaar, or Azgar, depending on the platform. The name of the tool is _Azgaar's Fantasy Map generator_, pointing to me (Azgaar) as the main developer.
+It's my name, it has no meaning. It can be spelled _Azgaar_, _Azgar_, or even _Azgarr_, depending on the platform. The name of the tool is _Azgaar's Fantasy Map generator_, pointing to me as the main developer.
 
 ### You've mentioned a Medieval Dynasty simulator. What is it?
 It's my meta-project. A CK2-style genealogical game focused on genetics. Generally a wedding/dynasty breeding simulator (see the [screenshot](https://i2.wp.com/azgaar.files.wordpress.com/2018/02/screenshot-2018-2-9-dynasty-v0-11.png)). It's in pre-alpha and currently on hold, so no demo is available. 
@@ -70,4 +70,4 @@ Yes, you can support the project on [Patreon](https://www.patreon.com/azgaar). I
 Yes, we have a dedicated [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/). Both have active and supporting community.
 
 ### How can I contact you directly?
-Please PM me on Discord or [send me an email](mailto:maxganiev@yandex.com)
+Please PM me on Discord or [send me an email](mailto:azgaar.fmg@yandex.com)
