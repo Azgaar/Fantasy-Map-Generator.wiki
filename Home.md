@@ -7,15 +7,6 @@ _Fantasy Map Generator_ (FMG) is a free online tool which produces [procedurally
 
 The project is under active development. Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit forum](https://www.reddit.com/r/FantasyMapGenerator) for the latest updates and to get help from the community.
 
-### Links:
-* [Quick Start Tutorial](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Quick-Start-Tutorial)
-* [Shortcuts](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Hotkeys)
-* [Current Generator version](https://azgaar.github.io/Fantasy-Map-Generator)
-* [Changelog](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Changelog)
-* [Issues page](https://github.com/Azgaar/Fantasy-Map-Generator/issues)
-* [Blog](https://azgaar.wordpress.com)
-* [Development board](https://trello.com/b/7x832DG4/fantasy-map-generator)
-
 ## What can I do with Generator?
 
 * *Exploration* - click on the _New map!_ button to get a random map. Open the _Layers_ settings (press <kbd>Tab</kbd>) and select a desired layers preset. Zoom in and explore the generated world
