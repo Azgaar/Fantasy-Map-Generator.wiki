@@ -11,7 +11,7 @@ Here is a list of parameters you can add to URL in order to set generator option
 * `cell`
 * `options=default`
 
-## "Medieval Fantasy City Generator" parameters:
+## Watabou's Medieval Fantasy City Generator parameters:
 
 * `from=MFCG`
 * `size`
