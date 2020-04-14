@@ -1,4 +1,3 @@
-### Links:
 * [Quick Start Tutorial](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Quick-Start-Tutorial)
 * [Shortcuts](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Hotkeys)
 * [Current Generator version](https://azgaar.github.io/Fantasy-Map-Generator)
