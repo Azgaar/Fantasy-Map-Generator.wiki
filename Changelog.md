@@ -9,6 +9,7 @@ _not yet ready_
 * Ice editor
 * Route Elevation profile
 * Name generator improvement
+* Fogging style change
 * Dry lake
 * Bug fixes
 
