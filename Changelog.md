@@ -2,6 +2,16 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
 
+**[[1.4](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.4.zip)] - 2020-05-24**:
+_not yet ready_
+* Battle simulation
+* Ice layer
+* Ice editor
+* Route Elevation profile
+* Name generator improvement
+* Dry lake
+* Bug fixes
+
 **[[1.3](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.3.zip)] - 2020-04-01**:
 * Military Forces generation
 * Military Forces Overview
