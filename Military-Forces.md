@@ -42,7 +42,7 @@ Unit-specific modifiers are applied for cells with _Nomadic_ and _Wetland_ biome
 |               | Melee | Ranged | Mounted | Machinery | Armored | Magical | Naval | Aviation |
 |---------------|-------|--------|---------|-----------|---------|---------|-------|----------|
 | Nomadic cell  |  0.2  |   0.5  |    3    |    0.4    |   1.6   |   0.5   |  0.3  |     1    |
-| Wetland cell  |  1.2  |   1.4  |   0.3   |    1.2    |   0.2   |   0.5   |  1.2  |    0.5   |
+| Wetland cell  |  0.8  |   2    |   0.3   |    1.2    |   0.2   |   0.5   |  1.2  |    0.5   |
 | Highland cell |  1.2  |   1.6  |   0.3   |     3     |   0.8   |    2    |  0.3  |    0.3   |
 | Nomadic burg  |  0.3  |   0.8  |    3    |    0.4    |   1.6   |   0.5   |  0.3  |     1    |
 | Wetland burg  |  1.2  |   1.2  |   0.2   |    1.2    |   0.2   |   0.5   |  1.2  |    0.5   |
