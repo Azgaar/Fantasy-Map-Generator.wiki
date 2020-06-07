@@ -5,18 +5,37 @@ Generation rules, unit types and regiments themselves are editable and customiza
 Regiments are displayed as state-colored boxes in a separate layer called _Military_ (<kbd>M</kbd> to toggle). To edit specific Regiment click on its box. To open Military overview screen go to _Tools_ and click on _Military_ (hotkey: <kbd>Shift</kbd> + <kbd>M</kbd>).
 
 ## Military options
-dd
+To be updated...
 
 ## Generation logic
 For each state _War Alert_ is getting calculated. It shows how much state is willing to wage a war. War Alert acts as a modifier to all military forces of the state. For example if state has 1000 infantry generated and War Alert is 2, total infantry number will be 2000. War Alert rate is a combination of _Expansion Fulfillment_ (State Expansionism / State Area) and _Diplomatic alert_ (rate of diplomatic relations). It means that expansionist states with relatively small area get higher War Alert rate than big states will moderate expansionism. Diplomatic alert is a sum of relations rates, where bad relations increase the value, while good decrease it. Diplomatic alert is calculated separately for neighboring and all states, so relations with neighbors have more impact on War Alert. Diplomatic relations modifiers are:
 
 `Ally: -0.2, Friendly: -0.1, Neutral: 0, Suspicion: 0.1, Enemy: 1, Unknown: 0, Rival: 0.5, Vassal: 0.5, Suzerain: -0.5`
 
-The next step is to calculate troops number for each cell and burg. Calculation is done separately for every unit, considering unit percentage that is set in military options, state modifier calculated above and hard-coded unit type modifier. For example mounted units have x3 modifier in cells with nomadic biomes, while their number is reduced in highlands. The formula is:
+War Alert is not the only state-specific modifier. The other one depends on _State Type_ and getting applied based on hard-coded matrix:
 
-`Troops = Population / 100 * Unit_percentage * State_mod * Unit_mod * Population_rate`
+|          | Melee | Ranged | Mounted | Machinery | Naval | Armored | Aviation | Magical |
+|----------|-------|--------|---------|-----------|-------|---------|----------|---------|
+| Generic  | 1     | 1      | 1       | 1         | 1     | 1       | 1        | 1       |
+| Nomadic  | 0.5   | 0.9    | 2.3     | 0.8       | 0.5   | 1       | 0.5      | 1       |
+| Highland | 1.2   | 1.3    | 0.6     | 1.4       | 0.5   | 0.5     | 0.5      | 2       |
+| Lake     | 1     | 1      | 0.7     | 1.1       | 1.2   | 1       | 1.2      | 1       |
+| Naval    | 0.7   | 0.8    | 0.3     | 1.4       | 1.8   | 1       | 1.2      | 1       |
+| Hunting  | 1.2   | 2      | 0.7     | 0.4       | 0.7   | 0.7     | 0.6      | 1       |
+| River    | 1.1   | 0.8    | 0.8     | 1.1       | 1.2   | 1.1     | 1.2      | 1       |
 
-Hard-coded units modifiers are:
+Some state forms have an additional modifier. _Hordes_ get x2 mounted units, while _Republics_ get x1.2 naval units.
+
+The next step is to calculate troops number for each cell and burg. Calculation is done separately for every unit, considering possession-specific divider, unit percentage that is set in military options, state modifier calculated above and hard-coded unit type matrix. For example mounted units have x3 modifier in cells with nomadic biomes, while their number is reduced in highlands. The formula is:
+
+`Troops = Population_points / 100 * Possession_divider * Unit_percentage * State_mod * Unit_mod * Population_rate`
+
+Possession-specific divider is applied in 3 cases only:
+* Cell culture is not state's dominant culture: divider is 1.2 for _Unions_ and 2 for other states
+* Cell religion is not state's dominant religion: divider is 2.2 for _Theocracies_ and 1.4 for other states 
+* Cell is on a different island than state's center: divider is 1.2 for _Naval_ states and 1.8 for others.
+
+Unit-specific modifiers are applied for cells with _Nomadic_ and _Wetland_ biomes, and also for _Highland_ cells (_height_ > 70):
 
 |               | Melee | Ranged | Mounted | Machinery | Armored | Magical | Naval | Aviation |
 |---------------|-------|--------|---------|-----------|---------|---------|-------|----------|
@@ -27,7 +46,7 @@ Hard-coded units modifiers are:
 | Wetland burg  |  1.2  |   1.2  |   0.2   |    1.2    |   0.2   |   0.5   |  1.2  |    0.5   |
 | Highland burg |  1.2  |    2   |   0.3   |     3     |   0.8   |    2    |  0.3  |    0.3   |
 
-Here are troops number for 10000 population if standard units options and population rate are applied:
+Here are generic troops number for 10000 population if state modifier is 1 and standard units options and population rate are applied:
 
 |               | Melee | Ranged | Mounted | Machinery | Naval |
 |---------------|-------|--------|---------|-----------|-------|
@@ -40,7 +59,7 @@ Here are troops number for 10000 population if standard units options and popula
 | Wetland burg  |   24  |   24   |    1    |     4     |   1   |
 | Highland burg |   24  |   40   |    1    |     9     |   0   |
 
-_Naval_ units also require burg to be a port. 
+Please also note that _Naval_ units can be generated only in port burgs. 
 
 ## Military overview
 ![](https://cdn.discordapp.com/attachments/587406457725779968/719203701180596779/military_overview.png)
