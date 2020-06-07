@@ -12,7 +12,11 @@ For each state _War Alert_ is getting calculated. It shows how much state is wil
 
 `Ally: -0.2, Friendly: -0.1, Neutral: 0, Suspicion: 0.1, Enemy: 1, Unknown: 0, Rival: 0.5, Vassal: 0.5, Suzerain: -0.5`
 
-The next step is to calculate troops number for each cell and burg. Calculation is done separately for every unit, considering unit percentage that is set in options and specific of cell and burg. For example mounted units have x3 modifier in cells with nomadic biomes, while their number is reduced in highlands. _Machinery_ and _Naval_ units can be generated only in burgs by default, so do not have cells specific defined. _Naval_ units also require burg to be a port. The rules are:
+The next step is to calculate troops number for each cell and burg. Calculation is done separately for every unit, considering unit percentage that is set in military options, state modifier calculated above and hard-coded unit type modifier. For example mounted units have x3 modifier in cells with nomadic biomes, while their number is reduced in highlands. The formula is:
+
+`Troops = Population / 100 * Unit_percentage * State_mod * Unit_mod * Population_rate`
+
+Hard-coded units modifiers are:
 
 |               | Melee | Ranged | Mounted | Machinery | Armored | Magical | Naval | Aviation |
 |---------------|-------|--------|---------|-----------|---------|---------|-------|----------|
@@ -23,9 +27,20 @@ The next step is to calculate troops number for each cell and burg. Calculation 
 | Wetland burg  |  1.2  |   1.2  |   0.2   |    1.2    |   0.2   |   0.5   |  1.2  |    0.5   |
 | Highland burg |  1.2  |    2   |   0.3   |     3     |   0.8   |    2    |  0.3  |    0.3   |
 
-Here are troops number for 1000 population if standard options are applied:
+Here are troops number for 10000 population if standard units options and population rate are applied:
 
+|               | Melee | Ranged | Mounted | Machinery | Naval |
+|---------------|-------|--------|---------|-----------|-------|
+| Generic cell  |   25  |   12   |    12   |     0     |   0   |
+| Nomadic cell  |   5   |    6   |    36   |     0     |   0   |
+| Wetland cell  |   30  |   17   |    4    |     0     |   0   |
+| Highland cell |   30  |   19   |    4    |     0     |   0   |
+| Generic burg  |   20  |   20   |    3    |     3     |   1   |
+| Nomadic burg  |   6   |   16   |    9    |     1     |   0   |
+| Wetland burg  |   24  |   24   |    1    |     4     |   1   |
+| Highland burg |   24  |   40   |    1    |     9     |   0   |
 
+_Naval_ units also require burg to be a port. 
 
 ## Military overview
 ![](https://cdn.discordapp.com/attachments/587406457725779968/719203701180596779/military_overview.png)
