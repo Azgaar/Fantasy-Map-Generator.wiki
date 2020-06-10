@@ -93,4 +93,4 @@ If you click on a regiment box, a Regiment Editor will pop up in the top left co
 
 From the Regiment Editor screen you can rename the regiment, restore its original name, change regiment emblem and composition. You can also define regiment's type: _land_ or _naval_. Naval regiments look almost the same as land, the only visual difference is box size.
 
-Button at the bottom allows to attack foreign regiment (see [https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Battle-Simulator](Battle Simulator) for the details), add a new regiment, split the regiment into 2 ones, attach the regiment to another one, regenerate or edit regiment's note (legend) and also remove the regiment. 
+Button at the bottom allows to attack foreign regiment (see [Battle Simulator](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Battle-Simulator) for the details), add a new regiment, split the regiment into 2 ones, attach the regiment to another one, regenerate or edit regiment's note (legend) and also remove the regiment. 
