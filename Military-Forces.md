@@ -84,7 +84,7 @@ Here are generic troops number for 10000 population if state modifier is 1 and s
 
 Please also note that _Naval_ units can be generated only in port burgs. 
 
-Troops for each cell and burg form a _platoon_. As number of platoons is too high, they are getting sorted by troops number and aggregated to _regiments_ based on distance between platoons and expected size. Regiment expected size is calculated by a simple formula of `3 * Population_rate`. If current regiment is big enough, new one is getting created. Then system generates names and a few details for regiments and place them on a map.
+Troops for each cell and burg form a _platoon_. As number of platoons is too high, they are getting sorted by troops number and aggregated to _regiments_ based on distance between platoons and expected size. Regiment expected size is calculated by a simple formula of `3 * Population_rate`. If the current regiment is big enough, new one is getting created. Then system generates names and a few details for regiments and place them on a map.
 
 ## Regiment Editor
 ![](https://cdn.discordapp.com/attachments/587406457725779968/720385818694254602/regiment_editor.png)
