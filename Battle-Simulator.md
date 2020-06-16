@@ -24,3 +24,5 @@ A standard type of combat. It starts with 🎯 _skirmish_ phase, where ranged an
 | 🏳️ Retreat  |  0.1  |  0.01  |   0.5   |    0.01   |  0.2  |   0.1   |    0.8   |   0.05  |
 
 #### 🌊 Naval battle
+
+To be continued...
