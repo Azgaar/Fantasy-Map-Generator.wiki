@@ -2,12 +2,17 @@ Battle Simulator, added to the Generator in [version 1.4](https://github.com/Azg
 
 To start a battle select a regiment, click on the _Attack foreign regiment_ button and then click on another regiment to attack it. You cannot attack regiments of the same state as selected regiment or regiments without any forces. It does not matter where attacked regiment is located and whether it's reachable or not - attacker regiment will be moved directly straight to the selected one.
 
-Once battle is initiated, system automatically selects _Battle type_. Battle type defines battle phases, which is their turn control the battle process. There are 6 battle types supported, each having its own specific and logic. Both battle type and specific phase can be changed manually at any time.
+## Battle process
+Battle simulation is iterative. It means that it is processed step by step, with each step being controlled automatically with an ability of a manual change. To progress to the next iteration click on ▶️ button. To apply the current result and end the battle click on ✅, to abandon and cancel the results - click on ❎ button.
 
-Battle simulation is iterative. 
+Once battle is initiated, system automatically selects _Battle type_. Battle type defines _battle phases_, which is their turn control the battle process. There are 6 battle types supported, each having its own specific and logic. Both battle type and specific phase can be changed manually at any time. For each iteration _strength_ of both sides are getting calculated. Strength depends on available units quantity and their power, modified by phase adjuster. See the next section for the details.
 
+One more parameter that is auto-define on battle start is _morale_. Initial morale is based on difference in strength - weaker army gets low morale. _Supply line length_ also affects initial morale: the bigger distance to regiments base is, the bigger penalty to morale is applied. Please note that supply line length affects only initial morale, it has no effect for armies strength. 
 
-### 🗡️ Field battle
+To add a random factor into battles, there is a 6-sided die getting rolled for each side. You can re-roll the dice or set the values manually. Dice work as a multiplier for army strength, ⚅ (die 6) means full power, while  ⚀ (die 1) - half-power. 
+
+## Battle types
+#### 🗡️ Field battle
 
 A standard type of combat. It starts with 🎯 _skirmish_ phase, where ranged and machinery units prevail. Skirmish usually lasts for a few iterations depending on how many ranged units are in both armies. Then ⚔️ _melee_ battle begins - melee and armored units excel at this phase. Once morale of one army drops, it is entering a 🏳️ _retreat_ phase, where strength of all units is drastically decreased. Another side immediately starts to 🐎 _pursue_ the enemy, getting a good advantage for mounted units.
 
@@ -18,4 +23,4 @@ A standard type of combat. It starts with 🎯 _skirmish_ phase, where ranged an
 | 🐎 Pursue   |   1   |    1   |    4    |    0.05   |   1   |    1    |    1.5   |   0.6   |
 | 🏳️ Retreat  |  0.1  |  0.01  |   0.5   |    0.01   |  0.2  |   0.1   |    0.8   |   0.05  |
 
-## 🌊 Field battle
+#### 🌊 Naval battle
