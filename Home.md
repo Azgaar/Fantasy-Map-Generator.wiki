@@ -1,6 +1,5 @@
-Welcome to the *Fantasy Map Generator* wiki!
-
-The Wiki is incomplete, please [contact me](mailto:azgaar.fmg@yandex.com) if you can help with editing!
+Welcome to the ***Fantasy Map Generator*** wiki! 
+_The Wiki is incomplete, please [contact me](mailto:azgaar.fmg@yandex.com) if you can help with editing
 
 ## Introduction 
 _**Fantasy Map Generator**_ (FMG) is a free online tool which produces [procedurally generated](https://en.wikipedia.org/wiki/Procedural_generation) and highly customizable fantasy maps. You can use auto-generated maps or create your own world from scratch. 
