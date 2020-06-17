@@ -14,13 +14,13 @@ The project is under active development. Join our [Discord server](https://disco
 
 ## What can I do with Generator?
 
-* *Exploration* - click on the _New map!_ button to get a random map. Open the _Layers_ settings (press <kbd>Tab</kbd>) and select a desired layers preset. Zoom in and explore the generated world
+* *Exploration* - click on the _New map!_ button to get a random map. Open the _Layers_ tab (press <kbd>Tab</kbd>) and select a desired layers preset. Zoom in and explore the generated world
 
 * *Tuning* - go to _Options_, change the default settings like map template and states number and generate a new map to better fit your needs
 
 * *Customization* - open the _Tools_ tab, select one of the available editors and change the map in any desired way
 
-* *Controlled generation* - open the _Tools_ tab, then click on _Heightmap_ and select an _Erase_ mode. Click on _Template editor_ and create your own heightmap template. Apply the template to see the result. Don't forget to share good templates with the community!
+* *Controlled generation* - open the _Tools_ tab, then click on _Heightmap_ and select an _Erase_ mode. Click on _Template editor_ and create your own heightmap template. Apply the template to see the result. Don't forget to share good templates with the community
 
 * *Conversion* - if you already have a map image and want to re-create it in a generator, open the _Image converter_ (the button next to _Template editor_), load the image and fine-tune the conversion into a heightmap. Then edit the map using the _Tools_ provided
 
