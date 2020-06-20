@@ -14,7 +14,7 @@ The bottom menu allows you to open Units Editor (see below), show units numbers 
 ## Military units editor
 ![](https://cdn.discordapp.com/attachments/587406457725779968/720368676360028252/military_options.png)
 
-Military units that are used for generation are customizable. To open units editor click on the _Cog_ icon in the Military overview screen. Here you can add new units and specify their features. The maximum number of units is not defined, but having a lot will make overview screen too complex to observe. The idea of unit is defined by its _type_. Type variants are hard-coded and define specific rules to be applied on generation, you can see all of these rules described in the next section.
+Military units that are used for generation are customizable. To open units editor click on the _Cog_ icon in the Military overview screen. Here you can add new units and specify their features. The maximum number of units is not defined, but having a lot will make overview screens too complex to observe. The idea of unit is defined by its _type_. Type variants are hard-coded and define specific rules to be applied on generation, you can see all of these rules described in the next section.
 
 Customizable parameters are:
 * **Icon** - unit symbol. We are using Unicode emojis for simplicity. While there is a list of pre-selected ones, you can use any Unicode character. Please note that Unicode emojis look different in different systems and browsers. Here is [the full list](https://unicode.org/emoji/charts/full-emoji-list.html)
