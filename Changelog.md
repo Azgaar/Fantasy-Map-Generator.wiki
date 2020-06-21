@@ -2,15 +2,15 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
 
-**[[1.4](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.4.zip)] - 2020-06-12*:
-_not yet ready_
+**[[1.4](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.4.zip)] - 2020-06-21*:
 * Battle simulation
-* Ice layer
-* Ice editor
+* Ice layer and ice editor
 * Route Elevation profile
+* Image Converter enhancement
 * Name generator improvement
 * Fogging style change
-* Dry lake
+* Improved integration with MFCG
+* New lake style: Dry lake
 * Bug fixes
 
 **[[1.3](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.3.zip)] - 2020-04-01**:
