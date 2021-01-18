@@ -46,7 +46,7 @@ Modern technologies allow any web-application to be turned into a desktop applic
 To update the version just clean up the cache (<key>Alt</key> - Window - Clean stored data). For some users desktop application can be a bit faster than web application. But I would not expect any significant performance increase as it is just an Electron application, basically a web page opened in Chromium browser.
 
 ### Which browsers are supported?
-The Generator should work in any modern browser, but it is developed using the latest version of the Google Chrome. I also try to support the latest Mozilla Firefox version. Edge 79 and later will also work. Outdated browsers like Internet Explorer or Opera are not supported.
+The Generator should work in any modern browser, but it is developed using the latest version of the Google Chrome. I also try to support the latest Mozilla Firefox version. Edge 79 and later will also work. Outdated browsers like Internet Explorer are not supported.
 
 ### Can I use the Generator on mobile?
 You can, but I doubt you will enjoy it. The Generator GUI is not suitable for mobile devices and performance is subpar. In general, I would say mobile devices are not supported.
@@ -55,7 +55,7 @@ You can, but I doubt you will enjoy it. The Generator GUI is not suitable for mo
 Localization is planned, but not ready from coding side. Once my part with code support is done, I will inform the community to help me with actual translations. 
 
 ### What does _Azgaar_ mean?
-It's my name, it has no meaning. It can be spelled _Azgaar_, _Azgar_, or even _Azgarr_, depending on the platform. The name of the tool is _Azgaar's Fantasy Map generator_, pointing to me as the main developer. The short form is FMG.
+It's my nickname, it has no meaning. It can be spelled _Azgaar_, _Azgar_, or even _Azgarr_, depending on the platform. The name of the tool is _Azgaar's Fantasy Map generator_, pointing to me as creator. The short form is _FMG_.
 
 ### You've mentioned a Medieval Dynasty simulator. What is it?
 It's my meta-project. A CK2-style genealogical game focused on genetics. Generally a wedding/dynasty breeding simulator (see the [screenshot](https://i2.wp.com/azgaar.files.wordpress.com/2018/02/screenshot-2018-2-9-dynasty-v0-11.png)). It's in pre-alpha and currently on hold, so no demo is available. 
@@ -67,6 +67,9 @@ We also need a good video-tutorial. Please contact me if you have a video-blog a
 
 Professional help from coders / UI designers would also be highly appreciated. 
 It would be great if a native speaker could submit spelling/grammar corrections as well (including this wiki).
+
+### What is the team behind the project?
+There is no team, but there is a Community. The tool is created by me, Azgaar. The community is based on our Reddit and Discord servers. Community moderators and people who helped me a lot are EvolvedExperiment and Dopu. Thanks for [contributors](https://github.com/Azgaar/Fantasy-Map-Generator/graphs/contributors) and all our community members.
 
 ### Do you accept donations?
 Yes, you can support the project on [Patreon](https://www.patreon.com/azgaar). If you don't want to pay monthly, you are able to decline the donation at any moment in time. Other donation platforms are not supported.
