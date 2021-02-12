@@ -46,7 +46,9 @@ Toggle map layers:
 * <kbd>U</kbd> - toggle Routes layer
 * <kbd>T</kbd> - toggle Temperature layer
 * <kbd>N</kbd> - toggle Population layer
+* <kbd>J</kbd> - toggle Ice layer
 * <kbd>A</kbd> - toggle Precipitation layer
+* <kbd>Y</kbd> - toggle Emblems layer
 * <kbd>L</kbd> - toggle Labels layer
 * <kbd>I</kbd> - toggle Icons layer
 * <kbd>M</kbd> - toggle Military layer
