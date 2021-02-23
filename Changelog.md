@@ -2,8 +2,8 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
 
-**[[1.5](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.5.zip)] - NOT YET DEPLOYED 2021-02-xx**:
-* Emblems generation
+**[[1.5](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.5.zip)] - 2021-02-23**:
+* State, province and burg Emblems generation
 * Emblem editor integrated with Armoria
 * Burg editor screen update
 * Speak name functionality
