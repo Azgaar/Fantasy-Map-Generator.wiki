@@ -1,9 +1,0 @@
-_How to edit labels:_
-
-* Click on label to display the Label Editor
-
-* Selected label become draggable
-
-* Style changes are group-depending, use the first button to change or declare a new label group
-
-* To add new labels open "Tools" tab in Options, click on "Label" and tap the map to add a label
