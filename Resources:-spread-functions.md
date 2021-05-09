@@ -1,4 +1,4 @@
-# 🚧 Under construction. The functionality and page are work in progress
+# 🚧 Under construction. The described functionality is not ready
 
 Resource **spread models** are bits of JavaScript code applied for cell to check whether resource can or cannot be placed there. Fantasy Map Generator allows to create custom models, but they are not verified and can easily break the application. Someone else's code can be potentially be harmful as well. Please apply custom spread functions only if you know programming basics. Trusted and useful functions will be listed on this page.
 
