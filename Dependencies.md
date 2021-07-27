@@ -1,4 +1,4 @@
-The list of used libraries. Many thanks to authors:
+The unsorted list of used libraries. Many thanks to authors:
 
 * [D3.js v.5](https://d3js.org) by Mike Bostock and contributors
 * [Delaunator](https://github.com/mapbox/delaunator) by Vladimir Agafonkin
