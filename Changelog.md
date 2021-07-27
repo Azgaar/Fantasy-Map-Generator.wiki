@@ -2,7 +2,7 @@
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in Chrome or Firefox. 
 
-See [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
+Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
 **1.65 - 2021-07-28**:
 * refactoring river rendering
