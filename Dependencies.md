@@ -9,3 +9,6 @@ The list of used libraries. Many thanks to authors:
 * [jQuery](https://code.jquery.com/jquery-3.1.1.min.js) and [jQuery-ui](https://jqueryui.com) by jQuery team
 * [Three.js](https://github.com/mrdoob/three.js) by mrdoob and Three.js contributors
 * [OrbitControls](https://github.com/mrdoob/three.js/blob/master/examples/js/controls/OrbitControls.js) by qiao, mrdoob, alteredq, WestLangley, erich666 and ScieCode
+* [Pell](https://github.com/jaredreich/pell) by Jared Reich
+* [JSZip](https://github.com/Stuk/jszip) by Stuart Knightley, David Duponchel, Franz Buchinger and António Afonso
+* [aleaPRNG](https://github.com/macmcmeans/aleaPRNG) by Johannes Baagøe
