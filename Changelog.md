@@ -9,6 +9,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 **[1.65] - 2021-07-28**:
 * Refactoring river rendering
 * River data is now stored in object, not svg
+* Keep river course on edit
 * Ability to add river selecting its cells 
 
 **[1.64] - 2021-07-10**:
