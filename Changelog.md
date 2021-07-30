@@ -12,13 +12,13 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Keep river course on edit
 * Ability to add river selecting its cells 
 
-**[1.64] - 2021-07-10**:
+**[1.64](https://github.com/Azgaar/Fantasy-Map-Generator/archive/6405b442a545fb47ca343772cf8bf1159781eb3d.zip) - 2021-07-10**:
 * 3d labels in 3d view 
 * Refactoring states rendering
 * State halo styling
 * New styles: Light and Watercolor
 
-**[1.63](https://github.com/Azgaar/Fantasy-Map-Generator/archive/6405b442a545fb47ca343772cf8bf1159781eb3d.zip) - 2021-07-1**:
+**[1.63] - 2021-07-1**:
 * Ability to style label shadow
 * Save map as tiles
 
