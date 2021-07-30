@@ -18,7 +18,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * State halo styling
 * New styles: Light and Watercolor
 
-**[1.63] - 2021-07-1**:
+**[1.63](https://github.com/Azgaar/Fantasy-Map-Generator/archive/6405b442a545fb47ca343772cf8bf1159781eb3d.zip) - 2021-07-1**:
 * Ability to style label shadow
 * Save map as tiles
 
