@@ -6,6 +6,9 @@ Notable changes to the project should be documented in this file. To use an old 
 
 Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
+**[1.66] - ...**:
+* New heightmap template: Taklamakan (1.652)
+
 **[1.65] - 2021-07-28**:
 * Refactoring river rendering
 * River data is now stored in object, not svg
