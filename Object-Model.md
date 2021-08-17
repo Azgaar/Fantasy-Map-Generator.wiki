@@ -61,4 +61,6 @@ Secondary data available as a part of the `pack` object.
 
 # Secondary global data
 Secondary data exposed to global.
+## Biomes
+
 ## Notes
