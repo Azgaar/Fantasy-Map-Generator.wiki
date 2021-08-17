@@ -2,6 +2,8 @@
 
 FMG exposes all its basic data to the global namespace. The global namespace is getting polluted and it can cause conflicts with 3rd party extensions. But it allows much faster debugging and allows users to run custom JS code to alter the behavior and perform custom changes. So it allows dev console to be used by end-users.
 
+Please note the current document reflect the object model as is, so with all its quirks. The model we want to get will be coverer separately.
+
 # Basic objects
 FMG has two meta-objects storing most of the map data:
 * `grid` contains map data before _repacking_
