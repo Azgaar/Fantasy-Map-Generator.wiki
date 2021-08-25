@@ -110,7 +110,7 @@ Cultures (races, language zones) data is stored as an array of objects with stri
 * `code`: `string` - culture name abbreviation. Used to render cultures tree
 * `color`: `string` - culture color in hex (e.g. `#45ff12`) or link to hatching pattern (e.g. `url(#hatch7)`)
 * `expansionism`: `number` - culture growth multiplier. Used mainly during cultures generation to spread cultures not uniformly
-* `type`: `string` - culture type, see [culture types](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Culture types)
+* `type`: `string` - culture type, see [culture types](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Culture_types)
 * `area`: `number` - culture area in pixels
 * `cells`: `number` - number of cells assigned to culture
 * `rural`: `number` - rural (non-burg) population of cells assigned to culture. In population points
@@ -128,7 +128,7 @@ Burgs (settlements) data is stored as an array of objects with strict element or
 * `state`: `number` - burg state id
 * `feature`: `number` - burg feature id (id of a landmass)
 * `population`: `number` - burg population in population points
-* `type`: `string` - burg type, see [culture types](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Culture types)
+* `type`: `string` - burg type, see [culture types](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Culture_types)
 * `coa`: `object | string` - emblem object, data model is the same as in [Armoria](https://github.com/Azgaar/Armoria) and covered in [API documentation](https://github.com/Azgaar/armoria-api#readme). If emblem is loaded by user, then the value is `custom` and cannot be displayed in Armoria
 * `capital`: `number` - `1` if burg is a capital, `0` if not (each state has only 1 capital)
 * `port`: `number` - if burg is not a port, then `0`, otherwise feature id of the water body the burg stands on
