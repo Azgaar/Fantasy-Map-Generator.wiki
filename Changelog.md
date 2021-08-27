@@ -9,6 +9,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 **small changes**:
 * New heightmap template: Taklamakan (1.652)
 * Option to not scale labels on zoom (1.652+)
+* Ability to add control points on river edit (1.652+)
 
 **[1.65] - 2021-07-28**:
 * Refactoring river rendering
