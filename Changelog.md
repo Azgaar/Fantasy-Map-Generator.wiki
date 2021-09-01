@@ -6,12 +6,13 @@ Notable changes to the project should be documented in this file. To use an old 
 
 Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
-**small changes**:
-* New heightmap template: Taklamakan (1.652)
-* Option to not scale labels on zoom (1.652+)
-* Ability to add control points on river edit (1.652+)
+**[1.66]() - 2021-09-01**:
+* Save and load .map files to Dropbox
+* Ability to add control points on river edit
+* New heightmap template: Taklamakan
+* Option to not scale labels on zoom
 
-**[1.65] - 2021-07-28**:
+**[1.65](https://github.com/Azgaar/Fantasy-Map-Generator/archive/ad1a8cf17edc89ffce45e7e8ff654520140edfb8.zip) - 2021-07-28**:
 * Refactoring river rendering
 * River data is now stored in object, not svg
 * Keep river course on edit
