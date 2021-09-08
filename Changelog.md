@@ -6,6 +6,11 @@ Notable changes to the project should be documented in this file. To use an old 
 
 Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
+** Current small updates
+* 1.661 - Fonts refactoring
+* 1.661 - Add font dialog
+* 1.661 - Save to Dropbox SDK by Goteguru
+
 **[1.66](https://github.com/Azgaar/Fantasy-Map-Generator/archive/a269c97072c88fa2b89c8ed208a91fde53473e7c.zip) - 2021-09-01**:
 * Save and load .map files to Dropbox
 * Ability to add control points on river edit
