@@ -54,7 +54,7 @@ Toggle map layers:
 * <kbd>M</kbd> - toggle Military layer
 * <kbd>K</kbd> - toggle Markers layer
 * <kbd>=</kbd> - toggle Rulers
-* <kbd>-</kbd> - toggle Scale bar
+* <kbd>/</kbd> - toggle Scale bar
 
 Tools:
 * <kbd>Shift</kbd> + <kbd>H</kbd> - edit Heightmap
