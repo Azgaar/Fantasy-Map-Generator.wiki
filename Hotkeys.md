@@ -7,13 +7,14 @@ General:
 * <kbd>F2</kbd> - generate new map
 * <kbd>F6</kbd> - quick save
 * <kbd>F9</kbd> - quick load
-* <kbd>Ctrl</kbd> + <kbd>S</kbd> - download .map file
 * <kbd>Tab</kbd> - toggle options pane
 * <kbd>Esc</kbd> - close all edit screens
 * <kbd>Delete</kbd> - remove selected element
 * <kbd>Shift</kbd> - hold to continue adding elements on click (e.g. burgs and labels)
 * <kbd>+</kbd> - increase brush size
 * <kbd>-</kbd> - decrease brush size
+* <kbd>Ctrl</kbd> + <kbd>S</kbd> - download .map file
+* <kbd>Ctrl</kbd> + <kbd>C</kbd> - save .map file to Dropbox
 
 Map scrolling and zooming:
 * <kbd>↑</kbd> - scroll up
