@@ -6,7 +6,7 @@ Notable changes to the project should be documented in this file. To use an old 
 
 Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
-** Current small updates**: 
+**Current small updates**: 
 * 1.662 - 12 new marker types
 * 1.661 - Dungeon markers
 * 1.661 - Fonts refactoring
