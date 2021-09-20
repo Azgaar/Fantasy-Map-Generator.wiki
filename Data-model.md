@@ -232,7 +232,7 @@ Markers data is stored as an unordered array of objects (so element id is _not_ 
 * `size`: `number` - marker size in pixels. Optional, default value is `30` (30px)
 * `fill`: `string` - marker pin fill color. Optional, default is `#fff` (white)
 * `stroke`: `string` - marker pin stroke color. Optional, default is `#000` (black)
-* `pin`: `string`: pin element type. Available types are `bubble` and `no` (bare icon). Optional, default is `bubble`
+* `pin`: `string`: pin element type. Optional, default is `bubble`. Pin is not rendered if value is set to `no`
 * `hidden`: `boolean`: `true` if marker should not be rendered. Optional, default is `false` (visible)
 * `dx`: `number` - icon x shift percent. Optional, default is `50` (50%, center)
 * `dy`: `number` - icon y shift percent. Optional, default s `50` (50%, center)
