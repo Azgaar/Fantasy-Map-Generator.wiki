@@ -73,6 +73,7 @@ Tools:
 * <kbd>Shift</kbd> + <kbd>T</kbd> - open Burgs Overview
 * <kbd>Shift</kbd> + <kbd>V</kbd> - open Rivers Overview
 * <kbd>Shift</kbd> + <kbd>M</kbd> - open Military Overview
+* <kbd>Shift</kbd> + <kbd>K</kbd> - open Markers Overview
 * <kbd>Shift</kbd> + <kbd>E</kbd> - open Cells Details view
 
 * <kbd>Shift</kbd> + <kbd>1</kbd> - click to add Burg
