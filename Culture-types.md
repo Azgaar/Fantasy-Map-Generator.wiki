@@ -1,4 +1,4 @@
-Each culture gets a type assigned on generation. The type serves world-building needs, but also affects multiple systems.  
+Each culture gets a type assigned on generation. The type define how culture will grow and what territories it will get, but also serves world-building needs and affects multiple systems.  
 
 ## Culture generation
 
