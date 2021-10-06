@@ -7,11 +7,17 @@ Notable changes to the project should be documented in this file. To use an old 
 Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
 **Current small updates**: 
-* 1.662 - 12 new marker types
-* 1.661 - Dungeon markers
-* 1.661 - Fonts refactoring
-* 1.661 - Add font dialog
-* 1.661 - Save to Dropbox SDK by Goteguru
+---
+
+**[1.7](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.7.zip) - 2021-01-06**:
+* New marker types
+* New markers editor
+* Markers overview screen
+* Markers regeneration menu
+* Burg editor update
+* Theme color option
+* Add font dialog
+* Save to Dropbox via SDK
 
 **[1.66](https://github.com/Azgaar/Fantasy-Map-Generator/archive/a269c97072c88fa2b89c8ed208a91fde53473e7c.zip) - 2021-09-01**:
 * Save and load .map files to Dropbox
