@@ -19,7 +19,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Add font dialog
 * Save to Dropbox via SDK
 
-**[1.66](https://github.com/Azgaar/Fantasy-Map-Generator/archive/126f662c72322615bc35d6477cd4575e0e87061e.zip) - 2021-09-01**:
+**[1.66](https://github.com/Azgaar/Fantasy-Map-Generator/archive/fe330ede3a27a2792766e7b53b0f5b72a8211b74.zip) - 2021-09-01**:
 * Save and load .map files to Dropbox
 * Ability to add control points on river edit
 * New heightmap template: Taklamakan
