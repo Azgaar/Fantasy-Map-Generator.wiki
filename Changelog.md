@@ -19,7 +19,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Add font dialog
 * Save to Dropbox via SDK
 
-**[1.66](https://github.com/Azgaar/Fantasy-Map-Generator/archive/a269c97072c88fa2b89c8ed208a91fde53473e7c.zip) - 2021-09-01**:
+**[1.66](https://github.com/Azgaar/Fantasy-Map-Generator/archive/126f662c72322615bc35d6477cd4575e0e87061e.zip) - 2021-09-01**:
 * Save and load .map files to Dropbox
 * Ability to add control points on river edit
 * New heightmap template: Taklamakan
@@ -37,17 +37,17 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * State halo styling
 * New styles: Light and Watercolor
 
-**[1.63] - 2021-07-1**:
+**[1.63](https://github.com/Azgaar/Fantasy-Map-Generator/archive/05700cc338b43d575cdfa03dc368722918c7e89f.zip) - 2021-07-1**:
 * Ability to style label shadow
 * Save map as tiles
 
-**[1.62] - 2021-06-09**:
+**[1.62](https://github.com/Azgaar/Fantasy-Map-Generator/archive/820cb22463b454882877f26a3b8a2a05eaac1aa5.zip) - 2021-06-09**:
 * Rivers generation refactoring
 * Lake handling for river generation change
 * Creating lakes in deep depression areas
 * Options to control lakes generation in Heightmap Edit 
 
-**[1.61] - 2021-03-06**:
+**[1.61](https://github.com/Azgaar/Fantasy-Map-Generator/archive/354830d4ec054122e262a13c0c8b5db59f0bffd7.zip) - 2021-03-06**:
 * Ability to lock burgs from regeneration
 * Polyline ruler
 * Route ruler
