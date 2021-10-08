@@ -9,7 +9,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 **Current small updates**: 
 ---
 
-**[1.7](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.7.zip) - 2021-01-06**:
+**[1.7](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.7.zip) - 2021-10-06**:
 * New marker types
 * New markers editor
 * Markers overview screen
