@@ -53,7 +53,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Route ruler
 * New ocean pattern: Kiwiroo
 
-**[[1.6](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.6.zip)] - 2021-03-02**:
+**[1.6](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.6.zip) - 2021-03-02**:
 * River overview and River editor rework
 * River generation code refactoring
 * Rivers flux calculation 
@@ -64,13 +64,13 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Lake outlet rendered with starting width depending on flux
 * Lake name generation
 
-**[[1.5](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.5.zip)] - 2021-02-23**:
+**[1.5](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.5.zip) - 2021-02-23**:
 * State, province and burg Emblems generation
 * Emblem editor integrated with Armoria
 * Burg editor screen update
 * Speak name functionality
 
-**[[1.4](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.4.zip)] - 2020-06-21**:
+**[1.4](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.4.zip) - 2020-06-21**:
 * Battle simulation
 * Ice layer and ice editor
 * Route Elevation profile
@@ -81,14 +81,14 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * New lake style: Dry lake
 * Bug fixes
 
-**[[1.3](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.3.zip)] - 2020-04-01**:
+**[1.3](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.3.zip) - 2020-04-01**:
 * Military Forces generation
 * Military Forces Overview
 * Military Units Editor
 * Regiments Editor
 * Bug fixes
 
-**[[1.2](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.2.zip)] - 2019-10-23**:
+**[1.2](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.2.zip) - 2019-10-23**:
 * 3d scene
 * Globe view
 * Save as JPEG
@@ -97,7 +97,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Rivers Overview
 * Bug fixes
 
-**[[1.1](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.1.zip)] - 2019-09-28**:
+**[1.1](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.1.zip) - 2019-09-28**:
 * Color picker enhancement
 * Religions Editor enhancement
 * Map loading from URL
@@ -111,7 +111,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Coastline Editor
 * New Lake groups (types)
 
-**[[1.0](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.0.zip)] - 2019-08-31**:
+**[1.0](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v1.0.zip) - 2019-08-31**:
 * Provinces and Provinces Editor
 * Religions Layer and Religions Editor
 * Full state names (state types)
@@ -129,17 +129,17 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Custom biomes
 * State, province and burg COAs
 
-**[[0.9b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.9b.zip)] - 2019-06-09**:
+**[0.9b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.9b.zip) - 2019-06-09**:
 * Relief icons by Arzak Rubin
 * Ability to re-generate Burgs
 * Ability to re-generate States
  
-**[[0.8b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.8b.zip)] - 2019-04-21**:
+**[0.8b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.8b.zip) - 2019-04-21**:
 * 0.7a changes moved to production
 * Bug fixes
 * UI improvement
 
-**[[0.7a](https://github.com/Azgaar/Fantasy-Map-Generator-alpha/archive/v0.7-alpha.zip)] - 2019-04-14**:
+**[0.7a](https://github.com/Azgaar/Fantasy-Map-Generator-alpha/archive/v0.7-alpha.zip) - 2019-04-14**:
 * World size and climate configuration
 * Biomes layer and biomes editor
 * Temperature and precipitation layers
@@ -152,7 +152,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * UI and usability changes
 * Reworked hotkeys
 
-**[[0.61b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/707913f630a79a37e6f2a0c86cf311e929055bdb.zip)] - 2018-11-18**:
+**[0.61b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/707913f630a79a37e6f2a0c86cf311e929055bdb.zip) - 2018-11-18**:
 * New Relief Icons editor
 * Updated Relief Icons
 * UI controls for Relief icons density and size
@@ -161,14 +161,14 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Changed cultures editor behavior
 * Bug fixes
 
-**[[0.60b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.60-beta.zip)] - 2018-09-23**:
+**[0.60b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.60-beta.zip) - 2018-09-23**:
 * Map Markers
 * Legend Editor (text notes)
 * Curved Labels
 * User-friendly overlay size display (e.g. "50 mi", not just "10")
 * Bug fixes
 
-**[[0.59b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.59-beta.zip)] - 2018-08-28**:
+**[0.59b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.59-beta.zip) - 2018-08-28**:
 * Random seed support
 * New heightmap templates
 * Integration with Medieval Fantasy City Generator
@@ -177,7 +177,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Ability to toggle Label groups separately
 * Bug fixes
 
-**[[0.58b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.58-beta.zip)] - 2018-07-28**:
+**[0.58b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.58-beta.zip) - 2018-07-28**:
 * Cultures editor
 * Namesbase editor
 * Reworked lakes
@@ -186,27 +186,27 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Non-island maps (wip)
 * Bug fixes
 
-**[[0.57b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.57-beta.zip)] - 2018-06-17**:
+**[0.57b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.57-beta.zip) - 2018-06-17**:
 * Unified burg editor
 * Relief icons editor
 * New Options
 * Bug fixes
 
-**[[0.56b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.56-beta.zip)] - 2018-05-06**:
+**[0.56b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.56-beta.zip) - 2018-05-06**:
 * Performance improvement
 * Route editor
 * Countries and River editors fixes
 * Map saving and loading fixes
 * New loading screen
 
-**[[0.55b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.55-beta.zip)] - 2018-03-30**:
+**[0.55b](https://github.com/Azgaar/Fantasy-Map-Generator/archive/v0.55-beta.zip) - 2018-03-30**:
 * Demo version is moved to azgaar.github.io
 * Default map resolution is set to full-screen
 * 'About' tab in Options with project description and links
 * 'Share' buttons in 'About' tab
 * 'The version is obsolete' message to display on gist version
 
-**[[0.54b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/70ab7efaa966b91670d218cc3659c865ff900bbc)] - 2018-03-30**:
+**[0.54b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/70ab7efaa966b91670d218cc3659c865ff900bbc) - 2018-03-30**:
 * Countries editor
 * Burgs editor
 * Scale editor 
@@ -216,7 +216,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Remember editors position
 * River rendering method is simplified, now it works much faster
 
-**[[0.53b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/f217163cee6b662eddc20b7bab75296587008723)] - 2018-03-07**:
+**[0.53b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/f217163cee6b662eddc20b7bab75296587008723) - 2018-03-07**:
 * 'Graph size' option is usable now
 * 'Add River' button (click to auto-add a new River)
 * 'Paint Brushes' window is re-worked, Undo-Redo buttons added
@@ -230,7 +230,7 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Web-safe fonts added to default fonts list
 * Save/load buttons are moved to option footer
 
-**[[0.52b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/187961af7c4373567cbb726436281a2bf12393dd)] - 2018-02-26**:
+**[0.52b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/187961af7c4373567cbb726436281a2bf12393dd) - 2018-02-26**:
 * Image to Heightmap Converter
 * Roll back to Heightmap option
 * Rescale Dialog for Heightmap customization (draft)
@@ -239,14 +239,14 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Save/load function support for Firefox (direct Chrome dependency is removed)
 * Downloaded .png resolution is increased from 960x540 to 1920x1080
 
-**[[0.51b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/77a6076e5a7c6788bc66b5b8f8d0e664a888b782)] - 2018-02-10** ([offline version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) is [here](https://yadi.sk/d/utFHCBE33SJCzF)) - Style Editor update:
+**[0.51b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/77a6076e5a7c6788bc66b5b8f8d0e664a888b782) - 2018-02-10** ([offline version](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline) is [here](https://yadi.sk/d/utFHCBE33SJCzF)) - Style Editor update:
 * Stroke-width, stroke-dasharray, stroke-linecap for routes/borders
 * Size for burgs/labels
 * Color for cultures
 * Color scheme for heightmap
 * SVG filters
 
-**[[0.50b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/9ceb5b2d3adc820b02831bdb3e35b3231650e0aa)] - 2018-02-06**:
+**[0.50b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/9ceb5b2d3adc820b02831bdb3e35b3231650e0aa) - 2018-02-06**:
 * Heightmap templates
 * Template Editor
 * New CSS filters
@@ -254,13 +254,13 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 * Polygonal rivers
 * River Editor
 
-**[[0.49b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/be7a5f7647421256b302444b264ca618cc4c8b00)] - 2018-01-10**:
+**[0.49b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/be7a5f7647421256b302444b264ca618cc4c8b00) - 2018-01-10**:
 * Ocean layers selection
 
-**[[0.43b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/be7a5f7647421256b302444b264ca618cc4c8b00)] - 2018-01-03**:
+**[0.43b](http://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/be7a5f7647421256b302444b264ca618cc4c8b00) - 2018-01-03**:
 * Save map
 * Load map
 * Graph size option
 
-**[[0.1b](https://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/581c7172035ed41f0bcf2403943e6a1852683c6d)] - 2017-03-20**:
+**[0.1b](https://bl.ocks.org/Azgaar/b845ce22ea68090d43a4ecfb914f51bd/581c7172035ed41f0bcf2403943e6a1852683c6d) - 2017-03-20**:
 * First published version
