@@ -10,7 +10,7 @@ The performance mainly depends on the number of visible elements and visible map
 * When generating maps, set _Points number_ to 10K. Points (cells) number highly affects performance. 
 * Toggle off map and element filters.
 * Close all irrelevant browser tabs and applications.
-* Use a leading edge browser (fresh version on Chrome, Edge or Opera).
+* Use a leading edge browser (fresh version on Chrome, Edge or Opera). Firefox is reported to be significantly slower.
 
 ### Who owns the maps created?
 You. The Generator is licensed under [MIT license](https://github.com/Azgaar/Fantasy-Map-Generator/blob/master/LICENSE) and derivative works such as maps are free of charge. You can sell them or make them available for free.
