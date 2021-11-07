@@ -8,6 +8,8 @@ Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see
 
 **Current small updates**:
 * 4 new textures
+* Province capture logic rework
+* Button to release all provinces
 ---
 
 **[1.7](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.7.zip) - 2021-10-06**:
