@@ -12,7 +12,7 @@ The project is under active development. Join our [Discord server](https://disco
 [Blog](https://azgaar.wordpress.com/) | 
 [Development board](https://trello.com/b/7x832DG4/fantasy-map-generator)
 
-## How can I use the tool?
+## How can I use the tool? test
 
 * *Exploration* - click on the _New map!_ button to get a random map. Open the _Layers_ tab (press <kbd>Tab</kbd>) and select a desired layers preset. Zoom in and explore the generated world
 
