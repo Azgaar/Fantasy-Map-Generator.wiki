@@ -6,7 +6,7 @@ Notable changes to the project should be documented in this file. To use an old 
 
 Check [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
-**Current small updates**:
+**[Current version](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip)**:
 * 4 new textures
 * Province capture logic rework
 * Button to release all provinces
