@@ -5,7 +5,7 @@ All .map files created after 0.61b are compatible with the current version. Just
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in any modern browser. Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
 **[Current version](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip)** (_non-breaking changes only_):
-* Burg temperature graph [1.72]
+* Burg temperature graph by Kerravitarr [1.72]
 * 4 new textures [1.71]
 * Province capture logic rework [1.71]
 * Button to release all provinces [1.71]
