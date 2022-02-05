@@ -6,7 +6,7 @@ Notable changes to the project should be documented in this file. To use an old 
 
 **[Current version](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip)** (_non-breaking changes only_):
 * New style preset: Cyberpunk by _Terraria Eyeball with Salt in it_
-* Dissallow local usage without server
+* Disallow local usage without server
 * Burg temperature graph by _Kerravitarr_ [1.72]
 * 4 new textures [1.71]
 * Province capture logic rework [1.71]
