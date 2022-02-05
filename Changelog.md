@@ -11,6 +11,7 @@ Notable changes to the project should be documented in this file. To use an old 
 * 4 new textures [1.71]
 * Province capture logic rework [1.71]
 * Button to release all provinces [1.71]
+* Limit military units by biome, state, culture and religion [1.71]
 ---
 
 **[1.7](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.7.zip) - 2021-10-06**:
