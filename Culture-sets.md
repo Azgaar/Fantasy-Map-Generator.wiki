@@ -10,7 +10,7 @@ A culture set is a collection of cultures to be displayed in the same map.
 
 ### All-world
 * Shwazen: It represents proto-Germanic and Germanic peoples of different times and places. Namesbase: German. [More info about Germanic culture](https://en.wikipedia.org/wiki/Germanic_culture).
-* Angshire: It encompasses cultures of England. Namesbase: English. [More info about Angshire culture](https://en.wikipedia.org/wiki/Culture_of_the_United_Kingdom).
+* Angshire: It encompasses cultures of England. Namesbase: English. [More info about Angshire culture](https://en.wikipedia.org/wiki/Culture_of_England).
 * Luari: Represents a culture of France. Namesbase: French.  [More info about French culture](https://en.wikipedia.org/wiki/Culture_of_France).
 * Tallian: A culture in Italy after the fall of the roman empire. It can be imagined as venetian or any other italian culture. Namesbase: Italian. [More info about Italian culture](https://en.wikipedia.org/wiki/Culture_of_Italy).
 * Astellian: A culture in Spain after the fall of the roman empire. Can be [House of Trastámara](https://en.wikipedia.org/wiki/House_of_Trastámara), maybe [Habsburg Spain](https://en.wikipedia.org/wiki/Habsburg_Spain) or any other time period of Spain. Namesbase: Spanish. [More info about Spanish culture](https://en.wikipedia.org/wiki/Culture_of_Spain).
