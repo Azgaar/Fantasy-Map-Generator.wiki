@@ -1,4 +1,4 @@
-**Fantasy Map Generator** is a web-tool, but it can be run offline if previously downloaded. Download [the archive](https://github.com/Azgaar/Fantasy-Map-Generator/archive/master.zip), then unzip it to any folder and open the _index.html_ file in browser. I recommend using Google Chrome or Firefox.
+**Fantasy Map Generator** is a web-tool, but it can be run offline if previously downloaded. Download [the archive](https://github.com/Azgaar/Fantasy-Map-Generator/archive/master.zip) and unzip it to any folder. Then you need to run a local web-server, follow [the instructions](Run-FMG-locally). 
 
 *Known Limitations:*
 
