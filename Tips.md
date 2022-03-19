@@ -15,4 +15,4 @@ The tips below can help if you are facing problems with performance on zooming a
 * Do not generate too big maps (use the Points number = 10K)
 
 ### Working offline
-Yo do not need Internet connection to use the tool. You can just download it and then open it in your browser. For the details see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline
+Yo do not need Internet connection to use the tool. You can download it and then open it in your browser using local web-server. For the details see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Working-offline
