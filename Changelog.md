@@ -5,6 +5,12 @@ All .map files created after 0.61b are compatible with the current version. Just
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in any modern browser. Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
 **[Current version](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip)**:
+* _no significant changes yet_
+---
+
+**[1.8](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.8.zip) - 2022-04-26**:
+* Submap tool by _Goteguru_
+* Resample tool by _Goteguru_
 * Pre-defined heightmaps [1.732]
 * Advanced notes editor [1.731]
 * Zones editor: fitler by type by _Avengium_ and _Azgaar_ [1.73] 
@@ -17,7 +23,6 @@ Notable changes to the project should be documented in this file. To use an old 
 * Province capture logic rework [1.71]
 * Button to release all provinces [1.71]
 * Limit military units by biome, state, culture and religion [1.71]
----
 
 **[1.7](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.7.zip) - 2021-10-06**:
 * New marker types
