@@ -9,8 +9,8 @@ Notable changes to the project should be documented in this file. To use an old 
 ---
 
 **[1.8](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.8.zip) - 2022-04-26**:
-* Submap tool by _Goteguru_
-* Resample tool by _Goteguru_
+* Submap tool by _Goteguru_ [1.732]
+* Resample tool by _Goteguru_ [1.732]
 * Pre-defined heightmaps [1.732]
 * Advanced notes editor [1.731]
 * Zones editor: fitler by type by _Avengium_ and _Azgaar_ [1.73] 
