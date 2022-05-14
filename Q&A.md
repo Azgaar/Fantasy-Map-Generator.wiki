@@ -51,16 +51,16 @@ Modern technologies allow any web-application to be turned into a desktop applic
 To update the version just clean up the cache (<key>Alt</key> -> Window -> Clean stored data). For some users desktop application can be a bit faster than web application.
 
 ### Which browsers are supported?
-The Generator should work in any modern browser, but it is developed using the latest version of the Google Chrome. I also try to support the latest Mozilla Firefox version. Edge 79 and later will also work. Latest Opera and Yandex Browser should work as well. Outdated browsers like Internet Explorer are not supported.
+The Generator should work in any modern browser, but it is developed using the latest version of the Google Chrome. I also try to support the latest Mozilla Firefox version, but Firefox is reported to have worse performance. Edge 79 and later will also work. Latest Opera and Yandex Browser should work fine as well. Safari has very low performance. Outdated browsers like Internet Explorer are not supported.
 
 ### Can I use the Generator on mobile?
-You can, but I doubt you will enjoy it. The Generator GUI is not suitable for mobile devices and performance is subpar. In general, I would say mobile devices are not supported.
+You can, but I doubt you will enjoy the experience. The Generator GUI is not suitable for mobile devices and performance is subpar. In general, I would say mobile devices are not supported.
 
 ### What about non-English localization?
-Localization is planned, but not ready from coding side. Once my part with code support is done, I will inform the community to help me with actual translations. 
+Localization is planned, but not ready from coding side. Once my part with code support is done, I will inform the community to help me with actual translations. Preparation can take a lot of time as it's not a current priority.
 
 ### What does _Azgaar_ mean?
-It's my nickname, it has no meaning. It can be spelled _Azgaar_, _Azgar_, or even _Azgarr_, depending on the platform. The name of the tool is _Azgaar's Fantasy Map generator_, pointing to me as creator. The short form is _FMG_.
+It's my nickname, it has no meaning. It can be spelled _Azgaar_, _Azgar_, or _Azgarr_ depending on the platform. The name of the tool is _Azgaar's Fantasy Map generator_, pointing to me as creator. The short form is _FMG_.
 
 ### You've mentioned a Medieval Dynasty simulator. What is it?
 It's my meta-project. A CK2-style genealogical game focused on genetics. Generally a wedding/dynasty breeding simulator (see the [screenshot](https://i2.wp.com/azgaar.files.wordpress.com/2018/02/screenshot-2018-2-9-dynasty-v0-11.png)). It's in pre-alpha and currently on hold, so no demo is available. 
@@ -68,19 +68,20 @@ It's my meta-project. A CK2-style genealogical game focused on genetics. General
 ### How can I help to improve the Generator?
 Just use it, log defects and suggest enhancements (please use the [issues](https://github.com/Azgaar/Fantasy-Map-Generator/issues) page for both cases). Share the Generator link within your community! Post on FB, Twitter etc. 
 
-We also need a good video-tutorial. Please contact me if you have a video-blog and want to help.
+We need a good video-tutorial. Please contact me if you have a video-blog and want to help.
 
-Professional help from coders / UI designers would also be highly appreciated. 
-It would be great if a native speaker could submit spelling/grammar corrections as well (including this wiki).
+Professional help from coders / UI designers is highly appreciated.
+
+We also accept donations on [Patreon](https://www.patreon.com/azgaar).
 
 ### What is the team behind the project?
-There is no team, but there is a Community. The tool is created by me, Azgaar. The community is based on our Reddit and Discord servers. Community moderators and people who helped me a lot are EvolvedExperiment and Dopu. Thanks for [contributors](https://github.com/Azgaar/Fantasy-Map-Generator/graphs/contributors) and all our community members.
+There is no team, but there is a Community. The tool is created by me, Azgaar. The community is based on our Reddit and Discord servers. Community moderators and people who helped me a lot are EvolvedExperiment, Dopu and Goteguru. Thanks for [contributors](https://github.com/Azgaar/Fantasy-Map-Generator/graphs/contributors) and all our community members.
 
 ### Do you accept donations?
 Yes, you can support the project on [Patreon](https://www.patreon.com/azgaar). If you don't want to pay monthly, you are able to decline the donation at any moment in time. Other donation platforms are not supported.
 
 ### Is there a place where I can discuss the Generator, share created maps and so on?
-Yes, we have a dedicated [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/). Both have active and supporting community.
+Yes, we have a dedicated [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit community](https://www.reddit.com/r/FantasyMapGenerator/). Both have very active and supporting community.
 
 ### How can I contact you directly?
 Please PM me on Discord or [send me an email](mailto:azgaar.fmg@yandex.com).
