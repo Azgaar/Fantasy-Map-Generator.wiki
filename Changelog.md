@@ -5,9 +5,9 @@ All .map files created after 0.61b are compatible with the current version. Just
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in any modern browser. Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
 **[Current version](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip)**:
-* PWA Installation [1.811]
-* 14 new fonts [1.81]
-* Caching [1.81]
+* PWA Installation [1.81.1]
+* 14 new fonts [1.81.0]
+* Caching [1.81.0]
 ---
 
 **[1.8](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.8.zip) - 2022-04-26**:
