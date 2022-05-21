@@ -1,10 +1,13 @@
-#### The current stable version is available [here](https://azgaar.github.io/Fantasy-Map-Generator)
-
 All .map files created after 0.61b are compatible with the current version. Just load them and click OK to get auto-updated. Incompatible version 0.61b is available [here](https://azgaar.github.io/Fantasy-Map-Generator-old).
 
 Notable changes to the project should be documented in this file. To use an old version click on a link to download an archive, then unzip _all files_ to any folder and open the _index.html_ file in any modern browser. Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to see what is planned.
 
-**[Current version](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip)**:
+# Current version
+
+The current stable version is available [here](https://azgaar.github.io/Fantasy-Map-Generator). If you want to run it locally, download [zip archive](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip).
+
+Recent changes:
+
 * New heightmap template - Fractious [1.83.0]
 * Template Editor - mask and invert steps [1.83.0]
 * Cultures editor - load script dynamically [1.82.2]
@@ -13,6 +16,8 @@ Notable changes to the project should be documented in this file. To use an old 
 * 14 new fonts [1.81.0]
 * Caching [1.81.0]
 ---
+
+# Historical releases
 
 **[1.8](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.8.zip) - 2022-04-26**:
 * Submap tool by _Goteguru_ [1.732]
