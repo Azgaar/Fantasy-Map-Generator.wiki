@@ -8,6 +8,8 @@ The current stable version is available [here](https://azgaar.github.io/Fantasy-
 
 Recent changes:
 
+* Heightmap selection screen [1.84.0] - to be deployed
+* Dialogs optimization for mobile [1.84.0] - to be deployed
 * New heightmap template - Fractious [1.83.0]
 * Template Editor - mask and invert steps [1.83.0]
 * Cultures editor - load script dynamically [1.82.2]
