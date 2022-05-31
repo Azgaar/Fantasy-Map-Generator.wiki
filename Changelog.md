@@ -8,8 +8,8 @@ The current stable version is available [here](https://azgaar.github.io/Fantasy-
 
 Recent changes:
 
-* Heightmap selection screen [1.84.0] - to be deployed
-* Dialogs optimization for mobile [1.84.0] - to be deployed
+* Heightmap selection screen [1.84.0]
+* Dialogs optimization for mobile [1.84.0]
 * New heightmap template - Fractious [1.83.0]
 * Template Editor - mask and invert steps [1.83.0]
 * Cultures editor - load script dynamically [1.82.2]
@@ -26,7 +26,7 @@ Recent changes:
 * Resample tool by _Goteguru_ [1.732]
 * Pre-defined heightmaps [1.732]
 * Advanced notes editor [1.731]
-* Zones editor: fitler by type by _Avengium_ and _Azgaar_ [1.73] 
+* Zones editor: filter by type by _Avengium_ and _Azgaar_ [1.73] 
 * Color picker: new hatches by _Avengium_ and _evolvedexperiment_ [1.73]
 * New style preset: Atlas by _LordGnome_ [1.722]
 * New style preset: Cyberpunk by _Terraria Eyeball with Salt in it_ [1.721]
