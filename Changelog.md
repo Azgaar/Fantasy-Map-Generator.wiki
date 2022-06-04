@@ -7,7 +7,7 @@ Notable changes to the project should be documented in this file. To use an old 
 The current stable version is available [here](https://azgaar.github.io/Fantasy-Map-Generator). If you want to run it locally, download [zip archive](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip).
 
 Recent changes:
-
+* Adjective generation rules improvement [1.84.12]
 * Heightmap selection screen [1.84.0]
 * Dialogs optimization for mobile [1.84.0]
 * New heightmap template - Fractious [1.83.0]
