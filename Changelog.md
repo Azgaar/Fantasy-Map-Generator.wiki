@@ -7,6 +7,7 @@ Notable changes to the project should be documented in this file. To use an old 
 The current stable version is available [here](https://azgaar.github.io/Fantasy-Map-Generator). If you want to run it locally, download [zip archive](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip).
 
 Recent changes:
+* Load from cloud: change format and order in dropdown [1.85.00]
 * Adjective generation rules improvement [1.84.12]
 * Heightmap selection screen [1.84.0]
 * Dialogs optimization for mobile [1.84.0]
