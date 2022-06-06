@@ -16,7 +16,7 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
-* Multi-parental cultures and religions hierarchy trees [1.86.00] - wip
+* Multi-parental cultures and religions hierarchy trees [1.86.00]
 * Load from cloud: change format and order in dropdown [1.85.00]
 * Adjective generation rules improvement [1.84.12]
 * Heightmap selection screen [1.84.0]
