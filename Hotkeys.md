@@ -70,6 +70,7 @@ Tools:
 * <kbd>Shift</kbd> + <kbd>Q</kbd> - edit Units
 * <kbd>Shift</kbd> + <kbd>O</kbd> - edit Notes
 
+* <kbd>Shift</kbd> + <kbd>A</kbd> - open Data Charts
 * <kbd>Shift</kbd> + <kbd>T</kbd> - open Burgs Overview
 * <kbd>Shift</kbd> + <kbd>V</kbd> - open Rivers Overview
 * <kbd>Shift</kbd> + <kbd>M</kbd> - open Military Overview
