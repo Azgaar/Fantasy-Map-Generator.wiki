@@ -34,7 +34,7 @@ In the Save... menu of the Generator there is an option _.json_ to save the cell
 
 ![Steps](https://azgaar.files.wordpress.com/2019/09/add_vectorlayer.png)
 
-Choose the saved .geojson file. It should be set up correctly as well, but doesn't show much. For the biomes, a prepared style can be found [here](https://cdn.discordapp.com/attachments/587406457725779968/620223029267398657/Style_Biomes.qml). Load it for the new layer you just created and the biomes should show up.
+Choose the saved .geojson file. It should be set up correctly as well, but doesn't show much. For the biomes, a prepared style can be found [here](https://cdn.discordapp.com/attachments/587406457725779968/620223029267398657/Style_Biomes.qml). Load it for the new layer you just created and the biomes should show up (click on the properties of the initial "cells" layer and then in the symbology tab of the options, you click style then load.)
 
 ![Steps](https://azgaar.files.wordpress.com/2019/09/add_vectorlayer2.png)
 
