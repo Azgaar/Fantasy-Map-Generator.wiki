@@ -5,10 +5,27 @@ Markers are icons on the map representing a point of interest, e.g. a battlefiel
 After map generation, the markers are randomly generated according to a set of criteria (e.g. bridges can only appear on rivers), and you can add your own markers anywhere you want.  Each randomly generated marker has some randomly generated relevant notes attached.  Notes on both randomly generated markers and manually added markers can be edited.  Notes can have different fonts which you can edit in the notes editor.  You can also edit properties for markers like the icon, icon size, and position.  Icons have to be from a list of icons, or you can add a new icon which must be a unicode character.  Custom icons are not possible at the moment.  To edit a marker, click the marker icon.  A small window with marker properties will appear.  You can edit notes using the bottom-left button.
 
 ## Special markers
-There are special markers for dungeons, which link to Watabou's one-page dungeon generator (https://watabou.itch.io/one-page-dungeon).  These special markers show a preview in the notes.  In the notes editor, click on the <> button to show the HTML code used for the preview.  You can use the same text to generate your own previews to images.  The text is below:
+There are special markers for dungeons, which link to Watabou's one-page dungeon generator (https://watabou.itch.io/one-page-dungeon).  These special markers show a preview in the notes.  In the notes editor, click on the <> button to show the HTML code used for the preview.  You can use the same text to generate your own previews to dungeons.  The text is below:
 
 `<div>Undiscovered dungeon. See <a href="https://watabou.github.io/one-page-dungeon/?seed=573621350629" target="_blank" rel="noopener">One page dungeon</a></div>`
 `<p><iframe src="https://watabou.github.io/one-page-dungeon/?seed=573621350629" sandbox="allow-scripts allow-same-origin"></iframe></p>`
+
+
+You can create an image preview using the <> button and text similar to this:
+
+`<p>Ruins of an ancient city. Untold riches may lie within.</p>`
+`<p>&nbsp;</p>`
+`<img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Peru_Machu_Picchu_Sunrise.jpg" alt="Machu Picchu at sunrise" width="150" height="200" />`
+
+
+You can also make a clickable link with an image preview:
+
+`<p>Ruins of an ancient city. Untold riches may lie within.</p>`
+`<p>&nbsp;</p>`
+`<a href="https://yourwebsitehere.com">`
+`<img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Peru_Machu_Picchu_Sunrise.jpg" alt="Machu Picchu at sunrise" width="150" height="200" />`
+`</a>`
+
 
 ## Marker criteria
 Criteria and types of randomly added markers are below:
