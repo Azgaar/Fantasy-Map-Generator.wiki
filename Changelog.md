@@ -16,6 +16,7 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+* Heightmap brushes: linear edit option [1.88.00]
 * Data charts screen [1.87.00]
 * Hierarchy tree UX improvement [1.86.06]
 * Multi-parental cultures and religions hierarchy trees [1.86.00]
