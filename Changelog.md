@@ -17,6 +17,8 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 
 Recent changes:
 * Heightmap brushes: linear edit option [1.88.00]
+* Simplify style on 'optimizeSpeed' rendering [1.87.15]
+* Levantine names base and culture changes [1.87.14]
 * Data charts screen [1.87.00]
 * Hierarchy tree UX improvement [1.86.06]
 * Multi-parental cultures and religions hierarchy trees [1.86.00]
