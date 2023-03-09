@@ -68,7 +68,7 @@ Please see [template editor](../wiki/Heightmap-template-editor)
 * ![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/upload.png) - Upload image
     * Here you can upload the image you’d like to convert into a Heightmap.
     * You can upload colored or b/w images.
-    * Recommended are b/w images with black beeing ocean
+    * Recommended are b/w images with black being ocean
 * ![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/auto.png) - Auto-assign colors based on luminosity
     * This option assigns the colors to heights based on their luminosity.
 * ![](https://github.com/Kamau97/storage/blob/master/Azgaar's/heightmap/auto2.png) - Auto-assign colors based on hue
