@@ -10,7 +10,7 @@ Also, at this time, it is the only way to zoom from world map to street view wit
 
 What GIS does not do is creating a map, it's made to deal with the real world, it doesn't generate random maps or invent cultures and religions. This is where Fantasy Map Generator comes in order to merge generated data with whatever other data you have in your game and to create an interactive read-only map view.
 
-Here is a fantasy world made with the Fantasy Map Generator and exported to GIS tools: https://notveryprofessional.com/dragoneye/atlas/Auseka
+Here is a fantasy world made with the Fantasy Map Generator and exported to GIS tools: https://lemuria.org/dragoneye/atlas/Auseka
 
 
 # Quantum GIS
