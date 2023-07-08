@@ -16,6 +16,9 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+* Autosave [1.89.29]
+* Google translation support
+* Religions can be edited and redrawn like cultures
 * Lock states, provinces, cultures, and religions from regeneration by _[Minivera](https://github.com/Minivera)_ [1.89.00]
 * Heightmap brushes: linear edit option [1.88.00]
 * Simplify style on 'optimizeSpeed' rendering [1.87.15]
