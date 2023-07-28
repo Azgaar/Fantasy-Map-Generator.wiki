@@ -6,6 +6,7 @@ _**Fantasy Map Generator**_ (FMG) is a free tool that [procedurally generates](h
 
 The project is under active development. Join our [Discord server](https://discordapp.com/invite/X7E84HU) and [Reddit forum](https://www.reddit.com/r/FantasyMapGenerator) for the latest updates and to get help from the community.
 
+[Q&A](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A) | 
 [Quick Start Tutorial](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Quick-Start-Tutorial) | 
 [Current Generator version](https://azgaar.github.io/Fantasy-Map-Generator/) | 
 [Changelog](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Changelog) | 
