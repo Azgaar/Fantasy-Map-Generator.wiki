@@ -16,6 +16,18 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+_now significant changes yet_
+---
+
+# Releases
+
+**[1.9](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.9.zip) - 2023-08-06**:
+
+* North and South Poles temperature can be set independently by _[StempunkDev](https://github.com/StempunkDev)_
+* More than 70 new heraldic charges by _[Blipz](https://github.com/Blipz)_
+* Multi-color heraldic charges support by _[Blipz](https://github.com/Blipz)_
+* New 3D scene options and improvements by _[yldrefruz](https://github.com/yldrefruz)_
+* Type selection for marker placement by _[elad-haviv](https://github.com/elad-haviv)_
 * Autosave [1.89.29]
 * Google translation support
 * Religions can be edited and redrawn like cultures
@@ -37,9 +49,6 @@ Recent changes:
 * PWA Installation [1.81.1]
 * 14 new fonts [1.81.0]
 * Caching [1.81.0]
----
-
-# Releases
 
 **[1.8](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.8.zip) - 2022-04-26**:
 * Submap tool by _Goteguru_ [1.732]
