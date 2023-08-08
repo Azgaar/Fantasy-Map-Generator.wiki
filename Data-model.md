@@ -132,7 +132,7 @@ Burgs (settlements) data is stored as an array of objects with strict element or
 * `feature`: `number` - burg feature id (id of a landmass)
 * `population`: `number` - burg population in population points
 * `type`: `string` - burg type, see [culture types](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Culture_types)
-* `coa`: `object | string` - emblem object, data model is the same as in [Armoria](https://github.com/Azgaar/Armoria) and covered in [API documentation](https://github.com/Azgaar/armoria-api#readme). If emblem is loaded by user, then the value is `custom` and cannot be displayed in Armoria
+* `coa`: `object | string` - emblem object, data model is the same as in [Armoria](https://github.com/Azgaar/Armoria) and covered in [API documentation](https://github.com/Azgaar/armoria-api#readme). The only additional fields are optional `size`: `number`, `x`: `number` and `y`: `number` that controls the emblem position on the map (if it's not default). If emblem is loaded by user, then the value is `custom` and cannot be displayed in Armoria
 * `MFCG`: `number` - burg seed in [Medieval Fantasy City Generator](https://watabou.github.io/city-generator) (MFCG). If not provided, seed is combined from map seed and burg id
 * `link`: `string` - custom link to burg in MFCG. `MFCG` seed is not used if link is provided
 * `capital`: `number` - `1` if burg is a capital, `0` if not (each state has only 1 capital)
@@ -169,7 +169,7 @@ States (countries) data is stored as an array of objects with strict element ord
 * `campaigns`: `object[]` - wars the state participated in. The was is defined as `start`: `number` (year), `end`: `number` (year), `name`: `string`
 * `alert`: `number` - state war alert, see [military forces page](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Military-Forces)
 * `military`: `object[]` - list of state regiments, see [military forces page](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Military-Forces)
-* `coa`: `object | string` - emblem object, data model is the same as in [Armoria](https://github.com/Azgaar/Armoria) and covered in [API documentation](https://github.com/Azgaar/armoria-api#readme). If emblem is loaded by user, then the value is `custom` and cannot be displayed in Armoria
+* `coa`: `object | string` - emblem object, data model is the same as in [Armoria](https://github.com/Azgaar/Armoria) and covered in [API documentation](https://github.com/Azgaar/armoria-api#readme). The only additional fields are optional `size`: `number`, `x`: `number` and `y`: `number` that controls the emblem position on the map (if it's not default). If emblem is loaded by user, then the value is `custom` and cannot be displayed in Armoria
 * `lock`: `boolean` - `true` if state is locked (not affected by regeneration)
 * `removed`: `boolean` - `true` if state is removed
 
@@ -188,7 +188,7 @@ Provinces data is stored as an array of objects with strict element order. Eleme
 * `cells`: `number` - number of cells within the province
 * `rural`: `number` - rural (non-burg) population of province cells. In population points
 * `urban`: `number` - urban (burg) population of state province. In population points
-* `coa`: `object | string` - emblem object, data model is the same as in [Armoria](https://github.com/Azgaar/Armoria) and covered in [API documentation](https://github.com/Azgaar/armoria-api#readme). If emblem is loaded by user, then the value is `custom` and cannot be displayed in Armoria
+* `coa`: `object | string` - emblem object, data model is the same as in [Armoria](https://github.com/Azgaar/Armoria) and covered in [API documentation](https://github.com/Azgaar/armoria-api#readme). The only additional fields are optional `size`: `number`, `x`: `number` and `y`: `number` that controls the emblem position on the map (if it's not default). If emblem is loaded by user, then the value is `custom` and cannot be displayed in Armoria
 * `lock`: `boolean` - `true` if province is locked (not affected by regeneration)
 * `removed`: `boolean` - `true` if province is removed
 
