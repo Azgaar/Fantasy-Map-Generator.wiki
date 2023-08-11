@@ -16,7 +16,9 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
-_now significant changes yet_
+* State Labels placement 'raycasting' algorithm [1.92.00]
+* Emblems data model change and positioning fixes [1.91.00]
+* Texture format change from base64 to url [1.90.02]
 ---
 
 # Releases
