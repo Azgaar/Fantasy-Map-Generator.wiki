@@ -9,7 +9,7 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
-* Save files compression (file extension is changed to `.gz`) [1.93.00]
+* Save files compression (file extension is changed to `.gz`) by _[yldrefruz](https://github.com/yldrefruz)_ [1.93.00]
 * State Labels placement 'raycasting' algorithm [1.92.00]
 * Emblems data model change and positioning fixes [1.91.00]
 * Texture format change from base64 to url [1.90.02]
