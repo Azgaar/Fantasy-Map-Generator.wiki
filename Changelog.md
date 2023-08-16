@@ -11,6 +11,7 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 Recent changes:
 * Auto-load of the last saved map is back to optional [1.93.00]
 * Save files compression (file extension is changed to `.gz`) by _[yldrefruz](https://github.com/yldrefruz)_ [1.93.00]
+ <br>-> Rolled back in [1.93.02] due to the time the compression takes on big maps and limited browser support
 * State Labels placement 'raycasting' algorithm [1.92.00]
 * Emblems data model change and positioning fixes [1.91.00]
 * Texture format change from base64 to url [1.90.02]
