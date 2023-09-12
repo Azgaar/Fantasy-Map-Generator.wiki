@@ -97,7 +97,7 @@ Structure:
         "northPole": -30,
         "southPole": -25
       },
-      "winds": [225, 45, 225, 315, 135, 315],
+      "winds": [225,45,225,315,135,315],
       "precipitation": 100
     },
     "geography": {
@@ -130,6 +130,13 @@ Structure:
           "rate": 1,
           "density": 10
         }
+      }
+    },
+    "rulers": {
+      "0": {
+        "i": 0,
+        "type": "ruler",
+        "points": [[0,0],[642,17]],
       }
     },
     "military": {
