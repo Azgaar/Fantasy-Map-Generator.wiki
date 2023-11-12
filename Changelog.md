@@ -9,6 +9,7 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+* Ability to define custom heightmap color scheme [1.93.12]
 * Random encounter markers - integration with [Deorum](https://deorum.vercel.app) [1.93.04]
 * Auto-load of the last saved map is back to optional [1.93.00]
 * Save files compression (file extension is changed to `.gz`) by _[yldrefruz](https://github.com/yldrefruz)_ [1.93.00]
