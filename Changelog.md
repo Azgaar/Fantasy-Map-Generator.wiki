@@ -9,6 +9,7 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+* Vignette layer [1.95.00]
 * Fit loaded maps to the current canvas size [1.94.00]
 * Ability to define custom heightmap color scheme [1.93.12]
 * Random encounter markers - integration with [Deorum](https://deorum.vercel.app) [1.93.04]
