@@ -9,6 +9,8 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+* Ocean heightmap rendering [1.96.00]
+* Scale bar styling [1.96.00]
 * Vignette layer [1.95.00]
 * Fit loaded maps to the current canvas size [1.94.00]
 * Ability to define custom heightmap color scheme [1.93.12]
