@@ -46,7 +46,6 @@ Please note that some functions like alternative Fonts or Styles are not availab
 Modern technologies allow any web-application to be turned into a desktop application that supports all features of the web app. There are 3 options supported:
 * Chrome App. A shortcut app can be created in Chrome in just three clicks without installation: `Settings => More Tools => Create Shortcut...`.
 * PWA. Chromium-based browsers (Chrome, Edge, Opera, etc.) in Windows will prompt you with a big button 'Install'. Just click on it and confirm the installation. The installed tool will be added to your desktop and opened automatically. You can also create a shortcut (app) manually, see [how to do it in Chrome](https://support.google.com/chrome_webstore/answer/3060053).
-* Electron. Download an archive with App for your architecture from the [current release page](https://github.com/Azgaar/Fantasy-Map-Generator/releases/tag/current). Please note the Electron is outdated and shows a scary popup on startup. You can ignore it and continue to the this version or consider using the options above.
 
 All versions require internet connection for the first run. Once app data is loaded to the memory, it may work offline with some limitations.
 
