@@ -9,18 +9,16 @@ Structure:
 ```yaml
 {
   "meta": {
-    "seed": "342342342323",
-    "generatedAt": "2023-09-11T23:36:17.227Z",
-    "savedAt": "2023-09-11T23:42:31.748Z",
-    "revision": 2,
-    "version": {
-      "initial": "1.91.12",
-      "current": "1.93.03"
-    },
-    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36",
     "copyright": "Azgaar's Fantasy Map Generator",
     "license": "MIT",
-    "source": "http://azgaar.github.io/Fantasy-Map-Generator"
+    "source": "http://azgaar.github.io/Fantasy-Map-Generator",
+    "seed": "342342342323",
+    "createdOn": "2023-09-11T23:36:17.227Z",
+    "updatedOn": "2023-09-11T23:42:31.748Z",
+    "revision": 2,
+    "initialVersion": "1.91.12",
+    "currentVersion": "1.93.03",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36"
   },
   "settings": {
     "graph": {
