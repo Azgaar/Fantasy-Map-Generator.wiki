@@ -9,6 +9,7 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+* Renamed windrose element [1.98.00]
 * Village map preview [1.97.00]
 * Ocean heightmap rendering [1.96.00]
 * Scale bar styling [1.96.00]
