@@ -17,7 +17,7 @@ Also see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-
 
 # Releases
 
-** [1.99](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.99.zip) - 2024-08-15**:
+**[1.99](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.99.zip) - 2024-08-15**:
 
 * New routes generation algorithm [1.99.00]
 * Routes overview tool [1.99.00]
