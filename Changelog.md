@@ -12,6 +12,13 @@ Recent changes:
 * Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip.
 
 Also see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline.
+
+---
+
+# Releases
+
+** [1.99](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.99.zip) - 2024-08-15**:
+
 * New routes generation algorithm [1.99.00]
 * Routes overview tool [1.99.00]
 * Configurable longitude [1.98.01]
@@ -30,9 +37,6 @@ Also see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-
 * State Labels placement 'raycasting' algorithm [1.92.00]
 * Emblems data model change and positioning fixes [1.91.00]
 * Texture format change from base64 to url [1.90.02]
----
-
-# Releases
 
 **[1.9](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.9.zip) - 2023-08-06**:
 
