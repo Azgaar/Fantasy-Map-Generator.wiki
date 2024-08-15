@@ -9,6 +9,11 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 # Current version
 
 Recent changes:
+* Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip.
+
+Also see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline.
+* New routes generation algorithm [1.99.00]
+* Routes overview tool [1.99.00]
 * Configurable longitude [1.98.01]
 * Auto-apply changes checkbox for World Configurator [1.98.00]
 * Renamed windrose element [1.98.00]
