@@ -8,10 +8,11 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 
 # Current version
 
-Recent changes:
-* Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip.
+Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip. Also see [the wiki](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline).
 
-Also see https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline.
+Recent changes:
+
+* New style preset - Dark Seas by _[deuzeksmckinna](https://github.com/deuzeksmckinna)_
 
 ---
 
