@@ -12,7 +12,7 @@ Current version of the Fantasy Map Generator is the latest `master` branch. You 
 
 Recent changes:
 
-* New style preset - Dark Seas by _[deuzeksmckinna](https://github.com/deuzeksmckinna)_
+* New style preset - Dark Seas by _[deuzeksmckinna](https://github.com/deuzeksmckinna)_ [1.99.03]
 
 ---
 
