@@ -74,7 +74,7 @@ Professional help from coders / UI designers is highly appreciated.
 We also accept donations on [Patreon](https://www.patreon.com/azgaar).
 
 ### What is the team behind the project?
-There is no team, but there is a Community. The tool is created by me, Azgaar. The community is based on our Reddit and Discord servers. Community moderators and people who helped me a lot are EvolvedExperiment, Dopu and Goteguru. Thanks for [contributors](https://github.com/Azgaar/Fantasy-Map-Generator/graphs/contributors) and all our community members.
+There is no team, but there is a Community. The tool is created by me, Azgaar. The community is based on our Reddit and Discord servers. Thanks for [contributors](https://github.com/Azgaar/Fantasy-Map-Generator/graphs/contributors), Community moderators and all our community members.
 
 ### Do you accept donations?
 Yes, you can support the project on [Patreon](https://www.patreon.com/azgaar). If you don't want to pay monthly, you are able to decline the donation at any moment in time. Other donation platforms are not supported.
