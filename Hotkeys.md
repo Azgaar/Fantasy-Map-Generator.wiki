@@ -86,9 +86,3 @@ Tools:
 Heightmap editor:
 * <kbd>Ctrl</kbd> + <kbd>Z</kbd> - undo an action
 * <kbd>Ctrl</kbd> + <kbd>Y</kbd> - redo an action
-
-Display data in console (<kbd>F12</kbd> to open console):
-* <kbd>Alt</kbd> + <kbd>B</kbd> - log burgs data
-* <kbd>Alt</kbd> + <kbd>S</kbd> - log states data
-* <kbd>Alt</kbd> + <kbd>C</kbd> - log cultures data
-* <kbd>Alt</kbd> + <kbd>F</kbd> - log features data
