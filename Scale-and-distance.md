@@ -4,29 +4,30 @@ The map generator operates on a scale that you can adjust through the `Units` se
 
 ## Units editor
 
-The Units settings appear following the path Menu → Tools → edit → Units or using the shortcut `SHIFT` + `Q`. Once you open the Units Editor, you see several options.
-* Distance.
+The Units settings appear following the path Menu → Tools → edit Units or using the shortcut `SHIFT` + `Q`. Once you open the Units Editor, you see several options.
+* Distance
 * Altitude
 * Temperature
 * Population
+
 In the icons at the bottom of the Units editor are more options:
-* Linear ruler on the map.
-* Curve ruler, opisometer.
-* Route opisometer.
-* Planimeter.
-* Remove all rulers.
-* Restore default unit settings.
+* Linear ruler on the map
+* Curve ruler, opisometer
+* Route opisometer
+* Planimeter
+* Remove all rulers
+* Restore default unit settings
 
 ### Distance
 
 Here you can select the unit your maps are going to use. You can select from:
-* Mile (mi). This is a land mile.
-* Kilometer (km).
-* League (lg) this is a land league. Like all units, it will be used in all distances in the map, Whether sea or land.
-* Versta (vr). Russian length unit.
-* Nautical mile (nmi).
-* Nautical league (nlg).
-* Custom name.
+* Mile (mi). This is a land mile
+* Kilometer (km)
+* League (lg) this is a land league. Like all units, it will be used in all distances in the map, Whether sea or land
+* Versta (vr). Old Russian length unit
+* Nautical mile (nmi)
+* Nautical league (nlg)
+* Custom name
 
 Area unit name is just to customize the name of that unit.
 
