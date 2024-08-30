@@ -1,4 +1,4 @@
-The scale of a map refers to the ratio between a distance on the map and the corresponding distance in the world. In Azgaar's Fantasy Map Generator, you can customize this scale to fit the needs of your project.
+The scale of a map refers to the ratio between a distance on the map in pixels and the corresponding distance in the world. In Azgaar's Fantasy Map Generator, you can customize this scale to fit the needs of your project.
 
 The map generator operates on a scale that you can adjust through the "Units" settings. The scale impacts the way distances are measured and displayed on the map. This is used for states area, routes, zones and the size of the world.
 
