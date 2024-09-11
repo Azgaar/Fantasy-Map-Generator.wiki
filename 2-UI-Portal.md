@@ -6,10 +6,59 @@ TODO - add links to main UI wiki pages
 
 [Biomes](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.1-(Layers)-Biomes)
 
-[Texture](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3-(Layers-Tab)-Texture--layer)
+[Borders](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.2-(Layers)-Borders)
 
-[Heightmap](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.4-(Layers-Tab)-Heightmap-layer)
+[Cells](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.3-(Layers)-Cells)
 
+[Coordinates](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.4-(Layers)-Coordinates)
+
+[Cultures](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.5-(Layers)-Cultures)
+
+[Emblems](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.6-(Layers)-Emblems)
+
+[Grid](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.7-(Layers)-Grid)
+
+[Heightmap](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.8-(Layers)-Heightmap)
+
+[Ice](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.9-(Layers)-Ice)
+
+[Icons](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.10-(Layers)-Icons)
+
+[Labels](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.11-(Layers)-Labels)
+
+[Markers](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.12-(Layers)-Markers)
+
+[Military](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.13-(Layers)-Military)
+
+[Population](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.14-(Layers)-Population)
+
+[Precipitation](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.15-(Layers)-Precipitation)
+
+[Provinces](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.16-(Layers)-Provinces)
+
+[Relief](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.17-(Layers)-Relief)
+
+[Religions](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.18-(Layers)-Religions)
+
+[Rivers](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.19-(Layers)-Rivers)
+
+[Routes](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.20-(Layers)-Routes)
+
+[Rulers](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.21-(Layers)-Rulers)
+
+[Scale Bar](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.22-(Layers)-Scale-Bar)
+
+[States](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.23-(Layers)-States)
+
+[Temperature](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.24-(Layers)-Temperature)
+
+[Texture](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.25-(Layers)-Texture)
+
+[Vignette](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.26-(Layers)-Vignette)
+
+[Wind Rose](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.27-(Layers)-Wind-Rose)
+
+[Zones](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.28-(Layers)-Zones)
 
 # Style tab
 
