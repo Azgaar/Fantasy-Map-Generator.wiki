@@ -4,11 +4,12 @@ TODO - add links to main UI wiki pages
 
 ## Layers
 
+[Biomes](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.1-(Layers)-Biomes)
+
 [Texture](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3-(Layers-Tab)-Texture--layer)
 
 [Heightmap](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.4-(Layers-Tab)-Heightmap-layer)
 
-[Biomes](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/2.3.3.3.1-(Layers)-Biomes)
 
 # Style tab
 
