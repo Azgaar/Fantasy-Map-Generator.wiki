@@ -13,6 +13,8 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip. Also see [the wiki](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline).
 
 Recent changes:
+* AI Assistant Bot [1.105.00]
+* Layers rendering major refactoring [1.104.00]
 * Cell info: Geozone by _[Avengium](https://github.com/Avengium)_ [1.103.00]
 * Grid overlay: new types by _[Avengium](https://github.com/Avengium)_ [1.102.00]
 * Style: ability to set letter spacing by _[oriolowsky](https://github.com/oriolowsky)_ [1.101.00]
