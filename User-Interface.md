@@ -368,8 +368,6 @@ Default biomes:
 
 In general, the biomes are derived from the topographical map (which can be edited in tools or options), and from the temperature (which can be edited in configure world).
 
-# Layers
-
 ## Icons
 
 This layer shows the icons of the burgs. When this layer is on, when hovering a burg icon, an offer to edit it will be displayed, along with its name and its population will be displayed in the tooltip.
