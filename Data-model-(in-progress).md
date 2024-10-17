@@ -15,7 +15,6 @@ Structure:
     "copyright": "Azgaar's Fantasy Map Generator",
     "license": "MIT",
     "source": "http://azgaar.github.io/Fantasy-Map-Generator",
-    "seed": "342342342323",
     "initial": {
       "timestamp": "2023-09-11T23:36:17.227Z",
       "version": "2.1.12",
@@ -29,6 +28,7 @@ Structure:
     }
   },
   "settings": {
+    "seed": "342342342323",
     "graph": {
       "width": 1280,
       "heigh": 740,
