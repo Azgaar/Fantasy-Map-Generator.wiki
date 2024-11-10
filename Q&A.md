@@ -58,6 +58,9 @@ You can, but I doubt you will enjoy the experience. The Generator GUI is not sui
 ### What about non-English localization?
 Localization is planned, but not ready from the coding side. Once my part with code support is done, I will inform the community to help me with actual translations. Preparation can take a lot of time as it's not a current priority.
 
+### Can I embed the map to my website?
+Yes, you can and it's easy to do. Please follow the guide [here](https://sites.google.com/view/fantasy-map-generator-embedded/home).
+
 ### What does _Azgaar_ mean?
 It's my nickname, it has no meaning. The name of the tool is _Azgaar's Fantasy Map generator_, pointing to me as creator. The short form is _FMG_.
 
