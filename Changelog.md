@@ -12,7 +12,10 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 
 Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip. Also see [the wiki](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline).
 
-Recent changes:
+# Releases
+
+**[1.109](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.109.zip) - 2026-01-09**:
+* Burg Groups configuration and related logic [1.109.0]
 * Significantly reduce amount of ocean ice generated [1.108.3]
 * Ability to set custom image as Marker or Regiment icon (started by _[Issac411](Issac411)_) [1.107.00]
 * Submap and Transform tools rework [1.106.00]
@@ -25,10 +28,6 @@ Recent changes:
 * AI text generation for notes [1.99.06]
 * `slider-input` web component [1.99.05]
 * New style preset - Dark Seas by _[deuzeksmckinna](https://github.com/deuzeksmckinna)_ [1.99.03]
-
----
-
-# Releases
 
 **[1.99](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.99.zip) - 2024-08-15**:
 
