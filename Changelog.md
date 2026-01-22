@@ -14,6 +14,12 @@ Current version of the Fantasy Map Generator is the latest `master` branch. You 
 
 # Releases
 
+**[1.110](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.110.zip) - 2026-01-22**:
+* Overview dialogs search
+* Codebase migration to Vite by _[SheepFromHeaven](https://github.com/SheepFromHeaven)_
+
+From now on the tool CANNOT be run without the build step and uses Typescript for some files.
+
 **[1.109](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.109.zip) - 2026-01-09**:
 * Burg Groups configuration and related logic [1.109.0]
 * Significantly reduce amount of ocean ice generated [1.108.3]
