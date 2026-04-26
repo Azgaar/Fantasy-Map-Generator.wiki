@@ -19,6 +19,9 @@ Current version of the Fantasy Map Generator is the latest `master` branch. You 
 * Minimap [1.117.0]
 * Heightmap “Fill” brush [1.116.0]
 * Undo functionality to some Editors [1.116.0]
+* Ice Layer Data Model by _[StempunkDev](https://github.com/StempunkDev)_
+* Dropbox authentication fix
+* Refactor: modules migrations by _[SheepFromHeaven](https://github.com/SheepFromHeaven)_
 
 **[1.110](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.110.zip) - 2026-01-22**:
 * Overview dialogs search
