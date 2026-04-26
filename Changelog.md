@@ -14,7 +14,7 @@ Current version of the Fantasy Map Generator is the latest `master` branch. You 
 
 # Releases
 
-**[1.118](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.118.zip) - 2026-04-27**:
+**[1.119](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.119.zip) - 2026-04-27**:
 * Jagged coastlines [1.118.0]
 * Minimap [1.117.0]
 * Heightmap “Fill” brush [1.116.0]
