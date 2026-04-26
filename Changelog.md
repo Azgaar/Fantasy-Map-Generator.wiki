@@ -12,9 +12,13 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 
 Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip. Also see [the wiki](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline).
 
-* Minimap [1.117.0]
-
 # Releases
+
+**[1.118](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.118.zip) - 2026-04-27**:
+* Jagged coastlines [1.118.0]
+* Minimap [1.117.0]
+* Heightmap “Fill” brush [1.116.0]
+* Undo functionality to some Editors [1.116.0]
 
 **[1.110](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.110.zip) - 2026-01-22**:
 * Overview dialogs search
