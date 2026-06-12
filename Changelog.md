@@ -13,10 +13,14 @@ Check out [Trello board](https://trello.com/b/7x832DG4/fantasy-map-generator) to
 Current version of the Fantasy Map Generator is the latest `master` branch. You can download it here: https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/heads/master.zip. Also see [the wiki](https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Q&A#can-i-use-the-generator-offline).
 
 # Recent changes
-* Adding UI Tour feature by _[JoeMcMahon87](https://github.com/JoeMcMahon87)_ [1.122.0]
-* Elevation profile improvement [1.119.0]
+...
 
 # Releases
+
+**[1.123](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.123.zip) - 2026-06-12**:
+* Eroded Terrain and Satellite Texture [1.123.0]
+* Adding UI Tour feature by _[JoeMcMahon87](https://github.com/JoeMcMahon87)_ [1.122.0]
+* Elevation profile improvement [1.119.0]
 
 **[1.119](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.119.zip) - 2026-04-27**:
 * Jagged coastlines [1.118.0]
