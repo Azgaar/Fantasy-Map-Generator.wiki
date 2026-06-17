@@ -17,6 +17,9 @@ Current version of the Fantasy Map Generator is the latest `master` branch. You 
 
 # Releases
 
+**[1.124](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.124.zip) - 2026-06-17**:
+* Economy [1.124.0]
+
 **[1.123](https://github.com/Azgaar/Fantasy-Map-Generator/archive/refs/tags/v1.123.zip) - 2026-06-12**:
 * Eroded Terrain and Satellite Texture [1.123.0]
 * Adding UI Tour feature by _[JoeMcMahon87](https://github.com/JoeMcMahon87)_ [1.122.0]
