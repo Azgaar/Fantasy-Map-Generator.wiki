@@ -1,3 +1,0 @@
-*River Editor* is aimed to individually edit existing river or create a new river. To open the Editor click on any river.
-
-To change a river course drag red points (river key points). Close the Editor when customization is done.
